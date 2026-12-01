@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-01",
-  "dateLabel": "12월 1일 화요일",
+  "date": "2026-12-02",
+  "dateLabel": "12월 2일 수요일",
   "updatedLabel": "06:50 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
     "now": {
-      "temp": "9°",
-      "feels": "8°",
-      "cond": "대체로 맑음",
-      "humidity": "87%",
-      "wind": "서풍 5km/h",
-      "obs": "06:37 기준"
+      "temp": "5°",
+      "feels": "5°",
+      "cond": "맑음",
+      "humidity": "79%",
+      "wind": "동풍 2km/h",
+      "obs": "06:41 기준"
     },
-    "hi": "16°",
-    "lo": "7°",
-    "precip": "0%",
-    "sun": "일출 07:16 · 일몰 17:11",
+    "hi": "17°",
+    "lo": "5°",
+    "precip": "31% (밤)",
+    "sun": "일출 07:17 · 일몰 17:11",
     "dust": [
-      { "label": "미세먼지", "value": "48", "unit": "㎍/㎥", "grade": "보통" },
-      { "label": "초미세먼지", "value": "31", "unit": "㎍/㎥", "grade": "보통" }
+      { "label": "미세먼지", "value": "-", "unit": "㎍/㎥", "grade": "통신장애" },
+      { "label": "초미세먼지", "value": "-", "unit": "㎍/㎥", "grade": "통신장애" }
     ],
-    "dustNote": "중방동 측정소 06:00 기준",
+    "dustNote": "중방동 측정소 06:00 통신장애로 미확인",
     "days": [
-      { "day": "수", "date": "12/2", "cond": "대체로 맑음", "hi": "18°", "lo": "3°" },
-      { "day": "목", "date": "12/3", "cond": "약한 비", "hi": "18°", "lo": "7°" },
-      { "day": "금", "date": "12/4", "cond": "대체로 맑음", "hi": "15°", "lo": "5°" }
+      { "day": "목", "date": "12/3", "cond": "약한 비", "hi": "17°", "lo": "7°" },
+      { "day": "금", "date": "12/4", "cond": "대체로 맑음", "hi": "14°", "lo": "4°" },
+      { "day": "토", "date": "12/5", "cond": "비", "hi": "18°", "lo": "5°" }
     ],
     "attribution": [
       { "label": "&#xF8FF; Weather", "url": "https://developer.apple.com/weatherkit/data-source-attribution/" },
@@ -33,68 +33,66 @@
     ]
   },
   "market": {
-    "krxTitle": "국내 증시 · 11/30 종가 & 야간선물",
+    "krxTitle": "국내 증시 · 12/1 종가 & 야간선물",
     "krx": [
-      { "name": "코스피", "value": "5,221.17", "dar": "지수", "change": "+6.21%", "dir": "up" },
-      { "name": "코스닥", "value": "736.55", "dar": "지수", "change": "+3.89%", "dir": "up" },
-      { "name": "코스피200 야간", "value": "813.90", "dar": "pt", "change": "+0.71%", "dir": "up" },
-      { "name": "SK하이닉스", "value": "1,237,000", "dar": "원", "change": "+11.44%", "dir": "up" },
-      { "name": "삼성전자", "value": "191,700", "dar": "원", "change": "+7.04%", "dir": "up" }
+      { "name": "코스피", "value": "5,284.58", "dar": "지수", "change": "+1.21%", "dir": "up" },
+      { "name": "코스닥", "value": "731.72", "dar": "지수", "change": "-0.66%", "dir": "down" },
+      { "name": "코스피200 야간", "value": "840.05", "dar": "pt", "change": "+2.38%", "dir": "up" },
+      { "name": "SK하이닉스", "value": "1,260,000", "dar": "원", "change": "+1.86%", "dir": "up" },
+      { "name": "삼성전자", "value": "193,200", "dar": "원", "change": "+0.78%", "dir": "up" }
     ],
-    "usTitle": "미국 정규장 마감 · 12/1 06:00",
+    "usTitle": "미국 정규장 마감 · 12/2 06:00",
     "us": [
-      { "name": "엔비디아", "tick": "NVDA", "value": "$152.55", "change": "+1.37%", "dir": "up", "sub": "정규장 마감 · 필라델피아 반도체 9,438.71 (+2.74%)" }
+      { "name": "엔비디아", "tick": "NVDA", "value": "$156.67", "change": "+2.70%", "dir": "up", "sub": "정규장 마감 · 필라델피아 반도체 9,883.19 (+4.71%)" }
     ],
     "futures": [
-      { "name": "S&P500 선물", "tick": "ES", "value": "7,356.25", "change": "+0.66%", "dir": "up" },
-      { "name": "나스닥100 선물", "tick": "NQ", "value": "27,069.75", "change": "+1.14%", "dir": "up" },
-      { "name": "다우 선물", "tick": "YM", "value": "50,907.00", "change": "+0.17%", "dir": "up" }
+      { "name": "S&P500 선물", "tick": "ES", "value": "7,418.25", "change": "+0.91%", "dir": "up" },
+      { "name": "나스닥100 선물", "tick": "NQ", "value": "27,547.75", "change": "+1.65%", "dir": "up" },
+      { "name": "다우 선물", "tick": "YM", "value": "51,032.00", "change": "+0.36%", "dir": "up" }
     ],
     "fx": [
-      { "name": "원/달러", "tick": "USD/KRW", "value": "1,325.78", "change": "-1.32%", "dir": "down" }
+      { "name": "원/달러", "tick": "USD/KRW", "value": "1,327.77", "change": "-0.28%", "dir": "down" }
     ],
-    "note": "미국 선물·환율은 12/1 06:30~06:40 KST, 코스피200 야간선물은 06:00 마감 기준"
+    "note": "미국 선물·환율은 12/2 06:40 KST, 코스피200 야간선물은 06:00 마감 기준"
   },
   "lions": {
-    "asOf": "11/30 19:35 기준",
+    "asOf": "12/1 19:36 기준",
     "items": [
       { "label": "FA 3인", "text": "원태인·구자욱·전병우 모두 아직 미계약" },
-      { "label": "구자욱", "text": "MLB 사무국 신분조회 요청 접수 — 해외 구단 포함 모든 구단과 계약 가능 신분. 시상식에서 타율·출루율 2관왕, 국내 구단과는 에이전트 없이 직접 협상 중" },
-      { "label": "원태인", "text": "협상 진행 중, 타 구단 관심도 있는 상태" },
-      { "label": "전병우", "text": "단장이 직접 만나 잔류 협상 중" },
-      { "label": "구단 방침", "text": "이종열 단장 “구자욱·원태인 어떻게든 둘 다 잡는다”, 샐러리캡 초과는 피하는 중" },
+      { "label": "구자욱", "text": "12/6 '더 제너레이션 매치' 불참 소식, 국내 구단과 협상 중" },
+      { "label": "구단 방침", "text": "이종열 단장 “저희도 잡고 싶습니다” 인터뷰, 샐러리캡 내 잔류 협상 중" },
       { "label": "다음 일정", "text": "골든글러브 시상식 12/8" }
     ]
   },
   "kayano": {
     "model": "젤 카야노 14 블랙 퓨어실버 · 290",
-    "quick": "품절 (직전 체결 198,000원)",
-    "standard": { "price": "197,000원", "fees": "수수료·배송비 별도 (어제 189,000원 체결 후 복귀)" },
-    "total": "206,500원",
-    "totalNum": 206500,
+    "quick": "품절",
+    "standard": { "price": "188,000원", "fees": "수수료·배송비 별도 (어제 180,000원 달성 후 소폭 반등)" },
+    "total": "약 195,300원",
+    "totalNum": 195300,
     "target": "190,000원",
     "targetNum": 190000,
-    "gap": "목표보다 16,500원 높음",
-    "overseas": "195,000원 (총 약 204,400원, 관부가세 별도)",
-    "checked": "12/1 05:22 확인"
+    "gap": "목표보다 약 5,300원 높음",
+    "overseas": "195,000원 (수수료·배송비·관부가세 별도)",
+    "checked": "12/2 05:22 확인"
   },
   "suno": {
-    "note": "오늘 07:00 새 4곡 생성 예정 · 아래는 어제(11/30) 제작분",
+    "note": "오늘 07:00 새 4곡 생성 예정 · 아래는 어제(12/1) 제작분",
     "songs": [
       {
-        "title": "월요일 아침의 드라이브",
-        "meta": "Korean City Pop · 118 BPM",
+        "title": "12월의 첫 페이지",
+        "meta": "Korean R&B / Neo-Soul",
         "tracks": [
-          { "dur": "2:46", "url": "https://suno.com/song/bf075d3f-a8a9-4526-8a3b-cc90510e3922" },
-          { "dur": "2:32", "url": "https://suno.com/song/2cbc44f6-f477-4d34-b5f5-8a7fe6e75455" }
+          { "dur": "1:22", "url": "https://suno.com/song/1899e61b-5918-47ae-89b3-3aa6b7c04575" },
+          { "dur": "2:05", "url": "https://suno.com/song/f0392e5b-1f2c-4780-b34c-81b8d82c40b0" }
         ]
       },
       {
-        "title": "첫눈을 기다리는 커피",
-        "meta": "Korean Acoustic Folk · 따뜻한 겨울",
+        "title": "겨울 바람을 가르는 질주",
+        "meta": "Korean Indie Rock",
         "tracks": [
-          { "dur": "2:48", "url": "https://suno.com/song/ffef8946-783d-4027-b749-52c3a984739d" },
-          { "dur": "2:56", "url": "https://suno.com/song/cea86fef-949d-42ce-8366-0921fd178150" }
+          { "dur": "1:47", "url": "https://suno.com/song/672526fc-7952-42cc-855e-f1b9529f4391" },
+          { "dur": "1:54", "url": "https://suno.com/song/659f8b5b-edad-4b7d-a68a-65077fb03b2e" }
         ]
       }
     ]
