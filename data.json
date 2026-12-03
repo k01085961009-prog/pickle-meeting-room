@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-03",
-  "dateLabel": "12월 3일 목요일",
+  "date": "2026-12-04",
+  "dateLabel": "12월 4일 금요일",
   "updatedLabel": "06:50 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
     "now": {
-      "temp": "11°",
-      "feels": "11°",
-      "cond": "흐림 · 이슬비",
-      "humidity": "93%",
-      "wind": "북서풍 4km/h",
-      "obs": "06:39 기준"
+      "temp": "5°",
+      "feels": "4°",
+      "cond": "대체로 맑음",
+      "humidity": "88%",
+      "wind": "남서풍 3km/h",
+      "obs": "06:40 기준"
     },
-    "hi": "16°",
-    "lo": "7°",
-    "precip": "78%",
-    "sun": "일출 07:18 · 일몰 17:11",
+    "hi": "15°",
+    "lo": "5°",
+    "precip": "0%",
+    "sun": "일출 07:19 · 일몰 17:11",
     "dust": [
-      { "label": "미세먼지", "value": "71", "unit": "㎍/㎥", "grade": "보통" },
-      { "label": "초미세먼지", "value": "56", "unit": "㎍/㎥", "grade": "나쁨" }
+      { "label": "미세먼지", "value": "48", "unit": "㎍/㎥", "grade": "보통" },
+      { "label": "초미세먼지", "value": "34", "unit": "㎍/㎥", "grade": "보통" }
     ],
-    "dustNote": "중방동 측정소 06:00 기준 · 우산·마스크 필요",
+    "dustNote": "중방동 측정소 06:00 기준 · 일교차 10°C",
     "days": [
-      { "day": "금", "date": "12/4", "cond": "대체로 맑음", "hi": "14°", "lo": "4°" },
-      { "day": "토", "date": "12/5", "cond": "비", "hi": "18°", "lo": "5°" },
-      { "day": "일", "date": "12/6", "cond": "맑음", "hi": "11°", "lo": "1°" }
+      { "day": "토", "date": "12/5", "cond": "비", "hi": "15°", "lo": "5°" },
+      { "day": "일", "date": "12/6", "cond": "비", "hi": "17°", "lo": "13°" },
+      { "day": "월", "date": "12/7", "cond": "비", "hi": "14°", "lo": "12°" }
     ],
     "attribution": [
       { "label": "&#xF8FF; Weather", "url": "https://developer.apple.com/weatherkit/data-source-attribution/" },
@@ -33,66 +33,65 @@
     ]
   },
   "market": {
-    "krxTitle": "국내 증시 · 12/2 종가 & 야간선물",
+    "krxTitle": "국내 증시 · 12/3 종가 & 야간선물",
     "krx": [
-      { "name": "코스피", "value": "5,348.86", "dar": "지수", "change": "+1.22%", "dir": "up" },
-      { "name": "코스닥", "value": "732.20", "dar": "지수", "change": "+0.07%", "dir": "up" },
-      { "name": "코스피200 야간", "value": "834.00", "dar": "pt", "change": "+0.39%", "dir": "up" },
-      { "name": "SK하이닉스", "value": "1,291,000", "dar": "원", "change": "+2.46%", "dir": "up" },
-      { "name": "삼성전자", "value": "195,500", "dar": "원", "change": "+1.19%", "dir": "up" }
+      { "name": "코스피", "value": "5,518.27", "dar": "지수", "change": "+3.17%", "dir": "up" },
+      { "name": "코스닥", "value": "756.13", "dar": "지수", "change": "+3.27%", "dir": "up" },
+      { "name": "코스피200 야간", "value": "868.85", "dar": "pt", "change": "+1.15%", "dir": "up" },
+      { "name": "SK하이닉스", "value": "1,337,000", "dar": "원", "change": "+3.56%", "dir": "up" },
+      { "name": "삼성전자", "value": "201,000", "dar": "원", "change": "+2.81%", "dir": "up" }
     ],
-    "usTitle": "미국 정규장 마감 · 12/3 06:00",
+    "usTitle": "미국 정규장 마감 · 12/4 06:00",
     "us": [
-      { "name": "엔비디아", "tick": "NVDA", "value": "$151.72", "change": "-3.16%", "dir": "down", "sub": "정규장 마감 · 필라델피아 반도체 9,626.80 (-2.59%)" }
+      { "name": "엔비디아", "tick": "NVDA", "value": "$150.57", "change": "-0.76%", "dir": "down", "sub": "정규장 마감 · 필라델피아 반도체 10,002.29 (+3.90%)" }
     ],
     "futures": [
-      { "name": "S&P500 선물", "tick": "ES", "value": "7,407.00", "change": "-0.11%", "dir": "down" },
-      { "name": "나스닥100 선물", "tick": "NQ", "value": "27,374.75", "change": "-0.68%", "dir": "down" },
-      { "name": "다우 선물", "tick": "YM", "value": "51,209.00", "change": "+0.45%", "dir": "up" }
+      { "name": "S&P500 선물", "tick": "ES", "value": "7,416.50", "change": "+0.02%", "dir": "up" },
+      { "name": "나스닥100 선물", "tick": "NQ", "value": "27,670.75", "change": "+0.93%", "dir": "up" },
+      { "name": "다우 선물", "tick": "YM", "value": "51,237.00", "change": "-0.18%", "dir": "down" }
     ],
     "fx": [
-      { "name": "원/달러", "tick": "USD/KRW", "value": "1,325.36", "change": "+0.10%", "dir": "up" }
+      { "name": "원/달러", "tick": "USD/KRW", "value": "1,318.93", "change": "-0.64%", "dir": "down" }
     ],
-    "note": "미국 선물·환율은 12/3 06:50 KST, 코스피200 야간선물은 06:00 마감 기준"
+    "note": "미국 선물·환율은 12/4 06:41~06:51 KST, 코스피200 야간선물은 06:00 마감 기준"
   },
   "lions": {
-    "asOf": "12/3 06:50 기준",
+    "asOf": "12/4 06:50 기준",
     "items": [
-      { "label": "FA 3인", "text": "원태인·구자욱·전병우 모두 아직 미계약" },
-      { "label": "구자욱", "text": "MLB 직장폐쇄 돌입 속 국내 복수 구단 영입전 보도, 삼성 샐러리캡 협상 중" },
-      { "label": "원태인", "text": "NC·KIA 등 타 구단 관심 보도 속 삼성 잔류 협상 진행 중" },
+      { "label": "구자욱", "text": "SSG 랜더스 이적 확정 (8년 총액 308억 원 · KBO 최고액)" },
+      { "label": "남은 FA", "text": "원태인·전병우 미계약 (삼성, 원태인 잔류 총력)" },
       { "label": "다음 일정", "text": "골든글러브 시상식 12/8" }
     ]
   },
   "kayano": {
     "model": "젤 카야노 14 블랙 퓨어실버 · 290",
-    "quick": "250,000원",
-    "standard": { "price": "189,000원", "fees": "수수료·배송비 별도" },
-    "total": "약 196,300원",
-    "totalNum": 196300,
+    "quick": "199,000원",
+    "standard": { "price": "183,000원", "fees": "수수료 4,200 + 배송비 3,000" },
+    "total": "190,200원",
+    "totalNum": 190200,
     "target": "190,000원",
     "targetNum": 190000,
-    "gap": "목표보다 약 6,300원 높음",
-    "overseas": "195,000원 (수수료·배송비·관부가세 별도)",
-    "checked": "12/3 05:22 확인"
+    "gap": "목표보다 200원 높음",
+    "overseas": "194,000원 (수수료·배송비·관부가세 별도)",
+    "checked": "12/4 05:22 확인"
   },
   "suno": {
-    "note": "오늘 07:00 새 4곡 생성 예정 · 아래는 어제(12/2) 제작분",
+    "note": "오늘 07:00 새 4곡 생성 예정 · 아래는 어제(12/3) 제작분",
     "songs": [
       {
-        "title": "수요일 아침의 라떼",
-        "meta": "Korean Jazz / Bossa Nova",
+        "title": "빗소리 아래의 메모",
+        "meta": "Korean Lo-fi Chillhop",
         "tracks": [
-          { "dur": "1:56", "url": "https://suno.com/song/6d9d913e-45aa-4455-9812-88d6ddfef9b8" },
-          { "dur": "2:17", "url": "https://suno.com/song/0f5fb209-408e-4bbd-8585-3d79d0449895" }
+          { "dur": "2:22", "url": "https://suno.com/song/3f0fa00a-04f4-4ab7-8a1f-7ecf8a578d0f" },
+          { "dur": "2:30", "url": "https://suno.com/song/cd4a48ec-bff1-4c8a-9182-ad2e1cc6052c" }
         ]
       },
       {
-        "title": "네온 아래의 야간 비행",
-        "meta": "Korean Synth Pop",
+        "title": "목요일의 그린 라이트",
+        "meta": "Korean Nu-Disco",
         "tracks": [
-          { "dur": "2:43", "url": "https://suno.com/song/3b7cccb7-cb6d-4987-8364-49d6644ceeb0" },
-          { "dur": "3:09", "url": "https://suno.com/song/648cff06-9b2a-4c42-bfdc-a8fd92d386e1" }
+          { "dur": "2:02", "url": "https://suno.com/song/a2a6ce5c-da18-422b-8608-219fb155dba7" },
+          { "dur": "2:23", "url": "https://suno.com/song/bc05acd3-e87b-44ec-a417-477572988b2a" }
         ]
       }
     ]
