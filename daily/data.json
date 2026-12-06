@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-04",
-  "dateLabel": "12월 4일 금요일",
+  "date": "2026-12-07",
+  "dateLabel": "12월 7일 월요일",
   "updatedLabel": "06:50 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
     "now": {
-      "temp": "5°",
-      "feels": "4°",
-      "cond": "대체로 맑음",
-      "humidity": "88%",
-      "wind": "남서풍 3km/h",
-      "obs": "06:40 기준"
+      "temp": "13°",
+      "feels": "11°",
+      "cond": "흐림",
+      "humidity": "92%",
+      "wind": "동풍 10km/h",
+      "obs": "06:48 기준"
     },
-    "hi": "15°",
-    "lo": "5°",
-    "precip": "0%",
-    "sun": "일출 07:19 · 일몰 17:11",
+    "hi": "14°",
+    "lo": "12°",
+    "precip": "100%",
+    "sun": "일출 07:21 · 일몰 17:11",
     "dust": [
-      { "label": "미세먼지", "value": "48", "unit": "㎍/㎥", "grade": "보통" },
-      { "label": "초미세먼지", "value": "34", "unit": "㎍/㎥", "grade": "보통" }
+      { "label": "미세먼지", "value": "16", "unit": "㎍/㎥", "grade": "좋음" },
+      { "label": "초미세먼지", "value": "16", "unit": "㎍/㎥", "grade": "보통" }
     ],
-    "dustNote": "중방동 측정소 06:00 기준 · 일교차 10°C",
+    "dustNote": "중방동 측정소 06:00 기준 · 낮부터 비, 일교차 2°C",
     "days": [
-      { "day": "토", "date": "12/5", "cond": "비", "hi": "15°", "lo": "5°" },
-      { "day": "일", "date": "12/6", "cond": "비", "hi": "17°", "lo": "13°" },
-      { "day": "월", "date": "12/7", "cond": "비", "hi": "14°", "lo": "12°" }
+      { "day": "화", "date": "12/8", "cond": "비", "hi": "14°", "lo": "11°" },
+      { "day": "수", "date": "12/9", "cond": "이슬비", "hi": "11°", "lo": "7°" },
+      { "day": "목", "date": "12/10", "cond": "이슬비", "hi": "9°", "lo": "7°" }
     ],
     "attribution": [
       { "label": "&#xF8FF; Weather", "url": "https://developer.apple.com/weatherkit/data-source-attribution/" },
@@ -33,50 +33,50 @@
     ]
   },
   "market": {
-    "krxTitle": "국내 증시 · 12/3 종가 & 야간선물",
+    "krxTitle": "국내 증시 · 12/4 종가 & 야간선물",
     "krx": [
-      { "name": "코스피", "value": "5,518.27", "dar": "지수", "change": "+3.17%", "dir": "up" },
-      { "name": "코스닥", "value": "756.13", "dar": "지수", "change": "+3.27%", "dir": "up" },
-      { "name": "코스피200 야간", "value": "868.85", "dar": "pt", "change": "+1.15%", "dir": "up" },
-      { "name": "SK하이닉스", "value": "1,337,000", "dar": "원", "change": "+3.56%", "dir": "up" },
-      { "name": "삼성전자", "value": "201,000", "dar": "원", "change": "+2.81%", "dir": "up" }
+      { "name": "코스피", "value": "5,241.55", "dar": "지수", "change": "-5.01%", "dir": "down" },
+      { "name": "코스닥", "value": "711.39", "dar": "지수", "change": "-5.92%", "dir": "down" },
+      { "name": "코스피200 야간", "value": "826.30", "dar": "pt", "change": "+1.60%", "dir": "up" },
+      { "name": "SK하이닉스", "value": "1,253,000", "dar": "원", "change": "-6.28%", "dir": "down" },
+      { "name": "삼성전자", "value": "188,800", "dar": "원", "change": "-6.07%", "dir": "down" }
     ],
-    "usTitle": "미국 정규장 마감 · 12/4 06:00",
+    "usTitle": "미국 정규장 마감 · 12/5 06:00",
     "us": [
-      { "name": "엔비디아", "tick": "NVDA", "value": "$150.57", "change": "-0.76%", "dir": "down", "sub": "정규장 마감 · 필라델피아 반도체 10,002.29 (+3.90%)" }
+      { "name": "엔비디아", "tick": "NVDA", "value": "$138.81", "change": "-7.81%", "dir": "down", "sub": "정규장 마감 · 필라델피아 반도체 9,362.48 (-6.40%)" }
     ],
     "futures": [
-      { "name": "S&P500 선물", "tick": "ES", "value": "7,416.50", "change": "+0.02%", "dir": "up" },
-      { "name": "나스닥100 선물", "tick": "NQ", "value": "27,670.75", "change": "+0.93%", "dir": "up" },
-      { "name": "다우 선물", "tick": "YM", "value": "51,237.00", "change": "-0.18%", "dir": "down" }
+      { "name": "S&P500 선물", "tick": "ES", "value": "7,305.00", "change": "-1.49%", "dir": "down" },
+      { "name": "나스닥100 선물", "tick": "NQ", "value": "26,937.75", "change": "-2.60%", "dir": "down" },
+      { "name": "다우 선물", "tick": "YM", "value": "50,809.00", "change": "-0.84%", "dir": "down" }
     ],
     "fx": [
-      { "name": "원/달러", "tick": "USD/KRW", "value": "1,318.93", "change": "-0.64%", "dir": "down" }
+      { "name": "원/달러", "tick": "USD/KRW", "value": "1,318.08", "change": "+0.13%", "dir": "up" }
     ],
-    "note": "미국 선물·환율은 12/4 06:41~06:51 KST, 코스피200 야간선물은 06:00 마감 기준"
+    "note": "미국 선물은 08:00 개장 전 직전 마감(12/5 06:59 KST), 환율은 12/7 06:26 KST 기준"
   },
   "lions": {
-    "asOf": "12/4 06:50 기준",
+    "asOf": "12/7 06:50 기준",
     "items": [
-      { "label": "구자욱", "text": "SSG 랜더스 이적 확정 (8년 총액 308억 원 · KBO 최고액)" },
-      { "label": "남은 FA", "text": "원태인·전병우 미계약 (삼성, 원태인 잔류 총력)" },
-      { "label": "다음 일정", "text": "골든글러브 시상식 12/8" }
+      { "label": "원태인", "text": "삼성 잔류 확정 (4년 최대 195억 원 · 역대 투수 최고 대우)" },
+      { "label": "구자욱", "text": "SSG 랜더스 이적 확정 (8년 총액 308억 원)" },
+      { "label": "남은 FA", "text": "전병우(C등급) 협상 중 · 구단 \"외부 FA 영입 없이 내부 단속 집중\" · 골든글러브 12/8" }
     ]
   },
   "kayano": {
     "model": "젤 카야노 14 블랙 퓨어실버 · 290",
-    "quick": "199,000원",
-    "standard": { "price": "183,000원", "fees": "수수료 4,200 + 배송비 3,000" },
-    "total": "190,200원",
-    "totalNum": 190200,
+    "quick": "249,000원",
+    "standard": { "price": "189,000원", "fees": "수수료 4,300 + 배송비 3,000" },
+    "total": "196,300원",
+    "totalNum": 196300,
     "target": "190,000원",
     "targetNum": 190000,
-    "gap": "목표보다 200원 높음",
+    "gap": "목표보다 6,300원 높음",
     "overseas": "194,000원 (수수료·배송비·관부가세 별도)",
-    "checked": "12/4 05:22 확인"
+    "checked": "12/7 05:23 확인"
   },
   "suno": {
-    "note": "오늘 07:00 새 4곡 생성 예정 · 아래는 어제(12/3) 제작분",
+    "note": "매일 아침 4곡 자동 생성 중단 (12/6 요청 반영) · 아래는 최근 제작분",
     "songs": [
       {
         "title": "빗소리 아래의 메모",
