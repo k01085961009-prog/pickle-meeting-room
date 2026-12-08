@@ -115,38 +115,5 @@
       { "label": "전병우", "text": "삼성 잔류 확정 (4년 최대 14억 원 · 12/8 공식 발표)" },
       { "label": "구자욱", "text": "SSG 랜더스 이적 (8년 총액 308억 원 · 12/8 골든글러브 수상)" }
     ]
-  },
-  "kayano": {
-    "model": "젤 카야노 14 블랙 퓨어실버 · 290",
-    "quick": "197,000원",
-    "standard": { "price": "189,000원", "fees": "수수료 4,300 + 배송비 3,000" },
-    "total": "196,300원",
-    "totalNum": 196300,
-    "target": "190,000원",
-    "targetNum": 190000,
-    "gap": "목표보다 6,300원 높음",
-    "overseas": "198,000원 (수수료·배송비·관부가세 별도)",
-    "checked": "12/9 05:22 확인"
-  },
-  "suno": {
-    "note": "매일 아침 4곡 자동 생성 중단 (12/6 요청 반영) · 아래는 최근 제작분",
-    "songs": [
-      {
-        "title": "빗소리 아래의 메모",
-        "meta": "Korean Lo-fi Chillhop",
-        "tracks": [
-          { "dur": "2:22", "url": "https://suno.com/song/3f0fa00a-04f4-4ab7-8a1f-7ecf8a578d0f" },
-          { "dur": "2:30", "url": "https://suno.com/song/cd4a48ec-bff1-4c8a-9182-ad2e1cc6052c" }
-        ]
-      },
-      {
-        "title": "목요일의 그린 라이트",
-        "meta": "Korean Nu-Disco",
-        "tracks": [
-          { "dur": "2:02", "url": "https://suno.com/song/a2a6ce5c-da18-422b-8608-219fb155dba7" },
-          { "dur": "2:23", "url": "https://suno.com/song/bc05acd3-e87b-44ec-a417-477572988b2a" }
-        ]
-      }
-    ]
   }
 }
