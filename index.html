@@ -156,6 +156,34 @@
   .sect::after{ content:""; flex:1 1 auto; height:1px; background:var(--line); }
   .sub{ font-size:11.5px; color:var(--muted); margin-top:6px; }
 
+  /* papers (신문 1면) */
+  .paper-issue{ padding:11px 0 1px; border-top:1px dashed var(--line); }
+  .paper-issue:first-of-type{ border-top:0; padding-top:1px; }
+  .pi-head{ display:flex; gap:7px; align-items:flex-start; }
+  .pi-num{
+    flex:0 0 auto; width:17px; height:17px; margin-top:1px; border-radius:6px;
+    background:var(--pink-soft); color:var(--pink-deep);
+    font-size:10.5px; font-weight:800; line-height:1;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .pi-title{ flex:1 1 auto; min-width:0; font-size:13.5px; font-weight:750; color:#3F2A34; line-height:1.45; letter-spacing:-.01em; }
+  .pi-badges{ display:flex; flex-wrap:wrap; gap:4px; margin:7px 0 0 24px; }
+  .pi-badge{
+    font-size:10.5px; font-weight:700; color:#C4597C; background:#FFF3F7;
+    border:1px solid #FFE3EC; border-radius:7px; padding:1px 6px; line-height:1.4;
+  }
+  .pi-badge.photo{ background:#F1F6FF; border-color:#DDE8FB; color:#39619E; }
+  .pi-lines{ display:flex; flex-direction:column; gap:4px; margin:8px 0 0 24px; }
+  .paper-line{
+    display:flex; gap:6px; font-size:12px; color:var(--ink-2); line-height:1.45;
+    text-decoration:none;
+  }
+  .paper-line b{ flex:0 0 auto; font-weight:700; color:var(--pink-deep); }
+  .paper-line .tx{ flex:1 1 auto; min-width:0; }
+  .paper-line .go{ flex:0 0 auto; color:#C7AEB8; font-size:10.5px; padding-top:1px; }
+  a.paper-line:active{ opacity:.55; }
+  .pi-note{ font-size:11.5px; color:var(--muted); margin:7px 0 0 24px; line-height:1.5; }
+
   /* news list */
   .news{ display:flex; flex-direction:column; gap:9px; }
   .news-item{ display:flex; gap:9px; }
@@ -434,6 +462,38 @@
     return html + '</section>';
   }
 
+  function cardPapers(p){
+    if (!p || !p.groups || !p.groups.length) return '';
+    var html = '<section class="card">' + head('📰', '오늘의 신문 1면', p.asOf || '');
+    p.groups.forEach(function(g, gi){
+      html += '<div class="paper-issue">' +
+        '<div class="pi-head"><span class="pi-num">' + (gi + 1) + '</span>' +
+        '<span class="pi-title">' + esc(g.headline) + '</span></div>';
+      if (g.papers && g.papers.length){
+        html += '<div class="pi-badges">' +
+          (g.photo ? '<span class="pi-badge photo">포토</span>' : '') +
+          g.papers.map(function(n){
+            return '<span class="pi-badge">' + esc(n) + '</span>';
+          }).join('') + '</div>';
+      }
+      if (g.lines && g.lines.length){
+        html += '<div class="pi-lines">' + g.lines.map(function(l){
+          var inner = (l.paper ? '<b>' + esc(l.paper) + '</b>' : '') +
+            '<span class="tx">' + esc(l.text) + '</span>';
+          if (l.url){
+            return '<a class="paper-line" href="' + esc(l.url) + '" target="_blank" rel="noopener">' +
+              inner + '<span class="go">↗</span></a>';
+          }
+          return '<div class="paper-line">' + inner + '</div>';
+        }).join('') + '</div>';
+      }
+      if (g.note) html += '<div class="pi-note">' + esc(g.note) + '</div>';
+      html += '</div>';
+    });
+    if (p.note) html += '<div class="attr">' + esc(p.note) + '</div>';
+    return html + '</section>';
+  }
+
   function cardLions(l){
     if (!l) return '';
     var html = '<section class="card">' + head('🦁', '삼성 라이온즈', l.asOf || '') + '<div class="news">';
@@ -487,6 +547,7 @@
     var html = '';
     html += cardWeather(d.weather);
     html += cardMarket(d.market);
+    html += cardPapers(d.papers);
     html += cardLions(d.lions);
     html += cardKayano(d.kayano);
     html += cardSuno(d.suno);
