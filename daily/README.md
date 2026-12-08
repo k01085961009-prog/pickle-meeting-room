@@ -25,6 +25,7 @@ git push origin main:gh-pages   # gh-pages 브랜치가 실제로 서빙됨
 | `date` / `dateLabel` / `updatedLabel` / `greeting` | 오늘 날짜 표기 |
 | `weather` | `place`, `now{temp,feels,cond,humidity,wind,obs}`, `hi`, `lo`, `precip`, `dust[]`, `days[]`, `attribution[]` |
 | `market` | `krx[]`, `us[]`, `futures[]`, `fx[]` — 각 항목 `{name, value, dar, change, dir:'up'|'down'}` |
+| `papers` | `asOf`, `note`, `groups[{headline, papers[], photo?, lines[{paper,text,url?}], note?}]` — 신문 1면 이슈와 신문사별 제목 |
 | `lions` | `asOf`, `items[{label,text}]` |
 | `kayano` | `total`, `totalNum`, `target`, `targetNum`, `gap`, `standard{price,fees}`, `quick`, `overseas`, `checked` |
 | `suno` | `note`, `songs[{title, meta, tracks[{dur,url}]}]` |

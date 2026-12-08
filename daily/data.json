@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "dateLabel": "12월 9일 수요일",
-  "updatedLabel": "06:50 갱신",
+  "updatedLabel": "07:10 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -54,6 +54,59 @@
       { "name": "원/달러", "tick": "USD/KRW", "value": "1,318.40", "change": "+0.19%", "dir": "up" }
     ],
     "note": "미국 선물은 12/9 06:40 KST, 환율은 06:50 KST, 야간선물은 06:00 마감(주간 종가 820.75 대비) 기준"
+  },
+  "papers": {
+    "asOf": "12/9 조간 1면",
+    "note": "중앙지 9개지 1면 기준 · 제목은 각 신문사 지면 표기",
+    "groups": [
+      {
+        "headline": "촉법소년 기준 14세→13세 미만으로 하향 (73년 만)",
+        "papers": ["조선", "중앙", "동아", "매경", "한국", "서울", "한겨레", "경향", "국민"],
+        "lines": [
+          { "paper": "조선", "text": "촉법소년 기준 13세 미만으로 하향", "url": "https://www.chosun.com/politics/politics_general/2026/12/09/UMIOKFXTMBE7BI3PS7QSEAFLTU/" },
+          { "paper": "중앙", "text": "촉법소년 13세 미만으로 연령 낮춘다" },
+          { "paper": "동아", "text": "촉법소년 기준 연령 14세→13세로 낮춘다" },
+          { "paper": "한겨레", "text": "촉법소년 ‘13살 미만으로’ 73년 만에 낮춘다", "url": "https://www.hani.co.kr/arti/politics/bluehouse/1291124.html" }
+        ],
+        "note": "국무회의 보고 · 13세 비중 60% 이상 근거 · 형법·소년법 개정 추진"
+      },
+      {
+        "headline": "여당, 9일 ‘조희대 대법원장 탄핵안’ 발의…이르면 이번 주 표결",
+        "papers": ["조선", "중앙", "동아", "한국", "서울", "한겨레", "경향", "국민"],
+        "lines": [
+          { "paper": "동아", "text": "‘계엄 적극 안 막아’가 曺 탄핵 첫 사유…“파면 요건으로 부족” 지적" }
+        ],
+        "note": "헌정사 두 번째 대법원장 탄핵소추 · 본회의 보고 뒤 24~72시간 내 표결"
+      },
+      {
+        "headline": "美 ‘대미투자 1호’ 76억 달러(약 10조 원) 연내 추가 송금 요구",
+        "papers": ["매경", "한국", "동아"],
+        "lines": [
+          { "paper": "매경", "text": "美 “76억달러 추가 송금하라”…G20 앞두고 대미투자 요구", "url": "https://www.mk.co.kr/news/economy/12229156" },
+          { "paper": "한국", "text": "美, 대미투자 1호에 10조 원 추가 청구서…안 보내자니 관세 불이익", "url": "https://www.hankookilbo.com/news/article/A2026120817350001092" },
+          { "paper": "동아", "text": "美 ‘대미투자’ 압박에 연내 76억달러 추가송금 검토" }
+        ],
+        "note": "납입 시한 12/22 · 1차 24억 달러 합치면 연 한도(200억 달러)의 절반"
+      },
+      {
+        "headline": "LG엔솔 해킹 셧다운…하루 손실 1,000억 (최대 3,000억대 관측)",
+        "papers": ["동아", "서울"],
+        "lines": [
+          { "paper": "서울", "text": "공장 멈춘 LG엔솔…하루 손실 1000억", "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/09/20261209001008" },
+          { "paper": "동아", "text": "한 곳만 뚫려도 전체 공장 셧다운…‘양날의 검’ 된 AI 전환", "url": "https://www.donga.com/news/Economy/article/all/20261209/135165733/2" }
+        ],
+        "note": "15개 공장 중 13곳 재가동 · 남은 2곳 9일 오전 재개 전망"
+      },
+      {
+        "headline": "NASA ‘로먼 우주망원경’ 첫 촬영 공개",
+        "photo": true,
+        "papers": ["서울", "경향"],
+        "lines": [
+          { "paper": "NASA", "text": "용골자리성운 한 장에 별 250만 개 · 허블의 100배 시야각", "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/" }
+        ],
+        "note": "1면 포토 · 우리은하 중심부 사진 한 장에 별 3억 개"
+      }
+    ]
   },
   "lions": {
     "asOf": "12/9 06:50 기준",
