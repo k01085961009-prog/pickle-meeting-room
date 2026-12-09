@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "dateLabel": "12월 9일 수요일",
-  "updatedLabel": "11:12 갱신",
+  "updatedLabel": "11:40 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -57,9 +57,9 @@
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/9 12:30까지 제출분",
+    "asOf": "12/9 제출 16건",
     "summary": {
-      "applied": 9,
+      "applied": 16,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
@@ -71,7 +71,6 @@
         "host": "국립국어원",
         "prize": "네이버페이 포인트 (성실 응답자 선착순)",
         "deadline": "2026-12-09",
-        "announce": null,
         "url": "https://docs.google.com/forms/d/e/1FAIpQLScgJ9IwRxTUjYTOd2WMw6xgLeEi7FQ_nbO6hMIrnJ2qQ3IGIQ/viewform"
       },
       {
@@ -89,7 +88,6 @@
         "host": "국무조정실·국무총리실",
         "prize": "네이버페이 1만원 (550명)",
         "deadline": "2026-12-14",
-        "announce": null,
         "url": "https://form.naver.com/response/AOMyFsxvyFC"
       },
       {
@@ -107,7 +105,6 @@
         "host": "통영시",
         "prize": "스타벅스 5,000원 (100명)",
         "deadline": "2026-12-11 09:00",
-        "announce": null,
         "url": "https://form.naver.com/response/JNGZ0eABOxH"
       },
       {
@@ -121,7 +118,7 @@
       },
       {
         "no": 7,
-        "title": "소년보호기관 교직원 응원 이벤트 — 마음을 두드리는 100자",
+        "title": "소년보호기관 교직원 응원 이벤트 — 마음을 두드리는 100자 (OX퀴즈)",
         "host": "교보교육재단",
         "prize": "모바일 커피 상품권 1만원 (300명)",
         "deadline": "2026-12-10 24:00",
@@ -131,7 +128,7 @@
       {
         "no": 8,
         "title": "2026 정부 디지털 소통 활동 온라인 평가",
-        "host": "문화체육관광부 국민소통실",
+        "host": "문화체육관광부 국민소통실 (대한민국 정부)",
         "prize": "디지털 온누리상품권 3만원 (50명) / 커피 교환권 (450명)",
         "deadline": "2026-12-13",
         "announce": "2026-12-17",
@@ -145,9 +142,72 @@
         "deadline": "2026-12-09",
         "announce": "2026-12 중 (공사 홈페이지 공지)",
         "url": "https://form.naver.com/response/4eB7DF26rdL"
+      },
+      {
+        "no": 10,
+        "title": "2026 쌀력고사 | 듣기평가 이벤트",
+        "host": "사단법인 한국쌀산업연합회",
+        "prize": "네이버페이 포인트 5,000원권 (1,000명 추첨)",
+        "deadline": "2026-12-14",
+        "announce": "2026-12-17",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform"
+      },
+      {
+        "no": 11,
+        "title": "2026 지역N문화 만족도 조사 이벤트",
+        "host": "(사)한국문화원연합회 지역N문화",
+        "prize": "이디야커피 HOT 아메리카노 (100명) / 카카오톡 선물하기 3만원권 (10명)",
+        "deadline": "2026-12-16",
+        "announce": "2026-12-18",
+        "url": "https://forms.gle/muEPYC9Xp81wTVfB8"
+      },
+      {
+        "no": 12,
+        "title": "2026년 광주교통공사 홍보 이미지 만족도 조사",
+        "host": "광주교통공사",
+        "prize": "음료교환권 5,000원 (100명 추첨)",
+        "deadline": "2026-12-13",
+        "announce": "2026-12-18",
+        "url": "https://www.grtc.co.kr/subway/poll/poll121"
+      },
+      {
+        "no": 13,
+        "title": "국립경국대학교 의과대학 신설 기념 퀴즈 이벤트",
+        "host": "국립경국대학교",
+        "prize": "아이패드 에어11 1명·닌텐도 스위치2 1명·피자 25명·치킨 50명·커피 163명 (총 240명)",
+        "deadline": "2026-12-14",
+        "announce": "2026-12-22",
+        "url": "https://onlinepage.co.kr/2026_gknu_medical/"
+      },
+      {
+        "no": 14,
+        "title": "2026 사회연대경제 캠페인 — 이벤트 01 사회연대경제 능력고사",
+        "host": "행정안전부 × 다음 (운영 ㈜DK비즈니스센터)",
+        "prize": "BBQ 치킨·도미노피자·BHC 치킨(각 20명) / 투썸·이디야 아메리카노(각 100명) / 메가커피 5천원권(100명), 3개 이벤트 합 360명",
+        "deadline": "2026-12-20",
+        "announce": "2026-12-24",
+        "url": "https://campaign.daum-kg.net/2026sse/"
+      },
+      {
+        "no": 15,
+        "title": "2026 사회연대경제 캠페인 — 이벤트 02 함께 사는 세상, 나는 어떤 타입?",
+        "host": "행정안전부 × 다음 (운영 ㈜DK비즈니스센터)",
+        "prize": "이벤트 01과 동일 경품 풀(3개 이벤트 합 360명)",
+        "deadline": "2026-12-20",
+        "announce": "2026-12-24",
+        "url": "https://campaign.daum-kg.net/2026sse/"
+      },
+      {
+        "no": 16,
+        "title": "2026 사회연대경제 캠페인 — 이벤트 03 하나씩 맞춰, 함께 만드는 더 나은 사회 (퍼즐)",
+        "host": "행정안전부 × 다음 (운영 ㈜DK비즈니스센터)",
+        "prize": "이벤트 01과 동일 경품 풀(3개 이벤트 합 360명)",
+        "deadline": "2026-12-20",
+        "announce": "2026-12-24",
+        "url": "https://campaign.daum-kg.net/2026sse/"
       }
     ],
-    "note": "9건 모두 응모 완료 · 발표는 주최 측 개별 연락"
+    "note": "16건 모두 응모 완료 · 발표는 주최 측 개별 연락"
   },
   "papers": {
     "asOf": "12/9 조간 1면",
