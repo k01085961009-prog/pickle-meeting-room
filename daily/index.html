@@ -742,7 +742,7 @@
       html += '<div class="lt-last">' +
         '<div class="lt-last-head">' +
           '<span class="lt-last-title">지난 회차 ' + esc(la.roundLabel || '') +
-            (la.drawDate ? ' · ' + esc(fmtDate(la.drawDate)) : '') + '</span>' +
+            (la.drawDate ? ' (' + esc(fmtDate(la.drawDate)) + ')' : '') + '</span>' +
           (la.prize ? '<span class="lt-prize">' + esc(la.prize) + '</span>' : '') +
         '</div>' +
         ballRow(la.numbers, hits) +
