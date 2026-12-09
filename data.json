@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "dateLabel": "12월 9일 수요일",
-  "updatedLabel": "11:46 갱신",
+  "updatedLabel": "13:54 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -57,24 +57,25 @@
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/9 제출 16건",
+    "asOf": "12/9 제출 22건",
     "summary": {
-      "applied": 16,
+      "applied": 22,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {"won": 0, "lost": 0, "pending": 16},
+    "resultsSummary": {"won": 0, "lost": 0, "pending": 22},
     "upcomingAnnounces": [
       {"date": "2026-12-11", "label": "축평원"},
       {"date": "2026-12-15", "label": "교보"},
       {"date": "2026-12-16", "label": "질병청"},
       {"date": "2026-12-17", "label": "문체부·쌀력고사"},
       {"date": "2026-12-18", "label": "식품·지역N·광주"},
-      {"date": "2026-12-22", "label": "경국대"},
+      {"date": "2026-12-22", "label": "경국대·문학번역원"},
+      {"date": "2026-12-23", "label": "통계청"},
       {"date": "2026-12-24", "label": "행안부"},
       {"date": "2026-12", "label": "인천공항"},
-      {"date": null, "label": "국어원·국무조정·통영"}
+      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE"}
     ],
     "items": [
       {
@@ -249,9 +250,71 @@
         "url": "https://campaign.daum-kg.net/2026sse/",
         "resultStatus": "발표대기",
         "resultNote": "12/24 발표 예정"
+      },
+      {
+        "no": 17,
+        "title": "《스포츠산업 동향》 뉴스레터 만족도 조사 2026",
+        "host": "국민체육진흥공단 한국스포츠과학원",
+        "prize": "메가MGC커피 카푸치노 쿠폰 (200명 추첨)",
+        "deadline": "2026-12-09",
+        "url": "https://form.naver.com/response/8xNQPUR2j6K",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 18,
+        "title": "2026년 11월 분리배출 올바로 알기 퀴즈 이벤트 (연제구)",
+        "host": "부산광역시 연제구",
+        "prize": "문화상품권 (참여자 추첨)",
+        "deadline": "2026-12-09",
+        "url": "https://form.naver.com/response/FK6PWxCVmrW",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 19,
+        "title": "국립현대미술관 뉴스레터 뮤클리 2026 설문조사",
+        "host": "국립현대미술관",
+        "prize": "아티제 모바일금액권 1만원권 (63명)",
+        "deadline": "2026-12-10",
+        "url": "https://form.naver.com/response/9V12TYkBCm7",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 20,
+        "title": "2026년 하반기 대표 웹사이트 이용자 만족도 조사",
+        "host": "한국문학번역원",
+        "prize": "배달의민족 상품권 1만원 (50명 추첨)",
+        "deadline": "2026-12-11",
+        "announce": "2026-12-22",
+        "url": "https://forms.gle/Cpe4AwimesDYkiww7",
+        "resultStatus": "발표대기",
+        "resultNote": "12/22 발표 예정"
+      },
+      {
+        "no": 21,
+        "title": "방송통계포털 12월 OX 퀴즈 이벤트",
+        "host": "통계청",
+        "prize": "온라인 상품권 3만원(1명)·치킨 세트(3명)·커피(200명)",
+        "deadline": "2026-12-21",
+        "announce": "2026-12-23",
+        "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
+        "resultStatus": "발표대기",
+        "resultNote": "12/23 발표 예정"
+      },
+      {
+        "no": 22,
+        "title": "한류 조사연구 아카이브 만족도 조사 (신규 구독 이벤트)",
+        "host": "한국국제문화교류진흥원(KOFICE)",
+        "prize": "투썸플레이스 아메리카노 기프티콘 (30명 추첨)",
+        "deadline": "2026-12-10",
+        "url": "https://forms.gle/Cpe4AwimesDYkiww7",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
       }
     ],
-    "note": "16건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
+    "note": "22건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
   },
   "papers": {
     "asOf": "12/9 조간 1면",
