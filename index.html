@@ -268,7 +268,9 @@
   .sm-anns-label{ flex:0 0 auto; font-size:10.5px; font-weight:700; color:var(--muted); }
   .sm-anns-scroll{
     flex:1 1 auto; min-width:0; display:flex; gap:5px; overflow-x:auto;
-    padding-bottom:2px; -webkit-overflow-scrolling:touch; scrollbar-width:none;
+    padding:0 10px 2px 0; -webkit-overflow-scrolling:touch; scrollbar-width:none;
+    -webkit-mask-image:linear-gradient(to right,#000 88%,rgba(0,0,0,.15));
+    mask-image:linear-gradient(to right,#000 88%,rgba(0,0,0,.15));
   }
   .sm-anns-scroll::-webkit-scrollbar{ display:none; }
   .sm-ann{
