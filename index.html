@@ -244,6 +244,57 @@
   }
   .sm-more:active{ background:#FFE7EF; }
 
+  /* 응모 결과 현황 · 발표 일정 */
+  .sm-summary{ display:flex; gap:6px; margin:0 0 10px; }
+  .sm-sum{
+    flex:1 1 0; border-radius:13px; padding:7px 4px 6px; text-align:center;
+    background:#FCF7F9; border:1px solid transparent;
+  }
+  .sm-sum .n{
+    display:block; font-size:19px; font-weight:800; line-height:1.1;
+    letter-spacing:-.02em; color:#9E858E; font-variant-numeric:tabular-nums;
+  }
+  .sm-sum .l{ display:block; font-size:10.5px; font-weight:700; color:var(--muted); margin-top:1px; }
+  .sm-sum.won{ background:#FFE9F1; border-color:#FFD6E4; }
+  .sm-sum.won .n{ color:#D8385F; }
+  .sm-sum.won .l{ color:#B3466A; }
+  .sm-sum.lost{ background:#F5F1F3; border-color:#EFE7EA; }
+  .sm-sum.lost .n{ color:#A7939B; }
+  .sm-sum.pend{ background:#F0EDFB; border-color:#E7E2F8; }
+  .sm-sum.pend .n{ color:#6B5FB0; }
+  .sm-sum.pend .l{ color:#7C71B8; }
+
+  .sm-anns{ display:flex; align-items:center; gap:7px; margin:0 0 10px; }
+  .sm-anns-label{ flex:0 0 auto; font-size:10.5px; font-weight:700; color:var(--muted); }
+  .sm-anns-scroll{
+    flex:1 1 auto; min-width:0; display:flex; gap:5px; overflow-x:auto;
+    padding-bottom:2px; -webkit-overflow-scrolling:touch; scrollbar-width:none;
+  }
+  .sm-anns-scroll::-webkit-scrollbar{ display:none; }
+  .sm-ann{
+    flex:0 0 auto; display:inline-flex; align-items:baseline; gap:3px;
+    background:#EFF3FF; border-radius:8px; padding:2px 7px;
+    font-size:10.5px; font-weight:600; color:#5C6B8A; line-height:1.5; white-space:nowrap;
+  }
+  .sm-ann b{ font-weight:800; color:#39619E; }
+  .sm-ann.tbd{ background:#F4F1F2; color:#9E858E; }
+  .sm-ann.tbd b{ color:#8C7780; }
+
+  .sm-line{ display:flex; align-items:flex-start; gap:6px; }
+  .sm-line .sm-title{ flex:1 1 auto; min-width:0; }
+  .sm-rbadge{
+    flex:0 0 auto; margin-top:1px; font-size:10px; font-weight:800; line-height:1.4;
+    border-radius:7px; padding:2px 6px; white-space:nowrap; letter-spacing:-.01em;
+    background:#F0EDFB; color:#6B5FB0;
+  }
+  .sm-rbadge.won{ background:#FFDCE8; color:#B3214C; }
+  .sm-rbadge.lost{ background:#F3F0F1; color:#9E858E; }
+  .sm-item.won{ background:#FFF6FA; border-radius:14px; padding-left:8px; padding-right:8px; margin:0 -2px; }
+  .sm-tag.res{ background:#F3F5FB; color:#5C6B8A; }
+  .sm-tag.res.pend{ background:#F0EDFB; color:#6B5FB0; }
+  .sm-tag.res.won{ background:#FFE9F1; color:#B3214C; font-weight:700; }
+  .sm-tag.res.lost{ background:#F3F0F1; color:#9E858E; }
+
   /* music */
   .song + .song{ margin-top:12px; padding-top:12px; border-top:1px dashed var(--line); }
   .song-title{ font-size:14px; font-weight:750; color:#3F2A34; }
@@ -584,9 +635,23 @@
     return { text: 'D-' + diff, close: diff <= 1 };
   }
 
+  function resClass(st){
+    if (st === '당첨') return 'won';
+    if (st === '미당첨') return 'lost';
+    return 'pend';
+  }
+
   function cardSsalmeok(s){
     if (!s || !s.items || !s.items.length) return '';
     var sum = s.summary || {};
+    var tally = s.resultsSummary;
+    if (!tally || tally.won == null){
+      tally = { won: 0, lost: 0, pending: 0 };
+      s.items.forEach(function(it){
+        tally[resClass(it.resultStatus || '발표대기') === 'won' ? 'won' :
+              (resClass(it.resultStatus || '발표대기') === 'lost' ? 'lost' : 'pending')] += 1;
+      });
+    }
     var LIMIT = 5;
     var html = '<section class="card">' + head('🎁', s.title || '쌀먹 응모', s.asOf || '');
     html += '<div class="sm-badges">';
@@ -594,22 +659,47 @@
     if (sum.naverpay) html += '<span class="sm-badge">네이버페이 <b>' + esc(sum.naverpay) + '</b>' +
       (sum.naverpayBalance ? '<i>' + esc(sum.naverpayBalance) + '</i>' : '') + '</span>';
     if (sum.panelnow) html += '<span class="sm-badge">패널나우 <b>' + esc(sum.panelnow) + '</b></span>';
-    html += '</div><div class="sm-list">';
+    html += '</div>';
+
+    html += '<div class="sm-summary" role="group" aria-label="응모 결과 현황">' +
+      '<div class="sm-sum won"><span class="n">' + esc(tally.won) + '</span><span class="l">당첨</span></div>' +
+      '<div class="sm-sum lost"><span class="n">' + esc(tally.lost) + '</span><span class="l">미당첨</span></div>' +
+      '<div class="sm-sum pend"><span class="n">' + esc(tally.pending) + '</span><span class="l">발표대기</span></div>' +
+      '</div>';
+
+    if (s.upcomingAnnounces && s.upcomingAnnounces.length){
+      html += '<div class="sm-anns"><span class="sm-anns-label">발표일</span>' +
+        '<div class="sm-anns-scroll">';
+      s.upcomingAnnounces.forEach(function(a){
+        html += '<span class="sm-ann' + (a.date ? '' : ' tbd') + '">' +
+          '<b>' + (a.date ? esc(fmtDate(a.date)) : '미정') + '</b>' +
+          '<span>' + esc(a.label) + '</span></span>';
+      });
+      html += '</div></div>';
+    }
+
+    html += '<div class="sm-list">';
     s.items.forEach(function(it, i){
       var dd = dday(it.deadline);
+      var st = it.resultStatus || '발표대기';
+      var c = resClass(st);
       var title = esc(it.title) + (it.url ? '<span class="go">↗</span>' : '');
-      html += '<div class="sm-item"' + (i >= LIMIT ? ' data-extra hidden' : '') + '>' +
+      html += '<div class="sm-item' + (c === 'won' ? ' won' : '') + '"' +
+        (i >= LIMIT ? ' data-extra hidden' : '') + '>' +
         '<span class="sm-no">' + esc(it.no || (i + 1)) + '</span>' +
         '<div class="sm-body">' +
-          (it.url
-            ? '<a class="sm-title" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + title + '</a>'
-            : '<span class="sm-title">' + title + '</span>') +
+          '<div class="sm-line">' +
+            (it.url
+              ? '<a class="sm-title" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + title + '</a>'
+              : '<span class="sm-title">' + title + '</span>') +
+            '<span class="sm-rbadge ' + c + '">' + esc(st) + '</span>' +
+          '</div>' +
           '<div class="sm-meta"><span class="host">' + esc(it.host) + '</span>' +
             (it.prize ? ' · ' + esc(it.prize) : '') + '</div>' +
           '<div class="sm-foot">' +
             (it.deadline ? '<span class="sm-tag' + (dd && dd.close ? ' close' : '') + '">마감 ' +
               esc(fmtDate(it.deadline)) + (dd && dd.text ? ' · ' + dd.text : '') + '</span>' : '') +
-            (it.announce ? '<span class="sm-tag ann">발표 ' + esc(fmtDate(it.announce)) + '</span>' : '') +
+            (it.resultNote ? '<span class="sm-tag res ' + c + '">' + esc(it.resultNote) + '</span>' : '') +
           '</div>' +
         '</div></div>';
     });
