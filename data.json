@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "dateLabel": "12월 9일 수요일",
-  "updatedLabel": "15:14 갱신",
+  "updatedLabel": "17:23 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -54,6 +54,35 @@
       { "name": "원/달러", "tick": "USD/KRW", "value": "1,318.40", "change": "+0.19%", "dir": "up" }
     ],
     "note": "미국 선물은 12/9 06:40 KST, 환율은 06:50 KST, 야간선물은 06:00 마감(주간 종가 820.75 대비) 기준"
+  },
+  "lotto": {
+    "title": "로또 6/45",
+    "roundLabel": "제1254회",
+    "drawDate": "2026-12-12",
+    "drawLabel": "12/12(토) 추첨",
+    "status": "추첨 대기",
+    "statusKind": "wait",
+    "games": [
+      { "id": "A", "numbers": [3, 11, 19, 24, 33, 42] },
+      { "id": "B", "numbers": [5, 14, 21, 28, 37, 44] },
+      { "id": "C", "numbers": [2, 9, 17, 26, 35, 41] },
+      { "id": "D", "numbers": [7, 13, 22, 30, 38, 45] },
+      { "id": "E", "numbers": [4, 16, 23, 29, 34, 40] }
+    ],
+    "last": {
+      "roundLabel": "제1253회",
+      "drawDate": "2026-12-05",
+      "game": "C",
+      "numbers": [6, 7, 9, 16, 31, 41],
+      "matched": [6, 16, 41],
+      "result": "당첨",
+      "prize": "5등 · 5,000원"
+    },
+    "routine": [
+      { "when": "토 21:00", "what": "결과 대조" },
+      { "when": "일 18:00", "what": "새 5게임 구매" }
+    ],
+    "note": "5게임 5,000원 · 매주 새 번호로 구매해 결과까지 챙겨요"
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
