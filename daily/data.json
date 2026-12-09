@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "dateLabel": "12월 9일 수요일",
-  "updatedLabel": "07:10 갱신",
+  "updatedLabel": "11:12 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -54,6 +54,100 @@
       { "name": "원/달러", "tick": "USD/KRW", "value": "1,318.40", "change": "+0.19%", "dir": "up" }
     ],
     "note": "미국 선물은 12/9 06:40 KST, 환율은 06:50 KST, 야간선물은 06:00 마감(주간 종가 820.75 대비) 기준"
+  },
+  "ssalmeok": {
+    "title": "쌀먹 응모",
+    "asOf": "12/9 12:30까지 제출분",
+    "summary": {
+      "applied": 9,
+      "naverpay": "+11원",
+      "naverpayBalance": "잔액 140원",
+      "panelnow": "38P"
+    },
+    "items": [
+      {
+        "no": 1,
+        "title": "2026 인공지능 말평 이용자 만족도 조사",
+        "host": "국립국어원",
+        "prize": "네이버페이 포인트 (성실 응답자 선착순)",
+        "deadline": "2026-12-09",
+        "announce": null,
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScgJ9IwRxTUjYTOd2WMw6xgLeEi7FQ_nbO6hMIrnJ2qQ3IGIQ/viewform"
+      },
+      {
+        "no": 2,
+        "title": "홍보만족도조사 EVENT — 2026년, 축평원과 함께한 순간을 돌아봐요!",
+        "host": "축산물품질평가원",
+        "prize": "투썸플레이스 5,000원권 (40명)",
+        "deadline": "2026-12-10",
+        "announce": "2026-12-11",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA/viewform"
+      },
+      {
+        "no": 3,
+        "title": "2026 소통채널 만족도 조사",
+        "host": "국무조정실·국무총리실",
+        "prize": "네이버페이 1만원 (550명)",
+        "deadline": "2026-12-14",
+        "announce": null,
+        "url": "https://form.naver.com/response/AOMyFsxvyFC"
+      },
+      {
+        "no": 4,
+        "title": "국민 제안 캠페인 건강 궁금증 톡(Talk) 이벤트",
+        "host": "질병관리청",
+        "prize": "모바일 커피 쿠폰 2만원권 (50명)",
+        "deadline": "2026-12-09 18:00",
+        "announce": "2026-12-16",
+        "url": "https://form.naver.com/response/A9ez79gXKd2"
+      },
+      {
+        "no": 5,
+        "title": "통영 명품 수산물 선정 설문조사",
+        "host": "통영시",
+        "prize": "스타벅스 5,000원 (100명)",
+        "deadline": "2026-12-11 09:00",
+        "announce": null,
+        "url": "https://form.naver.com/response/JNGZ0eABOxH"
+      },
+      {
+        "no": 6,
+        "title": "[식품이력퀴즈 이벤트] 이력제품 찾아보자!",
+        "host": "식품안전정보원",
+        "prize": "아이스 아메리카노 (100명)",
+        "deadline": "2026-12-14",
+        "announce": "2026-12-18",
+        "url": "https://form.naver.com/response/HrPu3fyxJx1"
+      },
+      {
+        "no": 7,
+        "title": "소년보호기관 교직원 응원 이벤트 — 마음을 두드리는 100자",
+        "host": "교보교육재단",
+        "prize": "모바일 커피 상품권 1만원 (300명)",
+        "deadline": "2026-12-10 24:00",
+        "announce": "2026-12-15",
+        "url": "https://www.kbedu.or.kr/event/2026/juvenile-support/index.html"
+      },
+      {
+        "no": 8,
+        "title": "2026 정부 디지털 소통 활동 온라인 평가",
+        "host": "문화체육관광부 국민소통실",
+        "prize": "디지털 온누리상품권 3만원 (50명) / 커피 교환권 (450명)",
+        "deadline": "2026-12-13",
+        "announce": "2026-12-17",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform"
+      },
+      {
+        "no": 9,
+        "title": "인천국제공항공사 사회공헌 전략 설문조사",
+        "host": "인천국제공항공사",
+        "prize": "기프티콘 1만원 상당 (300명)",
+        "deadline": "2026-12-09",
+        "announce": "2026-12 중 (공사 홈페이지 공지)",
+        "url": "https://form.naver.com/response/4eB7DF26rdL"
+      }
+    ],
+    "note": "9건 모두 응모 완료 · 발표는 주최 측 개별 연락"
   },
   "papers": {
     "asOf": "12/9 조간 1면",
