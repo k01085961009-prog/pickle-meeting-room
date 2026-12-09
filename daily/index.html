@@ -561,11 +561,16 @@
   }
 
   function fmtDate(v){
-    var m = String(v == null ? '' : v).match(/^(\d{4})-(\d{2})-(\d{2})(?:[\sT]+(.*))?$/);
-    if (!m) return String(v == null ? '' : v);
-    var out = Number(m[2]) + '/' + Number(m[3]);
-    if (m[4]) out += ' ' + m[4];
-    return out;
+    var s = String(v == null ? '' : v);
+    var m = s.match(/^(\d{4})-(\d{2})-(\d{2})(?:[\sT]+(.*))?$/);
+    if (m){
+      var out = Number(m[2]) + '/' + Number(m[3]);
+      if (m[4]) out += ' ' + m[4];
+      return out;
+    }
+    var ym = s.match(/^(\d{4})-(\d{2})(?!-)/);
+    if (ym) return Number(ym[2]) + '월' + s.slice(7);
+    return s;
   }
   function dday(v){
     var m = String(v == null ? '' : v).match(/^(\d{4})-(\d{2})-(\d{2})/);
