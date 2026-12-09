@@ -205,6 +205,59 @@
   .bar-note{ display:flex; justify-content:space-between; font-size:11.5px; color:var(--muted); }
   .bar-note b{ color:#C93E63; font-weight:700; }
 
+  /* lotto (로또 6/45) */
+  .lt-top{ display:flex; align-items:center; gap:8px; margin-bottom:9px; }
+  .lt-when{ flex:1 1 auto; min-width:0; font-size:12px; font-weight:600; color:var(--ink-2); }
+  .lt-when b{ color:#C93E63; font-weight:800; }
+  .lt-status{
+    flex:0 0 auto; font-size:10.5px; font-weight:800; line-height:1.5;
+    border-radius:8px; padding:2px 7px; background:#F0EDFB; color:#6B5FB0; white-space:nowrap;
+  }
+  .lt-status.done{ background:#FFE9F1; color:#B3214C; }
+  .lt-games{ display:flex; flex-direction:column; gap:6px; }
+  .lt-game{ display:flex; align-items:center; gap:7px; }
+  .lt-id{ flex:0 0 15px; text-align:center; font-size:10.5px; font-weight:800; color:#C4597C; }
+  .lt-balls{ display:flex; gap:6px; flex-wrap:nowrap; align-items:center; }
+  .ball{
+    position:relative; flex:0 0 auto;
+    width:clamp(25px,7.4vw,29px); height:clamp(25px,7.4vw,29px);
+    border-radius:50%; display:flex; align-items:center; justify-content:center;
+    font-size:clamp(11px,3.3vw,12.5px); font-weight:800; line-height:1; color:#fff;
+    letter-spacing:-.02em; font-variant-numeric:tabular-nums;
+    text-shadow:0 1px 1px rgba(0,0,0,.22);
+    box-shadow:inset 0 -2px 3px rgba(0,0,0,.13), 0 1px 2px rgba(0,0,0,.10);
+  }
+  .ball.y{ background:#FBC400; }
+  .ball.b{ background:#69C8F2; }
+  .ball.r{ background:#FF7272; }
+  .ball.gy{ background:#AAAAAA; }
+  .ball.gr{ background:#B0D840; }
+  .ball.hit::after{
+    content:"\2713"; position:absolute; top:-4px; right:-5px;
+    width:13px; height:13px; border-radius:50%; border:1.5px solid #fff;
+    background:#E8688D; color:#fff; font-size:8px; font-weight:900; line-height:1;
+    display:flex; align-items:center; justify-content:center; text-shadow:none;
+  }
+  .lt-last{
+    margin-top:11px; padding:9px 11px 10px; border-radius:14px;
+    background:#FCF7F9; border:1px solid #F7E9EE;
+  }
+  .lt-last-head{ display:flex; align-items:center; gap:6px; margin-bottom:7px; }
+  .lt-last-title{ flex:1 1 auto; min-width:0; font-size:11.5px; font-weight:700; color:var(--ink-2); }
+  .lt-prize{
+    flex:0 0 auto; font-size:10.5px; font-weight:800; line-height:1.5; white-space:nowrap;
+    border-radius:8px; padding:2px 7px; background:#FFDCE8; color:#B3214C;
+  }
+  .lt-last-balls{ margin-bottom:6px; }
+  .lt-last-note{ font-size:11px; color:var(--muted); line-height:1.45; }
+  .lt-routine{ display:flex; flex-wrap:wrap; gap:5px; margin-top:10px; }
+  .lt-chip{
+    display:inline-flex; align-items:baseline; gap:4px;
+    font-size:10.5px; font-weight:600; color:#8C7780; line-height:1.55;
+    background:#F6F1F3; border-radius:7px; padding:2px 7px; white-space:nowrap;
+  }
+  .lt-chip i{ font-style:normal; font-weight:800; color:#C4597C; }
+
   /* ssalmeok (쌀먹 응모) */
   .sm-badges{ display:flex; flex-wrap:wrap; gap:6px; margin-bottom:9px; }
   .sm-badge{
@@ -637,6 +690,81 @@
     return { text: 'D-' + diff, close: diff <= 1 };
   }
 
+  /* lotto 6/45 */
+  function ballColor(n){
+    n = Number(n);
+    if (n <= 10) return 'y';
+    if (n <= 20) return 'b';
+    if (n <= 30) return 'r';
+    if (n <= 40) return 'gy';
+    return 'gr';
+  }
+  function ball(n, hit){
+    return '<span class="ball ' + ballColor(n) + (hit ? ' hit' : '') + '">' + esc(n) + '</span>';
+  }
+  function ballRow(numbers, hits){
+    var h = (hits || []).map(Number);
+    return '<div class="lt-balls">' + (numbers || []).map(function(n){
+      return ball(n, h.indexOf(Number(n)) >= 0);
+    }).join('') + '</div>';
+  }
+  function hitText(hits){
+    if (!hits || !hits.length) return '일치 없음';
+    return hits.join('·') + ' ' + hits.length + '개 일치';
+  }
+  function cardLotto(l){
+    if (!l || !l.games || !l.games.length) return '';
+    var dd = dday(l.drawDate);
+    var ddText = '';
+    if (dd && dd.text){
+      if (dd.text === 'D-DAY') ddText = '오늘 추첨';
+      else if (dd.text.charAt(0) === 'D') ddText = dd.text;
+    }
+    var html = '<section class="card">' + head('🎱', l.title || '로또 6/45', l.roundLabel || '');
+    html += '<div class="lt-top"><span class="lt-when">' +
+      esc(l.drawLabel || fmtDate(l.drawDate)) +
+      (ddText ? ' · <b>' + esc(ddText) + '</b>' : '') +
+      '</span>' +
+      (l.status ? '<span class="lt-status' + (l.statusKind === 'done' ? ' done' : '') + '">' +
+        esc(l.status) + '</span>' : '') +
+      '</div>';
+
+    html += '<div class="lt-games">';
+    l.games.forEach(function(g){
+      html += '<div class="lt-game"><span class="lt-id">' + esc(g.id) + '</span>' +
+        ballRow(g.numbers, g.matched) + '</div>';
+    });
+    html += '</div>';
+
+    if (l.last){
+      var la = l.last;
+      var hits = (la.matched || []).map(Number);
+      html += '<div class="lt-last">' +
+        '<div class="lt-last-head">' +
+          '<span class="lt-last-title">지난 회차 ' + esc(la.roundLabel || '') +
+            (la.drawDate ? ' · ' + esc(fmtDate(la.drawDate)) : '') + '</span>' +
+          (la.prize ? '<span class="lt-prize">' + esc(la.prize) + '</span>' : '') +
+        '</div>' +
+        ballRow(la.numbers, hits) +
+        '<div class="lt-last-note">' +
+          (la.game ? esc(la.game) + '게임 ' : '') +
+          hitText(hits) +
+          (la.result ? ' · ' + esc(la.result) : '') +
+        '</div>' +
+      '</div>';
+    }
+
+    if (l.routine && l.routine.length){
+      html += '<div class="lt-routine">';
+      l.routine.forEach(function(r){
+        html += '<span class="lt-chip"><i>' + esc(r.when) + '</i>' + esc(r.what) + '</span>';
+      });
+      html += '</div>';
+    }
+    if (l.note) html += sub(l.note);
+    return html + '</section>';
+  }
+
   function resClass(st){
     if (st === '당첨') return 'won';
     if (st === '미당첨') return 'lost';
@@ -741,6 +869,7 @@
     var html = '';
     html += cardWeather(d.weather);
     html += cardMarket(d.market);
+    html += cardLotto(d.lotto);
     html += cardSsalmeok(d.ssalmeok);
     html += cardPapers(d.papers);
     html += cardLions(d.lions);
