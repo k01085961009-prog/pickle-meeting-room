@@ -741,8 +741,7 @@
       var hits = (la.matched || []).map(Number);
       html += '<div class="lt-last">' +
         '<div class="lt-last-head">' +
-          '<span class="lt-last-title">지난 회차 ' + esc(la.roundLabel || '') +
-            (la.drawDate ? ' (' + esc(fmtDate(la.drawDate)) + ')' : '') + '</span>' +
+          '<span class="lt-last-title">지난 회차 ' + esc(la.roundLabel || '') + '</span>' +
           (la.prize ? '<span class="lt-prize">' + esc(la.prize) + '</span>' : '') +
         '</div>' +
         ballRow(la.numbers, hits) +
@@ -750,6 +749,7 @@
           (la.game ? esc(la.game) + '게임 ' : '') +
           hitText(hits) +
           (la.result ? ' · ' + esc(la.result) : '') +
+          (la.drawDate ? ' · ' + esc(fmtDate(la.drawDate)) + ' 추첨' : '') +
         '</div>' +
       '</div>';
     }
