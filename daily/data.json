@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "dateLabel": "12월 9일 수요일",
-  "updatedLabel": "11:40 갱신",
+  "updatedLabel": "11:46 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -64,6 +64,18 @@
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
+    "resultsSummary": {"won": 0, "lost": 0, "pending": 16},
+    "upcomingAnnounces": [
+      {"date": "2026-12-11", "label": "축평원"},
+      {"date": "2026-12-15", "label": "교보"},
+      {"date": "2026-12-16", "label": "질병청"},
+      {"date": "2026-12-17", "label": "문체부·쌀력고사"},
+      {"date": "2026-12-18", "label": "식품·지역N·광주"},
+      {"date": "2026-12-22", "label": "경국대"},
+      {"date": "2026-12-24", "label": "행안부"},
+      {"date": "2026-12", "label": "인천공항"},
+      {"date": null, "label": "국어원·국무조정·통영"}
+    ],
     "items": [
       {
         "no": 1,
@@ -71,7 +83,9 @@
         "host": "국립국어원",
         "prize": "네이버페이 포인트 (성실 응답자 선착순)",
         "deadline": "2026-12-09",
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLScgJ9IwRxTUjYTOd2WMw6xgLeEi7FQ_nbO6hMIrnJ2qQ3IGIQ/viewform"
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScgJ9IwRxTUjYTOd2WMw6xgLeEi7FQ_nbO6hMIrnJ2qQ3IGIQ/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
       },
       {
         "no": 2,
@@ -80,7 +94,9 @@
         "prize": "투썸플레이스 5,000원권 (40명)",
         "deadline": "2026-12-10",
         "announce": "2026-12-11",
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA/viewform"
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/11 발표 예정"
       },
       {
         "no": 3,
@@ -88,7 +104,9 @@
         "host": "국무조정실·국무총리실",
         "prize": "네이버페이 1만원 (550명)",
         "deadline": "2026-12-14",
-        "url": "https://form.naver.com/response/AOMyFsxvyFC"
+        "url": "https://form.naver.com/response/AOMyFsxvyFC",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
       },
       {
         "no": 4,
@@ -97,7 +115,9 @@
         "prize": "모바일 커피 쿠폰 2만원권 (50명)",
         "deadline": "2026-12-09 18:00",
         "announce": "2026-12-16",
-        "url": "https://form.naver.com/response/A9ez79gXKd2"
+        "url": "https://form.naver.com/response/A9ez79gXKd2",
+        "resultStatus": "발표대기",
+        "resultNote": "12/16 발표 예정"
       },
       {
         "no": 5,
@@ -105,7 +125,9 @@
         "host": "통영시",
         "prize": "스타벅스 5,000원 (100명)",
         "deadline": "2026-12-11 09:00",
-        "url": "https://form.naver.com/response/JNGZ0eABOxH"
+        "url": "https://form.naver.com/response/JNGZ0eABOxH",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
       },
       {
         "no": 6,
@@ -114,7 +136,9 @@
         "prize": "아이스 아메리카노 (100명)",
         "deadline": "2026-12-14",
         "announce": "2026-12-18",
-        "url": "https://form.naver.com/response/HrPu3fyxJx1"
+        "url": "https://form.naver.com/response/HrPu3fyxJx1",
+        "resultStatus": "발표대기",
+        "resultNote": "12/18 발표 예정"
       },
       {
         "no": 7,
@@ -123,7 +147,9 @@
         "prize": "모바일 커피 상품권 1만원 (300명)",
         "deadline": "2026-12-10 24:00",
         "announce": "2026-12-15",
-        "url": "https://www.kbedu.or.kr/event/2026/juvenile-support/index.html"
+        "url": "https://www.kbedu.or.kr/event/2026/juvenile-support/index.html",
+        "resultStatus": "발표대기",
+        "resultNote": "12/15 발표 예정"
       },
       {
         "no": 8,
@@ -132,7 +158,9 @@
         "prize": "디지털 온누리상품권 3만원 (50명) / 커피 교환권 (450명)",
         "deadline": "2026-12-13",
         "announce": "2026-12-17",
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform"
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/17 발표 예정"
       },
       {
         "no": 9,
@@ -141,7 +169,9 @@
         "prize": "기프티콘 1만원 상당 (300명)",
         "deadline": "2026-12-09",
         "announce": "2026-12 중 (공사 홈페이지 공지)",
-        "url": "https://form.naver.com/response/4eB7DF26rdL"
+        "url": "https://form.naver.com/response/4eB7DF26rdL",
+        "resultStatus": "발표대기",
+        "resultNote": "12월 중 공지"
       },
       {
         "no": 10,
@@ -150,7 +180,9 @@
         "prize": "네이버페이 포인트 5,000원권 (1,000명 추첨)",
         "deadline": "2026-12-14",
         "announce": "2026-12-17",
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform"
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/17 발표 예정"
       },
       {
         "no": 11,
@@ -159,7 +191,9 @@
         "prize": "이디야커피 HOT 아메리카노 (100명) / 카카오톡 선물하기 3만원권 (10명)",
         "deadline": "2026-12-16",
         "announce": "2026-12-18",
-        "url": "https://forms.gle/muEPYC9Xp81wTVfB8"
+        "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
+        "resultStatus": "발표대기",
+        "resultNote": "12/18 발표 예정"
       },
       {
         "no": 12,
@@ -168,7 +202,9 @@
         "prize": "음료교환권 5,000원 (100명 추첨)",
         "deadline": "2026-12-13",
         "announce": "2026-12-18",
-        "url": "https://www.grtc.co.kr/subway/poll/poll121"
+        "url": "https://www.grtc.co.kr/subway/poll/poll121",
+        "resultStatus": "발표대기",
+        "resultNote": "12/18 발표 예정"
       },
       {
         "no": 13,
@@ -177,7 +213,9 @@
         "prize": "아이패드 에어11 1명·닌텐도 스위치2 1명·피자 25명·치킨 50명·커피 163명 (총 240명)",
         "deadline": "2026-12-14",
         "announce": "2026-12-22",
-        "url": "https://onlinepage.co.kr/2026_gknu_medical/"
+        "url": "https://onlinepage.co.kr/2026_gknu_medical/",
+        "resultStatus": "발표대기",
+        "resultNote": "12/22 발표 예정"
       },
       {
         "no": 14,
@@ -186,7 +224,9 @@
         "prize": "BBQ 치킨·도미노피자·BHC 치킨(각 20명) / 투썸·이디야 아메리카노(각 100명) / 메가커피 5천원권(100명), 3개 이벤트 합 360명",
         "deadline": "2026-12-20",
         "announce": "2026-12-24",
-        "url": "https://campaign.daum-kg.net/2026sse/"
+        "url": "https://campaign.daum-kg.net/2026sse/",
+        "resultStatus": "발표대기",
+        "resultNote": "12/24 발표 예정"
       },
       {
         "no": 15,
@@ -195,7 +235,9 @@
         "prize": "이벤트 01과 동일 경품 풀(3개 이벤트 합 360명)",
         "deadline": "2026-12-20",
         "announce": "2026-12-24",
-        "url": "https://campaign.daum-kg.net/2026sse/"
+        "url": "https://campaign.daum-kg.net/2026sse/",
+        "resultStatus": "발표대기",
+        "resultNote": "12/24 발표 예정"
       },
       {
         "no": 16,
@@ -204,10 +246,12 @@
         "prize": "이벤트 01과 동일 경품 풀(3개 이벤트 합 360명)",
         "deadline": "2026-12-20",
         "announce": "2026-12-24",
-        "url": "https://campaign.daum-kg.net/2026sse/"
+        "url": "https://campaign.daum-kg.net/2026sse/",
+        "resultStatus": "발표대기",
+        "resultNote": "12/24 발표 예정"
       }
     ],
-    "note": "16건 모두 응모 완료 · 발표는 주최 측 개별 연락"
+    "note": "16건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
   },
   "papers": {
     "asOf": "12/9 조간 1면",
