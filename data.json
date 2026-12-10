@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "dateLabel": "12월 10일 목요일",
-  "updatedLabel": "12월 10일 목요일 10:05 갱신",
+  "updatedLabel": "11:32 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -248,75 +248,29 @@
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/10 제출 43건",
+    "asOf": "12/10 제출 50건",
     "summary": {
-      "applied": 43,
+      "applied": 50,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {
-      "won": 0,
-      "lost": 0,
-      "pending": 43
-    },
+    "resultsSummary": {"won": 0, "lost": 0, "pending": 50},
     "upcomingAnnounces": [
-      {
-        "date": "2026-12",
-        "label": "인천공항"
-      },
-      {
-        "date": "2026-12-11",
-        "label": "축평원"
-      },
-      {
-        "date": "2026-12-14",
-        "label": "포천"
-      },
-      {
-        "date": "2026-12-15",
-        "label": "교보"
-      },
-      {
-        "date": "2026-12-16",
-        "label": "질병청"
-      },
-      {
-        "date": "2026-12-17",
-        "label": "문체부·쌀력고사"
-      },
-      {
-        "date": "2026-12-18",
-        "label": "식품·지역N·광주·모두의카드"
-      },
-      {
-        "date": "2026-12-21",
-        "label": "계양·서초"
-      },
-      {
-        "date": "2026-12-22",
-        "label": "경국대·문학번역원"
-      },
-      {
-        "date": "2026-12-23",
-        "label": "통계청·양평"
-      },
-      {
-        "date": "2026-12-24",
-        "label": "행안부"
-      },
-      {
-        "date": "2027-01-07",
-        "label": "부산관광"
-      },
-      {
-        "date": "2027-01-08",
-        "label": "국가정상화"
-      },
-      {
-        "date": null,
-        "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕"
-      }
+      {"date": "2026-12-11", "label": "축평원"},
+      {"date": "2026-12-14", "label": "포천·환경산업기술원"},
+      {"date": "2026-12-15", "label": "교보·인천 아이맵"},
+      {"date": "2026-12-16", "label": "질병청"},
+      {"date": "2026-12-17", "label": "문체부·쌀력고사"},
+      {"date": "2026-12-18", "label": "식품·지역N·광주·모두의카드"},
+      {"date": "2026-12-21", "label": "계양·서초"},
+      {"date": "2026-12-22", "label": "경국대·문학번역원"},
+      {"date": "2026-12-23", "label": "통계청·양평군"},
+      {"date": "2026-12-24", "label": "행안부"},
+      {"date": "2027-01-07", "label": "부산관광"},
+      {"date": "2027-01-08", "label": "대한민국"},
+      {"date": "2026-12", "label": "인천공항"},
+      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃"}
     ],
     "items": [
       {
@@ -707,7 +661,7 @@
         "deadline": "2026-12-15 17:00",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
         "resultStatus": "발표대기",
-        "resultNote": "당첨자 개별 연락"
+        "resultNote": "발표일 미정"
       },
       {
         "no": 38,
@@ -717,7 +671,7 @@
         "deadline": "2026-12-17",
         "url": "https://form.naver.com/response/Ab8mFY6c0tH",
         "resultStatus": "발표대기",
-        "resultNote": "투표 종료 후 1주일 이내"
+        "resultNote": "발표일 미정"
       },
       {
         "no": 39,
@@ -725,9 +679,10 @@
         "host": "양평군",
         "prize": "모바일 편의점 상품권 1만원권 (200명)",
         "deadline": "2026-12-18 23:30",
+        "announce": "2026-12-23",
         "url": "https://form.naver.com/response/AXwqcHBrOdW",
         "resultStatus": "발표대기",
-        "resultNote": "12/12-23 발표 예정"
+        "resultNote": "12/23 발표 예정"
       },
       {
         "no": 40,
@@ -755,9 +710,10 @@
         "host": "대한민국 정부 (문화체육관광부 국민소통실)",
         "prize": "장보기 상품권 1만원 상당 (5명) / 문화 상품권 5,000원 상당 (20명) / 편의점 이용권 2,000원 상당 (175명)",
         "deadline": "2026-12-31",
+        "announce": "2027-01-08",
         "url": "https://form.naver.com/response/ELzF1DEjgGU",
         "resultStatus": "발표대기",
-        "resultNote": "2027.01-08 발표 예정"
+        "resultNote": "1/8 발표 예정"
       },
       {
         "no": 43,
@@ -768,9 +724,81 @@
         "url": "https://form.naver.com/response/LHr6TKmacam",
         "resultStatus": "발표대기",
         "resultNote": "발표일 미정"
+      },
+      {
+        "no": 44,
+        "title": "2026년 한국환경산업기술원 홈페이지 사용자 만족도 조사",
+        "host": "한국환경산업기술원",
+        "prize": "샴푸+클렌징바 세트 (160명)",
+        "deadline": "2026-12-10",
+        "announce": "2026-12-14",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScBc-RLUVVxFAZGqHG4j0mhwkf5S2mqt_Rfpha9KyCdDxMiCA/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/14 발표 예정"
+      },
+      {
+        "no": 45,
+        "title": "광주교통공사 혁신ESG 우수사례 시민투표",
+        "host": "광주교통공사",
+        "prize": "음료 교환권 (120명)",
+        "deadline": "2026-12-10",
+        "url": "https://www.grtc.co.kr/subway/poll/poll123",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 46,
+        "title": "2026년 재정경제부 정책 MVP 국민투표",
+        "host": "재정경제부",
+        "prize": "2만 원 상당 기프티콘 (100명)",
+        "deadline": "2026-12-11 23:59",
+        "url": "https://finance.opentest.kr",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 47,
+        "title": "경기도의회 홈페이지 만족도 설문조사",
+        "host": "경기도의회",
+        "prize": "커피 기프티콘 (100명)",
+        "deadline": "2026-12-18",
+        "url": "https://form.naver.com/response/JW5aCRYrKp9",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 48,
+        "title": "2026년 12월 홈페이지 퀴즈 이벤트 (동학농민혁명기념재단)",
+        "host": "동학농민혁명기념재단",
+        "prize": "네이버페이 1만원 상품권",
+        "deadline": "2026-12-25",
+        "url": "https://1894.or.kr/main/?menu=346&mode=write&no=23",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 49,
+        "title": "2026 소식지 「녹두꽃」 만족도 조사",
+        "host": "동학농민혁명기념재단",
+        "prize": "기프티콘 (인원·품목 공고 참고)",
+        "deadline": "2026-12-25",
+        "url": "https://form.naver.com/response/E0yiMdrUazm",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 50,
+        "title": "인천광역시 공간정보포털 아이맵(I-MAP) 서비스 이용 만족도 조사",
+        "host": "인천광역시",
+        "prize": "커피쿠폰 5천원권 (50명)",
+        "deadline": "2026-12-13",
+        "announce": "2026-12-15",
+        "url": "https://imap.incheon.go.kr/sgp/ias/publicSrvy/start?srvySn=8",
+        "resultStatus": "발표대기",
+        "resultNote": "12/15 발표 예정"
       }
     ],
-    "note": "35건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
+    "note": "50건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
   },
   "papers": {
     "asOf": "12/10 조간 1면",
