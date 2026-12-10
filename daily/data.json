@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "dateLabel": "12월 10일 목요일",
-  "updatedLabel": "06:50 갱신",
+  "updatedLabel": "12월 10일 목요일 10:05 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -248,9 +248,9 @@
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/9 제출 35건",
+    "asOf": "12/10 제출 43건",
     "summary": {
-      "applied": 35,
+      "applied": 43,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
@@ -258,9 +258,13 @@
     "resultsSummary": {
       "won": 0,
       "lost": 0,
-      "pending": 35
+      "pending": 43
     },
     "upcomingAnnounces": [
+      {
+        "date": "2026-12",
+        "label": "인천공항"
+      },
       {
         "date": "2026-12-11",
         "label": "축평원"
@@ -295,7 +299,7 @@
       },
       {
         "date": "2026-12-23",
-        "label": "통계청"
+        "label": "통계청·양평"
       },
       {
         "date": "2026-12-24",
@@ -306,8 +310,8 @@
         "label": "부산관광"
       },
       {
-        "date": "2026-12",
-        "label": "인천공항"
+        "date": "2027-01-08",
+        "label": "국가정상화"
       },
       {
         "date": null,
@@ -684,6 +688,86 @@
         "url": "https://form.naver.com/response/1I1QjQVzdER",
         "resultStatus": "발표대기",
         "resultNote": "1/7 발표 예정"
+      },
+      {
+        "no": 36,
+        "title": "2026년 한국장애인개발원 인지도 설문조사 이벤트",
+        "host": "한국장애인개발원",
+        "prize": "배달의민족 상품권 1만원권 (50명)",
+        "deadline": "2026-12-14",
+        "url": "https://form.naver.com/response/32V4aoW4jX8",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 37,
+        "title": "웹진 문화누리 12월호 오픈북 퀴즈 이벤트",
+        "host": "창원문화재단",
+        "prize": "커피 쿠폰 (5명)",
+        "deadline": "2026-12-15 17:00",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "당첨자 개별 연락"
+      },
+      {
+        "no": 38,
+        "title": "2026년 우수심판례 대국민 투표 이벤트",
+        "host": "조세심판원",
+        "prize": "네이버페이 1만원권 (100명) / 교보문고 기프트카드 5만원권 (10명, 선정이유 100자 이상) / 50만원 상당 상품권 (우수작 1명)",
+        "deadline": "2026-12-17",
+        "url": "https://form.naver.com/response/Ab8mFY6c0tH",
+        "resultStatus": "발표대기",
+        "resultNote": "투표 종료 후 1주일 이내"
+      },
+      {
+        "no": 39,
+        "title": "2026년 양평군 군정홍보 선호도 및 실태 조사",
+        "host": "양평군",
+        "prize": "모바일 편의점 상품권 1만원권 (200명)",
+        "deadline": "2026-12-18 23:30",
+        "url": "https://form.naver.com/response/AXwqcHBrOdW",
+        "resultStatus": "발표대기",
+        "resultNote": "12/12-23 발표 예정"
+      },
+      {
+        "no": 40,
+        "title": "2026년 KOFICE 홈페이지 이용자 만족도 조사",
+        "host": "한국국제문화교류진흥원(KOFICE)",
+        "prize": "배달의민족 모바일 상품권 1만원권 (10명)",
+        "deadline": "2026-12-18",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeHh5yNCw_xxuiw2MmbQ1ATjAsjLOcsoMd_7tWxmbJVgi9FXg/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 41,
+        "title": "굿모닝 평택 12월호 가로세로 낱말퍼즐",
+        "host": "평택시",
+        "prize": "평택사랑상품권 2만원 (당첨 인원 미공고)",
+        "deadline": "2026-12-20",
+        "url": "https://walla.my/v/dk2hptOjeqBTBJcON33q",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 42,
+        "title": "〈국가정상화 프로젝트〉 캠페인 만족도 조사",
+        "host": "대한민국 정부 (문화체육관광부 국민소통실)",
+        "prize": "장보기 상품권 1만원 상당 (5명) / 문화 상품권 5,000원 상당 (20명) / 편의점 이용권 2,000원 상당 (175명)",
+        "deadline": "2026-12-31",
+        "url": "https://form.naver.com/response/ELzF1DEjgGU",
+        "resultStatus": "발표대기",
+        "resultNote": "2027.01-08 발표 예정"
+      },
+      {
+        "no": 43,
+        "title": "2026 괴산군 SNS를 빛낸 최고의 콘텐츠를 뽑아라!",
+        "host": "괴산군",
+        "prize": "5,000원 상당 모바일 기프티콘 (100명)",
+        "deadline": "2026-12-14 23:30",
+        "url": "https://form.naver.com/response/LHr6TKmacam",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
       }
     ],
     "note": "35건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
