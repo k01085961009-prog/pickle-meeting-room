@@ -1,0 +1,861 @@
+{
+  "title": "📈 피클 8인 국장 30일 모의투자 레이스",
+  "startDate": "2026-12-11",
+  "currentDay": 1,
+  "totalDays": 30,
+  "initialCash": 10000000,
+  "updatedAt": "2026-12-11 15:30:31 KST",
+  "lastSession": "Day 1 · 12/11 (금) 장마감",
+  "stocks": {
+    "005930": {
+      "code": "005930",
+      "name": "삼성전자",
+      "sector": "반도체",
+      "price": 176400,
+      "changePct": -5.62,
+      "marketStatus": "OPEN"
+    },
+    "000660": {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "sector": "반도체",
+      "price": 1165000,
+      "changePct": -8.12,
+      "marketStatus": "OPEN"
+    },
+    "005380": {
+      "code": "005380",
+      "name": "현대차",
+      "sector": "자동차",
+      "price": 270500,
+      "changePct": -2.7,
+      "marketStatus": "OPEN"
+    },
+    "000270": {
+      "code": "000270",
+      "name": "기아",
+      "sector": "자동차",
+      "price": 97100,
+      "changePct": -1.12,
+      "marketStatus": "OPEN"
+    },
+    "373220": {
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "sector": "2차전지",
+      "price": 329500,
+      "changePct": -3.09,
+      "marketStatus": "OPEN"
+    },
+    "207940": {
+      "code": "207940",
+      "name": "삼성바이오로직스",
+      "sector": "바이오",
+      "price": 1447000,
+      "changePct": -0.89,
+      "marketStatus": "OPEN"
+    },
+    "068270": {
+      "code": "068270",
+      "name": "셀트리온",
+      "sector": "바이오",
+      "price": 217500,
+      "changePct": -1.36,
+      "marketStatus": "OPEN"
+    },
+    "035420": {
+      "code": "035420",
+      "name": "NAVER",
+      "sector": "인터넷",
+      "price": 158900,
+      "changePct": -3.4,
+      "marketStatus": "OPEN"
+    },
+    "035720": {
+      "code": "035720",
+      "name": "카카오",
+      "sector": "인터넷",
+      "price": 30300,
+      "changePct": -5.31,
+      "marketStatus": "OPEN"
+    },
+    "105560": {
+      "code": "105560",
+      "name": "KB금융",
+      "sector": "금융",
+      "price": 143900,
+      "changePct": -6.07,
+      "marketStatus": "OPEN"
+    },
+    "055550": {
+      "code": "055550",
+      "name": "신한지주",
+      "sector": "금융",
+      "price": 85300,
+      "changePct": -6.78,
+      "marketStatus": "OPEN"
+    },
+    "012450": {
+      "code": "012450",
+      "name": "한화에어로스페이스",
+      "sector": "방산",
+      "price": 700000,
+      "changePct": -3.05,
+      "marketStatus": "OPEN"
+    },
+    "329180": {
+      "code": "329180",
+      "name": "HD현대중공업",
+      "sector": "조선",
+      "price": 259000,
+      "changePct": -2.26,
+      "marketStatus": "OPEN"
+    },
+    "009540": {
+      "code": "009540",
+      "name": "HD한국조선해양",
+      "sector": "조선",
+      "price": 253000,
+      "changePct": -0.2,
+      "marketStatus": "OPEN"
+    },
+    "042660": {
+      "code": "042660",
+      "name": "한화오션",
+      "sector": "조선",
+      "price": 50400,
+      "changePct": -4.18,
+      "marketStatus": "OPEN"
+    },
+    "010120": {
+      "code": "010120",
+      "name": "LS ELECTRIC",
+      "sector": "전력",
+      "price": 143300,
+      "changePct": -6.64,
+      "marketStatus": "OPEN"
+    },
+    "267260": {
+      "code": "267260",
+      "name": "HD현대일렉트릭",
+      "sector": "전력",
+      "price": 511000,
+      "changePct": -4.13,
+      "marketStatus": "OPEN"
+    },
+    "003670": {
+      "code": "003670",
+      "name": "포스코퓨처엠",
+      "sector": "소재",
+      "price": 181100,
+      "changePct": -3.87,
+      "marketStatus": "OPEN"
+    },
+    "247540": {
+      "code": "247540",
+      "name": "에코프로비엠",
+      "sector": "2차전지",
+      "price": 93300,
+      "changePct": -5.76,
+      "marketStatus": "OPEN"
+    },
+    "086520": {
+      "code": "086520",
+      "name": "에코프로",
+      "sector": "2차전지",
+      "price": 70200,
+      "changePct": -6.02,
+      "marketStatus": "OPEN"
+    },
+    "352820": {
+      "code": "352820",
+      "name": "하이브",
+      "sector": "엔터",
+      "price": 176300,
+      "changePct": -0.51,
+      "marketStatus": "OPEN"
+    },
+    "041510": {
+      "code": "041510",
+      "name": "에스엠",
+      "sector": "엔터",
+      "price": 88700,
+      "changePct": 0.11,
+      "marketStatus": "OPEN"
+    },
+    "278470": {
+      "code": "278470",
+      "name": "에이피알",
+      "sector": "뷰티",
+      "price": 293000,
+      "changePct": -3.14,
+      "marketStatus": "OPEN"
+    },
+    "005490": {
+      "code": "005490",
+      "name": "POSCO홀딩스",
+      "sector": "철강·소재",
+      "price": 276500,
+      "changePct": -3.32,
+      "marketStatus": "OPEN"
+    }
+  },
+  "participants": [
+    {
+      "id": "rabbit",
+      "emoji": "🐰",
+      "name": "토리",
+      "color": "#ef8bad",
+      "style": "모멘텀 추세형",
+      "assignedCodes": [
+        "042660",
+        "035720",
+        "267260"
+      ],
+      "cash": 6494400,
+      "stockValue": 3505600,
+      "totalAsset": 10000000,
+      "pnl": 0,
+      "pnlPct": 0.0,
+      "holdings": [
+        {
+          "code": "267260",
+          "name": "HD현대일렉트릭",
+          "qty": 4,
+          "avgPrice": 511000
+        },
+        {
+          "code": "042660",
+          "name": "한화오션",
+          "qty": 29,
+          "avgPrice": 50400
+        }
+      ],
+      "lastReason": "코스피 급락일이라 추세가 꺾인 종목은 피하고, 배정 종목 중 그나마 낙폭이 적은 HD현대일렉트릭(-4.13%)·한화오션 위주로 40%만 발을 담갔어요. 반등 추세가 확인되면 현금 60%를 추가 투입할 거예요.",
+      "lastTrades": [
+        {
+          "action": "매수",
+          "code": "267260",
+          "name": "HD현대일렉트릭",
+          "qty": 4,
+          "price": 511000,
+          "amount": 2044000
+        },
+        {
+          "action": "매수",
+          "code": "042660",
+          "name": "한화오션",
+          "qty": 29,
+          "price": 50400,
+          "amount": 1461600
+        }
+      ]
+    },
+    {
+      "id": "bear",
+      "emoji": "🐻",
+      "name": "곰돌",
+      "color": "#e9b34c",
+      "style": "우량주 가치투자형",
+      "assignedCodes": [
+        "005930",
+        "000660",
+        "055550"
+      ],
+      "cash": 2726700,
+      "stockValue": 7273300,
+      "totalAsset": 10000000,
+      "pnl": 0,
+      "pnlPct": 0.0,
+      "holdings": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "qty": 14,
+          "avgPrice": 176400
+        },
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "qty": 2,
+          "avgPrice": 1165000
+        },
+        {
+          "code": "055550",
+          "name": "신한지주",
+          "qty": 29,
+          "avgPrice": 85300
+        }
+      ],
+      "lastReason": "연준 긴축 우려로 시장 전체가 흔들릴 때가 오히려 가치주 매수 찬스죠. 배정받은 삼성전자, SK하이닉스, 신한지주 세 종목을 25%씩 고르게 담아두고, 25%는 추가 하락 시 물타기용으로 남겨뒀어요.",
+      "lastTrades": [
+        {
+          "action": "매수",
+          "code": "005930",
+          "name": "삼성전자",
+          "qty": 14,
+          "price": 176400,
+          "amount": 2469600
+        },
+        {
+          "action": "매수",
+          "code": "000660",
+          "name": "SK하이닉스",
+          "qty": 2,
+          "price": 1165000,
+          "amount": 2330000
+        },
+        {
+          "action": "매수",
+          "code": "055550",
+          "name": "신한지주",
+          "qty": 29,
+          "price": 85300,
+          "amount": 2473700
+        }
+      ]
+    },
+    {
+      "id": "cat",
+      "emoji": "🐱",
+      "name": "냥이",
+      "color": "#58b9b0",
+      "style": "역발상 단타 스윙형",
+      "assignedCodes": [
+        "003670",
+        "005380",
+        "207940"
+      ],
+      "cash": 5110300,
+      "stockValue": 4889700,
+      "totalAsset": 10000000,
+      "pnl": 0,
+      "pnlPct": 0.0,
+      "holdings": [
+        {
+          "code": "003670",
+          "name": "포스코퓨처엠",
+          "qty": 27,
+          "avgPrice": 181100
+        }
+      ],
+      "lastReason": "오늘 포스코퓨처엠이 -3.87%나 빠져서 과매도 반등이 가장 먼저 나올 자리라고 봤어요. 50%만 딱 찌르고 다음 주 오전 반등 나오면 짧게 먹고 나올 생각이에요.",
+      "lastTrades": [
+        {
+          "action": "매수",
+          "code": "003670",
+          "name": "포스코퓨처엠",
+          "qty": 27,
+          "price": 181100,
+          "amount": 4889700
+        }
+      ]
+    },
+    {
+      "id": "dog",
+      "emoji": "🐶",
+      "name": "콩이",
+      "color": "#e2705f",
+      "style": "균등 분산 안정형",
+      "assignedCodes": [
+        "012450",
+        "035420",
+        "041510"
+      ],
+      "cash": 3032900,
+      "stockValue": 6967100,
+      "totalAsset": 10000000,
+      "pnl": 0,
+      "pnlPct": 0.0,
+      "holdings": [
+        {
+          "code": "012450",
+          "name": "한화에어로스페이스",
+          "qty": 3,
+          "avgPrice": 700000
+        },
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "qty": 15,
+          "avgPrice": 158900
+        },
+        {
+          "code": "041510",
+          "name": "에스엠",
+          "qty": 28,
+          "avgPrice": 88700
+        }
+      ],
+      "lastReason": "첫날부터 몰빵은 위험해서 한화에어로스페이스, NAVER, 에스엠에 똑같이 25%씩 분산 매수했어요. 현금 25%는 비상금으로 챙겨 뒀습니다!",
+      "lastTrades": [
+        {
+          "action": "매수",
+          "code": "012450",
+          "name": "한화에어로스페이스",
+          "qty": 3,
+          "price": 700000,
+          "amount": 2100000
+        },
+        {
+          "action": "매수",
+          "code": "035420",
+          "name": "NAVER",
+          "qty": 15,
+          "price": 158900,
+          "amount": 2383500
+        },
+        {
+          "action": "매수",
+          "code": "041510",
+          "name": "에스엠",
+          "qty": 28,
+          "price": 88700,
+          "amount": 2483600
+        }
+      ]
+    },
+    {
+      "id": "fox",
+      "emoji": "🦊",
+      "name": "여우비",
+      "color": "#f3934f",
+      "style": "수급·상대강도형",
+      "assignedCodes": [
+        "247540",
+        "086520",
+        "005490"
+      ],
+      "cash": 4636200,
+      "stockValue": 5363800,
+      "totalAsset": 10000000,
+      "pnl": 0,
+      "pnlPct": 0.0,
+      "holdings": [
+        {
+          "code": "005490",
+          "name": "POSCO홀딩스",
+          "qty": 14,
+          "avgPrice": 276500
+        },
+        {
+          "code": "247540",
+          "name": "에코프로비엠",
+          "qty": 16,
+          "avgPrice": 93300
+        }
+      ],
+      "lastReason": "약세장에서도 버티는 놈이 진짜 강한 종목이죠. POSCO홀딩스(-3.32%)에 40%, 에코프로비엠에 15%만 싣고 가장 약한 종목은 아예 패스했어요.",
+      "lastTrades": [
+        {
+          "action": "매수",
+          "code": "005490",
+          "name": "POSCO홀딩스",
+          "qty": 14,
+          "price": 276500,
+          "amount": 3871000
+        },
+        {
+          "action": "매수",
+          "code": "247540",
+          "name": "에코프로비엠",
+          "qty": 16,
+          "price": 93300,
+          "amount": 1492800
+        }
+      ]
+    },
+    {
+      "id": "panda",
+      "emoji": "🐼",
+      "name": "판다",
+      "color": "#6dbf73",
+      "style": "현금 방어 신중형",
+      "assignedCodes": [
+        "068270",
+        "278470",
+        "009540"
+      ],
+      "cash": 7217000,
+      "stockValue": 2783000,
+      "totalAsset": 10000000,
+      "pnl": 0,
+      "pnlPct": 0.0,
+      "holdings": [
+        {
+          "code": "009540",
+          "name": "HD한국조선해양",
+          "qty": 11,
+          "avgPrice": 253000
+        }
+      ],
+      "lastReason": "간밤 미국장 급락에 오늘 코스피도 크게 밀려서 섣불리 들어가기 무섭네요. 제일 변동성이 적은 HD한국조선해양만 30% 정찰병 보내고, 현금 70%를 쥐고 지켜볼래요.",
+      "lastTrades": [
+        {
+          "action": "매수",
+          "code": "009540",
+          "name": "HD한국조선해양",
+          "qty": 11,
+          "price": 253000,
+          "amount": 2783000
+        }
+      ]
+    },
+    {
+      "id": "hamster",
+      "emoji": "🐹",
+      "name": "햄찌",
+      "color": "#f3a5a5",
+      "style": "변동성 집중 승부형",
+      "assignedCodes": [
+        "329180",
+        "352820",
+        "105560"
+      ],
+      "cash": 3783700,
+      "stockValue": 6216300,
+      "totalAsset": 10000000,
+      "pnl": 0,
+      "pnlPct": 0.0,
+      "holdings": [
+        {
+          "code": "105560",
+          "name": "KB금융",
+          "qty": 27,
+          "avgPrice": 143900
+        },
+        {
+          "code": "329180",
+          "name": "HD현대중공업",
+          "qty": 9,
+          "avgPrice": 259000
+        }
+      ],
+      "lastReason": "변동성이 커야 수익률 레이스에서 치고 나가죠! 오늘 크게 출렁인 KB금융(-6.07%)에 40%, HD현대중공업에 25% 과감하게 실었어요.",
+      "lastTrades": [
+        {
+          "action": "매수",
+          "code": "105560",
+          "name": "KB금융",
+          "qty": 27,
+          "price": 143900,
+          "amount": 3885300
+        },
+        {
+          "action": "매수",
+          "code": "329180",
+          "name": "HD현대중공업",
+          "qty": 9,
+          "price": 259000,
+          "amount": 2331000
+        }
+      ]
+    },
+    {
+      "id": "chick",
+      "emoji": "🐥",
+      "name": "삐약",
+      "color": "#f29b3c",
+      "style": "과매도 풀매수 야수형",
+      "assignedCodes": [
+        "000270",
+        "373220",
+        "010120"
+      ],
+      "cash": 1135700,
+      "stockValue": 8864300,
+      "totalAsset": 10000000,
+      "pnl": 0,
+      "pnlPct": 0.0,
+      "holdings": [
+        {
+          "code": "010120",
+          "name": "LS ELECTRIC",
+          "qty": 31,
+          "avgPrice": 143300
+        },
+        {
+          "code": "373220",
+          "name": "LG에너지솔루션",
+          "qty": 9,
+          "avgPrice": 329500
+        },
+        {
+          "code": "000270",
+          "name": "기아",
+          "qty": 15,
+          "avgPrice": 97100
+        }
+      ],
+      "lastReason": "오늘 같은 공포장에 안 사면 언제 사요! 배정받은 LS ELECTRIC, LG에너지솔루션, 기아 전부 쓸어 담아서 시드의 90% 가까이 풀매수했습니다. 가즈아!",
+      "lastTrades": [
+        {
+          "action": "매수",
+          "code": "010120",
+          "name": "LS ELECTRIC",
+          "qty": 31,
+          "price": 143300,
+          "amount": 4442300
+        },
+        {
+          "action": "매수",
+          "code": "373220",
+          "name": "LG에너지솔루션",
+          "qty": 9,
+          "price": 329500,
+          "amount": 2965500
+        },
+        {
+          "action": "매수",
+          "code": "000270",
+          "name": "기아",
+          "qty": 15,
+          "price": 97100,
+          "amount": 1456500
+        }
+      ]
+    }
+  ],
+  "feed": [
+    {
+      "session": "Day 1 · 12/11 (금) 장마감",
+      "time": "2026-12-11 15:30:31 KST",
+      "characterId": "rabbit",
+      "emoji": "🐰",
+      "name": "토리",
+      "color": "#ef8bad",
+      "trades": [
+        {
+          "action": "매수",
+          "code": "267260",
+          "name": "HD현대일렉트릭",
+          "qty": 4,
+          "price": 511000,
+          "amount": 2044000
+        },
+        {
+          "action": "매수",
+          "code": "042660",
+          "name": "한화오션",
+          "qty": 29,
+          "price": 50400,
+          "amount": 1461600
+        }
+      ],
+      "reason": "코스피 급락일이라 추세가 꺾인 종목은 피하고, 배정 종목 중 그나마 낙폭이 적은 HD현대일렉트릭(-4.13%)·한화오션 위주로 40%만 발을 담갔어요. 반등 추세가 확인되면 현금 60%를 추가 투입할 거예요.",
+      "totalAsset": 10000000,
+      "pnlPct": 0.0
+    },
+    {
+      "session": "Day 1 · 12/11 (금) 장마감",
+      "time": "2026-12-11 15:30:31 KST",
+      "characterId": "bear",
+      "emoji": "🐻",
+      "name": "곰돌",
+      "color": "#e9b34c",
+      "trades": [
+        {
+          "action": "매수",
+          "code": "005930",
+          "name": "삼성전자",
+          "qty": 14,
+          "price": 176400,
+          "amount": 2469600
+        },
+        {
+          "action": "매수",
+          "code": "000660",
+          "name": "SK하이닉스",
+          "qty": 2,
+          "price": 1165000,
+          "amount": 2330000
+        },
+        {
+          "action": "매수",
+          "code": "055550",
+          "name": "신한지주",
+          "qty": 29,
+          "price": 85300,
+          "amount": 2473700
+        }
+      ],
+      "reason": "연준 긴축 우려로 시장 전체가 흔들릴 때가 오히려 가치주 매수 찬스죠. 배정받은 삼성전자, SK하이닉스, 신한지주 세 종목을 25%씩 고르게 담아두고, 25%는 추가 하락 시 물타기용으로 남겨뒀어요.",
+      "totalAsset": 10000000,
+      "pnlPct": 0.0
+    },
+    {
+      "session": "Day 1 · 12/11 (금) 장마감",
+      "time": "2026-12-11 15:30:31 KST",
+      "characterId": "cat",
+      "emoji": "🐱",
+      "name": "냥이",
+      "color": "#58b9b0",
+      "trades": [
+        {
+          "action": "매수",
+          "code": "003670",
+          "name": "포스코퓨처엠",
+          "qty": 27,
+          "price": 181100,
+          "amount": 4889700
+        }
+      ],
+      "reason": "오늘 포스코퓨처엠이 -3.87%나 빠져서 과매도 반등이 가장 먼저 나올 자리라고 봤어요. 50%만 딱 찌르고 다음 주 오전 반등 나오면 짧게 먹고 나올 생각이에요.",
+      "totalAsset": 10000000,
+      "pnlPct": 0.0
+    },
+    {
+      "session": "Day 1 · 12/11 (금) 장마감",
+      "time": "2026-12-11 15:30:31 KST",
+      "characterId": "dog",
+      "emoji": "🐶",
+      "name": "콩이",
+      "color": "#e2705f",
+      "trades": [
+        {
+          "action": "매수",
+          "code": "012450",
+          "name": "한화에어로스페이스",
+          "qty": 3,
+          "price": 700000,
+          "amount": 2100000
+        },
+        {
+          "action": "매수",
+          "code": "035420",
+          "name": "NAVER",
+          "qty": 15,
+          "price": 158900,
+          "amount": 2383500
+        },
+        {
+          "action": "매수",
+          "code": "041510",
+          "name": "에스엠",
+          "qty": 28,
+          "price": 88700,
+          "amount": 2483600
+        }
+      ],
+      "reason": "첫날부터 몰빵은 위험해서 한화에어로스페이스, NAVER, 에스엠에 똑같이 25%씩 분산 매수했어요. 현금 25%는 비상금으로 챙겨 뒀습니다!",
+      "totalAsset": 10000000,
+      "pnlPct": 0.0
+    },
+    {
+      "session": "Day 1 · 12/11 (금) 장마감",
+      "time": "2026-12-11 15:30:31 KST",
+      "characterId": "fox",
+      "emoji": "🦊",
+      "name": "여우비",
+      "color": "#f3934f",
+      "trades": [
+        {
+          "action": "매수",
+          "code": "005490",
+          "name": "POSCO홀딩스",
+          "qty": 14,
+          "price": 276500,
+          "amount": 3871000
+        },
+        {
+          "action": "매수",
+          "code": "247540",
+          "name": "에코프로비엠",
+          "qty": 16,
+          "price": 93300,
+          "amount": 1492800
+        }
+      ],
+      "reason": "약세장에서도 버티는 놈이 진짜 강한 종목이죠. POSCO홀딩스(-3.32%)에 40%, 에코프로비엠에 15%만 싣고 가장 약한 종목은 아예 패스했어요.",
+      "totalAsset": 10000000,
+      "pnlPct": 0.0
+    },
+    {
+      "session": "Day 1 · 12/11 (금) 장마감",
+      "time": "2026-12-11 15:30:31 KST",
+      "characterId": "panda",
+      "emoji": "🐼",
+      "name": "판다",
+      "color": "#6dbf73",
+      "trades": [
+        {
+          "action": "매수",
+          "code": "009540",
+          "name": "HD한국조선해양",
+          "qty": 11,
+          "price": 253000,
+          "amount": 2783000
+        }
+      ],
+      "reason": "간밤 미국장 급락에 오늘 코스피도 크게 밀려서 섣불리 들어가기 무섭네요. 제일 변동성이 적은 HD한국조선해양만 30% 정찰병 보내고, 현금 70%를 쥐고 지켜볼래요.",
+      "totalAsset": 10000000,
+      "pnlPct": 0.0
+    },
+    {
+      "session": "Day 1 · 12/11 (금) 장마감",
+      "time": "2026-12-11 15:30:31 KST",
+      "characterId": "hamster",
+      "emoji": "🐹",
+      "name": "햄찌",
+      "color": "#f3a5a5",
+      "trades": [
+        {
+          "action": "매수",
+          "code": "105560",
+          "name": "KB금융",
+          "qty": 27,
+          "price": 143900,
+          "amount": 3885300
+        },
+        {
+          "action": "매수",
+          "code": "329180",
+          "name": "HD현대중공업",
+          "qty": 9,
+          "price": 259000,
+          "amount": 2331000
+        }
+      ],
+      "reason": "변동성이 커야 수익률 레이스에서 치고 나가죠! 오늘 크게 출렁인 KB금융(-6.07%)에 40%, HD현대중공업에 25% 과감하게 실었어요.",
+      "totalAsset": 10000000,
+      "pnlPct": 0.0
+    },
+    {
+      "session": "Day 1 · 12/11 (금) 장마감",
+      "time": "2026-12-11 15:30:31 KST",
+      "characterId": "chick",
+      "emoji": "🐥",
+      "name": "삐약",
+      "color": "#f29b3c",
+      "trades": [
+        {
+          "action": "매수",
+          "code": "010120",
+          "name": "LS ELECTRIC",
+          "qty": 31,
+          "price": 143300,
+          "amount": 4442300
+        },
+        {
+          "action": "매수",
+          "code": "373220",
+          "name": "LG에너지솔루션",
+          "qty": 9,
+          "price": 329500,
+          "amount": 2965500
+        },
+        {
+          "action": "매수",
+          "code": "000270",
+          "name": "기아",
+          "qty": 15,
+          "price": 97100,
+          "amount": 1456500
+        }
+      ],
+      "reason": "오늘 같은 공포장에 안 사면 언제 사요! 배정받은 LS ELECTRIC, LG에너지솔루션, 기아 전부 쓸어 담아서 시드의 90% 가까이 풀매수했습니다. 가즈아!",
+      "totalAsset": 10000000,
+      "pnlPct": 0.0
+    }
+  ]
+}
