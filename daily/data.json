@@ -248,30 +248,79 @@
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/11 제출 55건",
+    "asOf": "12/12 제출 56건",
     "summary": {
-      "applied": 55,
+      "applied": 56,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {"won": 0, "lost": 0, "pending": 55},
+    "resultsSummary": {
+      "won": 0,
+      "lost": 1,
+      "pending": 55
+    },
     "upcomingAnnounces": [
-      {"date": "2026-12-11", "label": "축평원"},
-      {"date": "2026-12-14", "label": "포천·환경산업기술원"},
-      {"date": "2026-12-15", "label": "교보·인천 아이맵"},
-      {"date": "2026-12-16", "label": "질병청"},
-      {"date": "2026-12-17", "label": "문체부·쌀력고사·대구 동구"},
-      {"date": "2026-12-18", "label": "식품·지역N·광주·모두의카드"},
-      {"date": "2026-12-21", "label": "계양·서초"},
-      {"date": "2026-12-22", "label": "경국대·문학번역원"},
-      {"date": "2026-12-23", "label": "통계청·양평군"},
-      {"date": "2026-12-24", "label": "행안부"},
-      {"date": "2026-12-31", "label": "국민연금"},
-      {"date": "2027-01-07", "label": "부산관광"},
-      {"date": "2027-01-08", "label": "대한민국"},
-      {"date": "2026-12", "label": "인천공항"},
-      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부"}
+      {
+        "date": "2026-12-11",
+        "label": "축평원"
+      },
+      {
+        "date": "2026-12-14",
+        "label": "포천·환경산업기술원"
+      },
+      {
+        "date": "2026-12-15",
+        "label": "교보·인천 아이맵"
+      },
+      {
+        "date": "2026-12-16",
+        "label": "질병청"
+      },
+      {
+        "date": "2026-12-17",
+        "label": "문체부·쌀력고사·대구 동구"
+      },
+      {
+        "date": "2026-12-18",
+        "label": "식품·지역N·광주·모두의카드"
+      },
+      {
+        "date": "2026-12-21",
+        "label": "계양·서초"
+      },
+      {
+        "date": "2026-12-22",
+        "label": "경국대·문학번역원"
+      },
+      {
+        "date": "2026-12-23",
+        "label": "통계청·양평군"
+      },
+      {
+        "date": "2026-12-24",
+        "label": "행안부"
+      },
+      {
+        "date": "2026-12-31",
+        "label": "국민연금"
+      },
+      {
+        "date": "2027-01-07",
+        "label": "부산관광"
+      },
+      {
+        "date": "2027-01-08",
+        "label": "대한민국"
+      },
+      {
+        "date": "2026-12",
+        "label": "인천공항"
+      },
+      {
+        "date": null,
+        "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부"
+      }
     ],
     "items": [
       {
@@ -292,8 +341,8 @@
         "deadline": "2026-12-10",
         "announce": "2026-12-11",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA/viewform",
-        "resultStatus": "발표대기",
-        "resultNote": "12/11 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "12/11 발표 40명 미포함"
       },
       {
         "no": 3,
@@ -850,9 +899,19 @@
         "url": "https://happyedu.moe.go.kr/happy/happyEventPopup.do?nttId=44319",
         "resultStatus": "발표대기",
         "resultNote": "발표일 미정"
+      },
+      {
+        "no": 56,
+        "title": "[국민연금] 새 단장 기념 초성 퀴즈 EVENT",
+        "host": "국민연금공단",
+        "prize": "다이소 모바일 금액권 5,000원 (60명)",
+        "deadline": "2026-12-17",
+        "url": "https://form.naver.com/response/Gnh9pnSDruM",
+        "resultStatus": "발표대기",
+        "resultNote": "12월 중 개별 발송"
       }
     ],
-    "note": "55건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
+    "note": "누적 56건 응모 완료 · 오늘(12/12) 1건 추가"
   },
   "papers": {
     "asOf": "12/11 조간 1면",
