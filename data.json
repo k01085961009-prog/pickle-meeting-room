@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "dateLabel": "12월 11일 금요일",
-  "updatedLabel": "21:05 갱신",
+  "updatedLabel": "18:13 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -152,116 +152,32 @@
   },
   "lotto": {
     "title": "로또 6/45",
-    "roundLabel": "제1254회",
-    "drawDate": "2026-12-12",
-    "drawLabel": "12/12(토) 추첨",
-    "status": "낙첨",
-    "statusKind": "done",
-    "winningNumbers": [
-      24,
-      33,
-      36,
-      39,
-      41,
-      43
-    ],
-    "bonusNumber": 23,
+    "roundLabel": "제1255회",
+    "drawDate": "2026-12-19",
+    "drawLabel": "12/19(토) 추첨",
+    "status": "추첨 대기",
+    "statusKind": "pending",
+    "winningNumbers": [],
+    "bonusNumber": null,
     "games": [
-      {
-        "id": "A",
-        "numbers": [
-          3,
-          11,
-          19,
-          24,
-          33,
-          42
-        ],
-        "matched": [
-          24,
-          33
-        ]
-      },
-      {
-        "id": "B",
-        "numbers": [
-          5,
-          14,
-          21,
-          28,
-          37,
-          44
-        ],
-        "matched": []
-      },
-      {
-        "id": "C",
-        "numbers": [
-          2,
-          9,
-          17,
-          26,
-          35,
-          41
-        ],
-        "matched": [
-          41
-        ]
-      },
-      {
-        "id": "D",
-        "numbers": [
-          7,
-          13,
-          22,
-          30,
-          38,
-          45
-        ],
-        "matched": []
-      },
-      {
-        "id": "E",
-        "numbers": [
-          4,
-          16,
-          23,
-          29,
-          34,
-          40
-        ],
-        "matched": []
-      }
+      { "id": "A", "numbers": [15, 21, 22, 29, 36, 40], "matched": [] },
+      { "id": "B", "numbers": [2, 4, 8, 10, 12, 45], "matched": [] },
+      { "id": "C", "numbers": [5, 12, 14, 28, 43, 44], "matched": [] },
+      { "id": "D", "numbers": [3, 13, 16, 19, 28, 41], "matched": [] },
+      { "id": "E", "numbers": [2, 16, 21, 22, 30, 36], "matched": [] }
     ],
     "last": {
       "roundLabel": "제1253회",
       "drawDate": "2026-12-05",
       "game": "C",
-      "numbers": [
-        6,
-        7,
-        9,
-        16,
-        31,
-        41
-      ],
-      "matched": [
-        6,
-        16,
-        41
-      ],
+      "numbers": [6, 7, 9, 16, 31, 41],
+      "matched": [6, 16, 41],
       "result": "당첨",
       "prize": "5등 · 5,000원"
     },
     "routine": [
-      {
-        "when": "토 21:00",
-        "what": "결과 대조"
-      },
-      {
-        "when": "일 18:00",
-        "what": "새 5게임 구매"
-      }
+      { "when": "토 21:00", "what": "결과 대조" },
+      { "when": "일 18:00", "what": "새 5게임 구매" }
     ],
     "note": "5게임 5,000원 · 매주 새 번호로 구매해 결과까지 챙겨요"
   },
