@@ -157,35 +157,119 @@
     "drawLabel": "12/12(토) 추첨",
     "status": "낙첨",
     "statusKind": "done",
-    "winningNumbers": [24, 33, 36, 39, 41, 43],
+    "winningNumbers": [
+      24,
+      33,
+      36,
+      39,
+      41,
+      43
+    ],
     "bonusNumber": 23,
     "games": [
-      { "id": "A", "numbers": [3, 11, 19, 24, 33, 42], "matched": [24, 33] },
-      { "id": "B", "numbers": [5, 14, 21, 28, 37, 44], "matched": [] },
-      { "id": "C", "numbers": [2, 9, 17, 26, 35, 41], "matched": [41] },
-      { "id": "D", "numbers": [7, 13, 22, 30, 38, 45], "matched": [] },
-      { "id": "E", "numbers": [4, 16, 23, 29, 34, 40], "matched": [] }
+      {
+        "id": "A",
+        "numbers": [
+          3,
+          11,
+          19,
+          24,
+          33,
+          42
+        ],
+        "matched": [
+          24,
+          33
+        ]
+      },
+      {
+        "id": "B",
+        "numbers": [
+          5,
+          14,
+          21,
+          28,
+          37,
+          44
+        ],
+        "matched": []
+      },
+      {
+        "id": "C",
+        "numbers": [
+          2,
+          9,
+          17,
+          26,
+          35,
+          41
+        ],
+        "matched": [
+          41
+        ]
+      },
+      {
+        "id": "D",
+        "numbers": [
+          7,
+          13,
+          22,
+          30,
+          38,
+          45
+        ],
+        "matched": []
+      },
+      {
+        "id": "E",
+        "numbers": [
+          4,
+          16,
+          23,
+          29,
+          34,
+          40
+        ],
+        "matched": []
+      }
     ],
     "last": {
       "roundLabel": "제1253회",
       "drawDate": "2026-12-05",
       "game": "C",
-      "numbers": [6, 7, 9, 16, 31, 41],
-      "matched": [6, 16, 41],
+      "numbers": [
+        6,
+        7,
+        9,
+        16,
+        31,
+        41
+      ],
+      "matched": [
+        6,
+        16,
+        41
+      ],
       "result": "당첨",
       "prize": "5등 · 5,000원"
     },
     "routine": [
-      { "when": "토 21:00", "what": "결과 대조" },
-      { "when": "일 18:00", "what": "새 5게임 구매" }
+      {
+        "when": "토 21:00",
+        "what": "결과 대조"
+      },
+      {
+        "when": "일 18:00",
+        "what": "새 5게임 구매"
+      }
     ],
     "note": "5게임 5,000원 · 매주 새 번호로 구매해 결과까지 챙겨요"
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/12 제출 56건",
+    "asOf": "12/13 제출 58건",
     "summary": {
-      "applied": 56,
+      "applied": 58,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
@@ -193,7 +277,7 @@
     "resultsSummary": {
       "won": 0,
       "lost": 1,
-      "pending": 55
+      "pending": 57
     },
     "upcomingAnnounces": [
       {
@@ -222,7 +306,7 @@
       },
       {
         "date": "2026-12-21",
-        "label": "계양·서초"
+        "label": "계양·서초·소방청"
       },
       {
         "date": "2026-12-22",
@@ -254,7 +338,7 @@
       },
       {
         "date": null,
-        "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부"
+        "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국립해양박물관"
       }
     ],
     "items": [
@@ -844,9 +928,30 @@
         "url": "https://form.naver.com/response/Gnh9pnSDruM",
         "resultStatus": "발표대기",
         "resultNote": "12월 중 개별 발송"
+      },
+      {
+        "no": 57,
+        "title": "2026 하반기 국립해양박물관 SNS 만족도 설문조사",
+        "host": "국립해양박물관",
+        "prize": "투썸플레이스 커피 쿠폰 (100명)",
+        "deadline": "2026-12-13",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 58,
+        "title": "2026년 소방청 공식 SNS 채널 만족도 조사",
+        "host": "소방청",
+        "prize": "메가커피 음료 1잔 (500명) / GS25 3,000원권 (64명) / 올리브영 5,000원권 (26명)",
+        "deadline": "2026-12-13",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/21 발송 예정",
+        "announce": "2026-12-21"
       }
     ],
-    "note": "누적 56건 응모 완료 · 오늘(12/12) 1건 추가"
+    "note": "누적 58건 응모 완료 · 오늘(12/13) 2건 추가"
   },
   "papers": {
     "asOf": "12/11 조간 1면",
