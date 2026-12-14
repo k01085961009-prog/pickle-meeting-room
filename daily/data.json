@@ -255,9 +255,9 @@
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/13 제출 58건",
+    "asOf": "12/14 제출 60건",
     "summary": {
-      "applied": 58,
+      "applied": 60,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
@@ -265,7 +265,7 @@
     "resultsSummary": {
       "won": 0,
       "lost": 1,
-      "pending": 57
+      "pending": 59
     },
     "upcomingAnnounces": [
       {
@@ -294,7 +294,7 @@
       },
       {
         "date": "2026-12-21",
-        "label": "계양·서초·소방청"
+        "label": "계양·서초·소방청·공공디자인"
       },
       {
         "date": "2026-12-22",
@@ -326,7 +326,7 @@
       },
       {
         "date": null,
-        "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국립해양박물관"
+        "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국립해양박물관·발명진흥회"
       }
     ],
     "items": [
@@ -937,6 +937,27 @@
         "resultStatus": "발표대기",
         "resultNote": "12/21 발송 예정",
         "announce": "2026-12-21"
+      },
+      {
+        "no": 59,
+        "title": "발명특허웹진 499호 OX 퀴즈 이벤트",
+        "host": "한국발명진흥회",
+        "prize": "신세계상품권 1만 원 모바일쿠폰 (4명)",
+        "deadline": "2026-12-15",
+        "url": "https://form.naver.com/response/GDesoNMFXyw",
+        "resultStatus": "발표대기",
+        "resultNote": "웹진 500호 공개"
+      },
+      {
+        "no": 60,
+        "title": "[공공디자인 종합정보시스템] 이용자 만족도 설문조사",
+        "host": "한국공예·디자인문화진흥원",
+        "prize": "투썸플레이스 커피 쿠폰 (50명)",
+        "deadline": "2026-12-15",
+        "announce": "2026-12-21",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdGOOFpAgpoH0JAmD5hCmWrdOhV3iXIk2cIPWUxvH7WPhDz4g/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/21 발표 예정"
       }
     ],
     "note": "누적 58건 응모 완료 · 오늘(12/13) 2건 추가"
