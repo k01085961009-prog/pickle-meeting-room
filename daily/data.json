@@ -255,9 +255,9 @@
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/14 제출 60건",
+    "asOf": "12/15 제출 61건",
     "summary": {
-      "applied": 60,
+      "applied": 61,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
@@ -265,7 +265,7 @@
     "resultsSummary": {
       "won": 0,
       "lost": 1,
-      "pending": 59
+      "pending": 60
     },
     "upcomingAnnounces": [
       {
@@ -958,9 +958,25 @@
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSdGOOFpAgpoH0JAmD5hCmWrdOhV3iXIk2cIPWUxvH7WPhDz4g/viewform",
         "resultStatus": "발표대기",
         "resultNote": "12/21 발표 예정"
+      },
+      {
+        "no": 61,
+        "title": "올해 당신의 수성구는 어떠셨나요? (2026 수성구 축제 만족도 설문)",
+        "host": "수성문화원",
+        "prize": "치맥킹 상품권 (4명) · 저속노화 곡물세트 (5명) · 구포국수 선물세트 (6명)",
+        "deadline": "2026-12-15",
+        "announce": "2026-12-31",
+        "url": "https://form.naver.com/response/68xJBJdEmin",
+        "resultStatus": "발표대기",
+        "resultNote": "12월 말 개별연락"
       }
     ],
-    "note": "누적 58건 응모 완료 · 오늘(12/13) 2건 추가"
+    "note": "누적 61건 응모 완료 · 오늘(12/15) 수성문화원 1건 추가",
+    "totalEntries": 61,
+    "wonCount": 0,
+    "lostCount": 1,
+    "pendingCount": 60,
+    "updatedAt": "2026-12-15 11:16:00 KST"
   },
   "papers": {
     "asOf": "12/15 조간 1면",
