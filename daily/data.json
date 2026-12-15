@@ -264,8 +264,8 @@
     },
     "resultsSummary": {
       "won": 0,
-      "lost": 1,
-      "pending": 60
+      "lost": 3,
+      "pending": 58
     },
     "upcomingAnnounces": [
       {
@@ -401,8 +401,8 @@
         "deadline": "2026-12-10 24:00",
         "announce": "2026-12-15",
         "url": "https://www.kbedu.or.kr/event/2026/juvenile-support/index.html",
-        "resultStatus": "발표대기",
-        "resultNote": "12/15 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "12/14 발표 명단 미포함"
       },
       {
         "no": 8,
@@ -573,8 +573,8 @@
         "deadline": "2026-12-10 23:30",
         "announce": "2026-12-14",
         "url": "https://form.naver.com/response/JeNoRB6NWod",
-        "resultStatus": "발표대기",
-        "resultNote": "12/14 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "12/14 발표 명단 미포함"
       },
       {
         "no": 24,
@@ -971,7 +971,7 @@
         "resultNote": "12월 말 개별연락"
       }
     ],
-    "note": "누적 61건 응모 완료 · 오늘(12/15) 수성문화원 1건 추가",
+    "note": "누적 61건 응모 · 당첨 0 · 미당첨 3 · 대기 58",
     "totalEntries": 61,
     "wonCount": 0,
     "lostCount": 1,
