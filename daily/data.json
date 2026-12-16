@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "dateLabel": "12월 16일 수요일",
-  "updatedLabel": "09:46 갱신",
+  "updatedLabel": "11:06 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -255,14 +255,14 @@
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/16 제출 68건",
+    "asOf": "12/16 제출 69건",
     "summary": {
-      "applied": 68,
+      "applied": 69,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {"won": 0, "lost": 3, "pending": 65},
+    "resultsSummary": {"won": 0, "lost": 3, "pending": 66},
     "upcomingAnnounces": [
       {"date": "2026-12-16", "label": "질병청"},
       {"date": "2026-12-17", "label": "문체부·쌀력고사·대구 동구·달팽이퀴즈"},
@@ -275,7 +275,7 @@
       {"date": "2027-01-07", "label": "부산관광"},
       {"date": "2027-01-08", "label": "대한민국"},
       {"date": "2026-12", "label": "인천공항"},
-      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업"}
+      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업·SH"}
     ],
     "items": [
       {
@@ -988,9 +988,19 @@
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform",
         "resultStatus": "발표대기",
         "resultNote": "12/24 발표 예정"
+      },
+      {
+        "no": 69,
+        "title": "SH 청렴일보 - 도전! 시민 팩트체커 퀴즈",
+        "host": "서울주택도시개발공사(SH)",
+        "prize": "메가커피 카페라떼 기프티콘 (100명)",
+        "deadline": "2026-12-24 18:00",
+        "url": "https://form.naver.com/response/IMG7wP92VsG",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
       }
     ],
-    "note": "68건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
+    "note": "69건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
   },
   "papers": {
     "asOf": "12/16 조간 1면",
