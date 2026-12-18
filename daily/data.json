@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "dateLabel": "12월 18일 금요일",
-  "updatedLabel": "11:17 갱신",
+  "updatedLabel": "13:10 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -262,7 +262,7 @@
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {"won": 0, "lost": 3, "pending": 76},
+    "resultsSummary": {"won": 0, "lost": 8, "pending": 71},
     "upcomingAnnounces": [
       {"date": "2026-12-18", "label": "식품·지역N·광주·모두의카드"},
       {"date": "2026-12-21", "label": "계양·서초·소방청·한국공예·디자인문화진흥원·영등위"},
@@ -318,7 +318,7 @@
         "deadline": "2026-12-09 18:00",
         "announce": "2026-12-16",
         "url": "https://form.naver.com/response/A9ez79gXKd2",
-        "resultStatus": "발표대기",
+        "resultStatus": "미당첨",
         "resultNote": "12/16 발표 (확인 필요)"
       },
       {
@@ -339,7 +339,7 @@
         "deadline": "2026-12-14",
         "announce": "2026-12-18",
         "url": "https://form.naver.com/response/HrPu3fyxJx1",
-        "resultStatus": "발표대기",
+        "resultStatus": "미당첨",
         "resultNote": "12/18 발표 예정"
       },
       {
@@ -361,7 +361,7 @@
         "deadline": "2026-12-13",
         "announce": "2026-12-17",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform",
-        "resultStatus": "발표대기",
+        "resultStatus": "미당첨",
         "resultNote": "12/17 발표 (확인 필요)"
       },
       {
@@ -394,7 +394,7 @@
         "deadline": "2026-12-16",
         "announce": "2026-12-18",
         "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
-        "resultStatus": "발표대기",
+        "resultStatus": "미당첨",
         "resultNote": "12/18 발표 예정"
       },
       {
@@ -811,7 +811,7 @@
         "deadline": "2026-12-16",
         "announce": "2026-12-17",
         "url": "https://form.naver.com/response/GhwLDjRGJCO",
-        "resultStatus": "발표대기",
+        "resultStatus": "미당첨",
         "resultNote": "12/17 발표 (확인 필요)"
       },
       {
