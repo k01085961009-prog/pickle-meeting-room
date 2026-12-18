@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "dateLabel": "12월 18일 금요일",
-  "updatedLabel": "13:10 갱신",
+  "updatedLabel": "15:16 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -160,98 +160,36 @@
     "winningNumbers": [],
     "bonusNumber": null,
     "games": [
-      {
-        "id": "A",
-        "numbers": [
-          15,
-          21,
-          22,
-          29,
-          36,
-          40
-        ],
-        "matched": []
-      },
-      {
-        "id": "B",
-        "numbers": [
-          2,
-          4,
-          8,
-          10,
-          12,
-          45
-        ],
-        "matched": []
-      },
-      {
-        "id": "C",
-        "numbers": [
-          5,
-          12,
-          14,
-          28,
-          43,
-          44
-        ],
-        "matched": []
-      },
-      {
-        "id": "D",
-        "numbers": [
-          3,
-          13,
-          16,
-          19,
-          28,
-          41
-        ],
-        "matched": []
-      },
-      {
-        "id": "E",
-        "numbers": [
-          2,
-          16,
-          21,
-          22,
-          30,
-          36
-        ],
-        "matched": []
-      }
+      { "id": "A", "numbers": [15, 21, 22, 29, 36, 40], "matched": [] },
+      { "id": "B", "numbers": [2, 4, 8, 10, 12, 45], "matched": [] },
+      { "id": "C", "numbers": [5, 12, 14, 28, 43, 44], "matched": [] },
+      { "id": "D", "numbers": [3, 13, 16, 19, 28, 41], "matched": [] },
+      { "id": "E", "numbers": [2, 16, 21, 22, 30, 36], "matched": [] },
+      { "id": "1A", "numbers": [1, 19, 24, 32, 40, 45], "matched": [] },
+      { "id": "1B", "numbers": [5, 11, 16, 21, 41, 42], "matched": [] },
+      { "id": "1C", "numbers": [1, 12, 21, 31, 34, 40], "matched": [] },
+      { "id": "1D", "numbers": [9, 30, 33, 34, 35, 41], "matched": [] },
+      { "id": "1E", "numbers": [9, 11, 16, 18, 25, 30], "matched": [] },
+      { "id": "2A", "numbers": [1, 5, 11, 16, 17, 22], "matched": [] },
+      { "id": "2B", "numbers": [10, 21, 22, 33, 34, 36], "matched": [] },
+      { "id": "2C", "numbers": [6, 7, 9, 16, 31, 41], "matched": [] },
+      { "id": "2D", "numbers": [2, 10, 11, 14, 19, 42], "matched": [] },
+      { "id": "2E", "numbers": [4, 6, 13, 26, 40, 45], "matched": [] }
     ],
     "last": {
       "roundLabel": "제1253회",
       "drawDate": "2026-12-05",
       "game": "C",
-      "numbers": [
-        6,
-        7,
-        9,
-        16,
-        31,
-        41
-      ],
-      "matched": [
-        6,
-        16,
-        41
-      ],
+      "numbers": [6, 7, 9, 16, 31, 41],
+      "matched": [6, 16, 41],
       "result": "당첨",
       "prize": "5등 · 5,000원"
     },
     "routine": [
-      {
-        "when": "토 21:00",
-        "what": "결과 대조"
-      },
-      {
-        "when": "일 18:00",
-        "what": "새 5게임 구매"
-      }
+      { "when": "토 21:00", "what": "결과 대조" },
+      { "when": "일 18:00", "what": "새 5게임 구매" }
     ],
-    "note": "5게임 5,000원 · 매주 새 번호로 구매해 결과까지 챙겨요"
+    "note": "온라인 5게임(A~E) + 종이 2장 10게임(1A~1E · 2A~2E) 총 15게임 · 토요일 추첨 후 한꺼번에 대조해요"
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
