@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-11",
-  "dateLabel": "12월 11일 금요일",
-  "updatedLabel": "18:13 갱신",
+  "date": "2026-12-18",
+  "dateLabel": "12월 18일 금요일",
+  "updatedLabel": "11:17 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
     "now": {
-      "temp": "4°",
-      "feels": "3°",
-      "cond": "대체로 맑음",
-      "humidity": "90%",
-      "wind": "북서풍 6km/h",
-      "obs": "06:38 기준"
+      "temp": "2°",
+      "feels": "1°",
+      "cond": "구름 조금",
+      "humidity": "83%",
+      "wind": "서풍 7km/h",
+      "obs": "06:36 기준"
     },
-    "hi": "10°",
-    "lo": "3°",
+    "hi": "6°",
+    "lo": "1°",
     "precip": "0%",
-    "sun": "일출 07:24 · 일몰 17:11",
+    "sun": "일출 07:29 · 일몰 17:13",
     "dust": [
       {
         "label": "미세먼지",
-        "value": "22",
+        "value": "43",
         "unit": "㎍/㎥",
-        "grade": "좋음"
+        "grade": "보통"
       },
       {
         "label": "초미세먼지",
-        "value": "17",
+        "value": "28",
         "unit": "㎍/㎥",
         "grade": "보통"
       }
     ],
-    "dustNote": "중방동 측정소 06:00 기준 · 종일 대체로 맑음, 일교차 7°C",
+    "dustNote": "중방동 측정소 06:00 기준 · 오늘 비 소식 없이 흐림",
     "days": [
       {
         "day": "토",
-        "date": "12/12",
-        "cond": "구름 조금",
-        "hi": "8°",
-        "lo": "1°"
+        "date": "12/19",
+        "cond": "대체로 흐림",
+        "hi": "4°",
+        "lo": "-2°"
       },
       {
         "day": "일",
-        "date": "12/13",
-        "cond": "이슬비 · 비",
-        "hi": "8°",
-        "lo": "3°"
+        "date": "12/20",
+        "cond": "이슬비",
+        "hi": "3°",
+        "lo": "-2°"
       },
       {
         "day": "월",
-        "date": "12/14",
-        "cond": "비",
-        "hi": "8°",
-        "lo": "4°"
+        "date": "12/21",
+        "cond": "이슬비 후 맑음",
+        "hi": "4°",
+        "lo": "0°"
       }
     ],
     "attribution": [
@@ -67,88 +67,88 @@
     ]
   },
   "market": {
-    "krxTitle": "국내 증시 · 12/10 종가 & 야간선물",
+    "krxTitle": "국내 증시 · 12/17 종가 & 야간선물",
     "krx": [
       {
         "name": "코스피",
-        "value": "5,351.09",
+        "value": "5,153.66",
         "dar": "지수",
-        "change": "+1.71%",
+        "change": "+2.26%",
         "dir": "up"
       },
       {
         "name": "코스닥",
-        "value": "733.78",
+        "value": "743.46",
         "dar": "지수",
-        "change": "+1.26%",
+        "change": "+1.49%",
         "dir": "up"
       },
       {
         "name": "코스피200 야간",
-        "value": "795.10",
+        "value": "814.70",
         "dar": "pt",
-        "change": "-2.92%",
-        "dir": "down"
+        "change": "+3.82%",
+        "dir": "up"
       },
       {
         "name": "SK하이닉스",
-        "value": "1,268,000",
+        "value": "1,224,000",
         "dar": "원",
-        "change": "+3.17%",
+        "change": "+4.08%",
         "dir": "up"
       },
       {
         "name": "삼성전자",
-        "value": "186,900",
+        "value": "179,000",
         "dar": "원",
-        "change": "+2.47%",
+        "change": "+2.87%",
         "dir": "up"
       }
     ],
-    "usTitle": "미국 정규장 마감 · 12/11 06:00",
+    "usTitle": "미국 정규장 마감 · 12/18 06:50",
     "us": [
       {
         "name": "엔비디아",
         "tick": "NVDA",
-        "value": "$125.57",
-        "change": "-5.46%",
-        "dir": "down",
-        "sub": "정규장 마감 · 필라델피아 반도체 8,794.95 (-4.69%)"
+        "value": "$137.77",
+        "change": "+11.75%",
+        "dir": "up",
+        "sub": "정규장 마감 · 필라델피아 반도체 10,180.03 (+8.65%)"
       }
     ],
     "futures": [
       {
         "name": "S&P500 선물",
         "tick": "ES",
-        "value": "7,040.50",
-        "change": "-3.08%",
-        "dir": "down"
+        "value": "7,254.25",
+        "change": "+4.04%",
+        "dir": "up"
       },
       {
         "name": "나스닥100 선물",
         "tick": "NQ",
-        "value": "25,935.50",
-        "change": "-3.53%",
-        "dir": "down"
+        "value": "27,562.25",
+        "change": "+5.00%",
+        "dir": "up"
       },
       {
         "name": "다우 선물",
         "tick": "YM",
-        "value": "49,128.00",
-        "change": "-3.28%",
-        "dir": "down"
+        "value": "49,421.00",
+        "change": "+3.10%",
+        "dir": "up"
       }
     ],
     "fx": [
       {
         "name": "원/달러",
         "tick": "USD/KRW",
-        "value": "1,329.01",
-        "change": "+0.89%",
-        "dir": "up"
+        "value": "1,339.96",
+        "change": "-0.07%",
+        "dir": "down"
       }
     ],
-    "note": "미국 선물·환율은 12/11 06:50 KST, 야간선물은 06:00 마감(주간 종가 819.05 대비) 기준"
+    "note": "미국 선물은 12/18 06:32 KST, 환율·SOX는 06:42 KST, 야간선물은 06:00 마감(814.70 +3.82%) 기준 · 미 10년물 금리 4.971% (+0.081%p)"
   },
   "lotto": {
     "title": "로또 6/45",
@@ -160,102 +160,123 @@
     "winningNumbers": [],
     "bonusNumber": null,
     "games": [
-      { "id": "A", "numbers": [15, 21, 22, 29, 36, 40], "matched": [] },
-      { "id": "B", "numbers": [2, 4, 8, 10, 12, 45], "matched": [] },
-      { "id": "C", "numbers": [5, 12, 14, 28, 43, 44], "matched": [] },
-      { "id": "D", "numbers": [3, 13, 16, 19, 28, 41], "matched": [] },
-      { "id": "E", "numbers": [2, 16, 21, 22, 30, 36], "matched": [] }
+      {
+        "id": "A",
+        "numbers": [
+          15,
+          21,
+          22,
+          29,
+          36,
+          40
+        ],
+        "matched": []
+      },
+      {
+        "id": "B",
+        "numbers": [
+          2,
+          4,
+          8,
+          10,
+          12,
+          45
+        ],
+        "matched": []
+      },
+      {
+        "id": "C",
+        "numbers": [
+          5,
+          12,
+          14,
+          28,
+          43,
+          44
+        ],
+        "matched": []
+      },
+      {
+        "id": "D",
+        "numbers": [
+          3,
+          13,
+          16,
+          19,
+          28,
+          41
+        ],
+        "matched": []
+      },
+      {
+        "id": "E",
+        "numbers": [
+          2,
+          16,
+          21,
+          22,
+          30,
+          36
+        ],
+        "matched": []
+      }
     ],
     "last": {
       "roundLabel": "제1253회",
       "drawDate": "2026-12-05",
       "game": "C",
-      "numbers": [6, 7, 9, 16, 31, 41],
-      "matched": [6, 16, 41],
+      "numbers": [
+        6,
+        7,
+        9,
+        16,
+        31,
+        41
+      ],
+      "matched": [
+        6,
+        16,
+        41
+      ],
       "result": "당첨",
       "prize": "5등 · 5,000원"
     },
     "routine": [
-      { "when": "토 21:00", "what": "결과 대조" },
-      { "when": "일 18:00", "what": "새 5게임 구매" }
+      {
+        "when": "토 21:00",
+        "what": "결과 대조"
+      },
+      {
+        "when": "일 18:00",
+        "what": "새 5게임 구매"
+      }
     ],
     "note": "5게임 5,000원 · 매주 새 번호로 구매해 결과까지 챙겨요"
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/13 제출 58건",
+    "asOf": "12/18 제출 79건",
     "summary": {
-      "applied": 58,
+      "applied": 79,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {
-      "won": 0,
-      "lost": 1,
-      "pending": 57
-    },
+    "resultsSummary": {"won": 0, "lost": 3, "pending": 76},
     "upcomingAnnounces": [
-      {
-        "date": "2026-12-11",
-        "label": "축평원"
-      },
-      {
-        "date": "2026-12-14",
-        "label": "포천·환경산업기술원"
-      },
-      {
-        "date": "2026-12-15",
-        "label": "교보·인천 아이맵"
-      },
-      {
-        "date": "2026-12-16",
-        "label": "질병청"
-      },
-      {
-        "date": "2026-12-17",
-        "label": "문체부·쌀력고사·대구 동구"
-      },
-      {
-        "date": "2026-12-18",
-        "label": "식품·지역N·광주·모두의카드"
-      },
-      {
-        "date": "2026-12-21",
-        "label": "계양·서초·소방청"
-      },
-      {
-        "date": "2026-12-22",
-        "label": "경국대·문학번역원"
-      },
-      {
-        "date": "2026-12-23",
-        "label": "통계청·양평군"
-      },
-      {
-        "date": "2026-12-24",
-        "label": "행안부"
-      },
-      {
-        "date": "2026-12-31",
-        "label": "국민연금"
-      },
-      {
-        "date": "2027-01-07",
-        "label": "부산관광"
-      },
-      {
-        "date": "2027-01-08",
-        "label": "대한민국"
-      },
-      {
-        "date": "2026-12",
-        "label": "인천공항"
-      },
-      {
-        "date": null,
-        "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국립해양박물관"
-      }
+      {"date": "2026-12-18", "label": "식품·지역N·광주·모두의카드"},
+      {"date": "2026-12-21", "label": "계양·서초·소방청·한국공예·디자인문화진흥원·영등위"},
+      {"date": "2026-12-22", "label": "경국대·문학번역원"},
+      {"date": "2026-12-23", "label": "통계청·양평군·부동산원"},
+      {"date": "2026-12-24", "label": "행안부·성평등가족부·지진안전·남원IC"},
+      {"date": "2026-12-28", "label": "용인문화재단"},
+      {"date": "2026-12-29", "label": "국립중앙도서관"},
+      {"date": "2026-12-31", "label": "국민연금"},
+      {"date": "2027-01-05", "label": "TS무사고"},
+      {"date": "2027-01-07", "label": "부산관광"},
+      {"date": "2027-01-08", "label": "대한민국·하나자산운용"},
+      {"date": "2026-12", "label": "인천공항"},
+      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업·SH·보훈공단·KINAC·건강가정진흥원"}
     ],
     "items": [
       {
@@ -277,7 +298,7 @@
         "announce": "2026-12-11",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA/viewform",
         "resultStatus": "미당첨",
-        "resultNote": "12/11 발표 40명 미포함"
+        "resultNote": "12/11 발표 (확인 필요)"
       },
       {
         "no": 3,
@@ -298,7 +319,7 @@
         "announce": "2026-12-16",
         "url": "https://form.naver.com/response/A9ez79gXKd2",
         "resultStatus": "발표대기",
-        "resultNote": "12/16 발표 예정"
+        "resultNote": "12/16 발표 (확인 필요)"
       },
       {
         "no": 5,
@@ -329,8 +350,8 @@
         "deadline": "2026-12-10 24:00",
         "announce": "2026-12-15",
         "url": "https://www.kbedu.or.kr/event/2026/juvenile-support/index.html",
-        "resultStatus": "발표대기",
-        "resultNote": "12/15 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "12/15 발표 (확인 필요)"
       },
       {
         "no": 8,
@@ -341,7 +362,7 @@
         "announce": "2026-12-17",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform",
         "resultStatus": "발표대기",
-        "resultNote": "12/17 발표 예정"
+        "resultNote": "12/17 발표 (확인 필요)"
       },
       {
         "no": 9,
@@ -363,7 +384,7 @@
         "announce": "2026-12-17",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
         "resultStatus": "발표대기",
-        "resultNote": "12/17 발표 예정"
+        "resultNote": "12/17 발표 (확인 필요)"
       },
       {
         "no": 11,
@@ -501,8 +522,8 @@
         "deadline": "2026-12-10 23:30",
         "announce": "2026-12-14",
         "url": "https://form.naver.com/response/JeNoRB6NWod",
-        "resultStatus": "발표대기",
-        "resultNote": "12/14 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "12/14 발표 (확인 필요)"
       },
       {
         "no": 24,
@@ -719,7 +740,7 @@
         "announce": "2026-12-14",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLScBc-RLUVVxFAZGqHG4j0mhwkf5S2mqt_Rfpha9KyCdDxMiCA/viewform",
         "resultStatus": "발표대기",
-        "resultNote": "12/14 발표 예정"
+        "resultNote": "12/14 발표 (확인 필요)"
       },
       {
         "no": 45,
@@ -780,7 +801,7 @@
         "announce": "2026-12-15",
         "url": "https://imap.incheon.go.kr/sgp/ias/publicSrvy/start?srvySn=8",
         "resultStatus": "발표대기",
-        "resultNote": "12/15 발표 예정"
+        "resultNote": "12/15 발표 (확인 필요)"
       },
       {
         "no": 51,
@@ -791,7 +812,7 @@
         "announce": "2026-12-17",
         "url": "https://form.naver.com/response/GhwLDjRGJCO",
         "resultStatus": "발표대기",
-        "resultNote": "12/17 발표 예정"
+        "resultNote": "12/17 발표 (확인 필요)"
       },
       {
         "no": 52,
@@ -843,7 +864,7 @@
         "deadline": "2026-12-17",
         "url": "https://form.naver.com/response/Gnh9pnSDruM",
         "resultStatus": "발표대기",
-        "resultNote": "12월 중 개별 발송"
+        "resultNote": "발표일 미정"
       },
       {
         "no": 57,
@@ -861,145 +882,341 @@
         "host": "소방청",
         "prize": "메가커피 음료 1잔 (500명) / GS25 3,000원권 (64명) / 올리브영 5,000원권 (26명)",
         "deadline": "2026-12-13",
+        "announce": "2026-12-21",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg/viewform",
         "resultStatus": "발표대기",
-        "resultNote": "12/21 발송 예정",
-        "announce": "2026-12-21"
+        "resultNote": "12/21 발표 예정"
+      },
+      {
+        "no": 59,
+        "title": "발명특허웹진 499호 OX 퀴즈 이벤트",
+        "host": "한국발명진흥회",
+        "prize": "신세계상품권 1만 원 모바일쿠폰 (4명)",
+        "deadline": "2026-12-15",
+        "url": "https://form.naver.com/response/GDesoNMFXyw",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 60,
+        "title": "[공공디자인 종합정보시스템] 이용자 만족도 설문조사",
+        "host": "한국공예·디자인문화진흥원",
+        "prize": "투썸플레이스 커피 쿠폰 (50명)",
+        "deadline": "2026-12-15",
+        "announce": "2026-12-21",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdGOOFpAgpoH0JAmD5hCmWrdOhV3iXIk2cIPWUxvH7WPhDz4g/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/21 발표 예정"
+      },
+      {
+        "no": 61,
+        "title": "올해 당신의 수성구는 어떠셨나요? (2026 수성구 축제 만족도 설문)",
+        "host": "수성문화원",
+        "deadline": "2026-12-15",
+        "url": "https://form.naver.com/response/68xJBJdEmin",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 62,
+        "title": "제4회 광산뮤직ON페스티벌 시민의견수렴 이벤트",
+        "host": "광주광역시 광산구",
+        "prize": "모바일 커피 쿠폰 1만 원 (150명)",
+        "deadline": "2026-12-16 23:59 (폼은 12-17 00:00 종료)",
+        "url": "https://form.naver.com/response/EP3khT2pyL2",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 63,
+        "title": "대구시마을공동체만들기지원센터 공식 웹진 달팽이 [95호] 독자퀴즈 이벤트",
+        "host": "대구광역시 (대구시마을공동체만들기지원센터)",
+        "prize": "커피 쿠폰 (공고 15명·폼 표기 25명)",
+        "deadline": "2026-12-16",
+        "announce": "2026-12-17",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/17 발표 (확인 필요)"
+      },
+      {
+        "no": 64,
+        "title": "2026년 청소년 상상티(T)움 홍보 퀴즈 이벤트 — 상상티움 어디까지 아니?",
+        "host": "부산광역시청소년활동진흥센터",
+        "prize": "모바일 기프티콘 (40명)",
+        "deadline": "2026-12-16",
+        "url": "https://form.naver.com/response/HZZM5lBWiuI",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 65,
+        "title": "기록 속 정답찾기 이벤트 및 국가기록포털 사용자 만족도 조사",
+        "host": "국가기록원",
+        "prize": "모바일 쿠폰 (추첨, 인원 미공지)",
+        "deadline": "2026-12-16",
+        "url": "https://form.naver.com/response/I9wrveCUrHM",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 66,
+        "title": "광업인의 날 기념 도전! 광업 골든벨 퀴즈",
+        "host": "한국광해광업공단",
+        "prize": "1만 원 상당 쿠폰 (다득점자 중 25명)",
+        "deadline": "2026-12-18 23:59",
+        "url": "https://forms.gle/hfq8ZMkPV4eq1f8r6",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 67,
+        "title": "영상물등급위원회 「우리 가족 미디어 서약」 캠페인 설문조사 이벤트",
+        "host": "영상물등급위원회",
+        "prize": "네이버페이 포인트 1만 원권 (206명)",
+        "deadline": "2026-12-18 (공고에 12-17 표기 있음)",
+        "announce": "2026-12-21",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/21 발표 예정"
+      },
+      {
+        "no": 68,
+        "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
+        "host": "성평등가족부",
+        "prize": "커피·제과상품권 1만 원권 상당 (300명)",
+        "deadline": "2026-12-20",
+        "announce": "2026-12-24",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/24 발표 예정"
+      },
+      {
+        "no": 69,
+        "title": "SH 청렴일보 - 도전! 시민 팩트체커 퀴즈",
+        "host": "서울주택도시개발공사(SH)",
+        "prize": "메가커피 카페라떼 기프티콘 (100명)",
+        "deadline": "2026-12-24 18:00",
+        "url": "https://form.naver.com/response/IMG7wP92VsG",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 70,
+        "title": "🎁 2026 지진안전 누리집 12월 퀴즈 EVENT!",
+        "host": "행정안전부 (지진안전 누리집)",
+        "prize": "모바일 상품권 5,000원 (30명 추첨)",
+        "deadline": "2026-12-22",
+        "announce": "2026-12-24",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScnKJTToatYfxglWTaU69jjLfalNNb1pIjz6f45ZoZatA93OA/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/24 발표 예정"
+      },
+      {
+        "no": 71,
+        "title": "2026 남원 IC 명칭 변경 시민 의견 수렴 이벤트",
+        "host": "남원시",
+        "prize": "다이소 모바일 금액권 5,000원권 (55명) / 메가커피 HOT 아메리카노 (100명)",
+        "deadline": "2026-12-21 24:00",
+        "announce": "2026-12-24 16:00",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/24 발표 예정"
+      },
+      {
+        "no": 72,
+        "title": "2026년 <TS 매거진> 겨울호 '오늘도 무사고' 안전수칙 퀴즈 이벤트",
+        "host": "한국교통안전공단 (TS매거진, 운영 경성미디어그룹)",
+        "prize": "TS 여행용 파우치 (인원 미기재·50명으로 안내됨)",
+        "deadline": "2026-12-31",
+        "announce": "2027-01-05",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "1/5 발표 예정"
+      },
+      {
+        "no": 73,
+        "title": "[EVENT] 한국부동산원 중장기 경영목표 대국민 설문조사!",
+        "host": "한국부동산원",
+        "prize": "투썸플레이스 커피 쿠폰 (50명 추첨)",
+        "deadline": "2026-12-18",
+        "announce": "2026-12-23",
+        "url": "https://form.naver.com/response/8ViEyVptZzL",
+        "resultStatus": "발표대기",
+        "resultNote": "12/23 발표 예정"
+      },
+      {
+        "no": 74,
+        "title": "[EVENT] 2026 대한민국 펀드대상 올해의 혁신ETF 수상 기념 퀴즈 이벤트",
+        "host": "하나자산운용",
+        "prize": "커피 기프티콘 (당첨 200명, 1만원 상당)",
+        "deadline": "2026-12-19",
+        "announce": "2027-01-08",
+        "url": "https://form.naver.com/response/A6zFJ0uUTg3",
+        "resultStatus": "발표대기",
+        "resultNote": "1/8 발표 예정"
+      },
+      {
+        "no": 75,
+        "title": "보훈공단 핵심가치 초성 퀴즈 이벤트",
+        "host": "한국보훈복지의료공단",
+        "prize": "카페 모바일 금액권 1만원 (추첨)",
+        "deadline": "2026-12-18 23:30",
+        "url": "https://form.naver.com/response/aAoXQowT89",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 76,
+        "title": "2026년 <KINAC 뉴스레터> 서비스 경험 및 만족도 설문조사",
+        "host": "한국원자력통제기술원(KINAC)",
+        "prize": "BHC치킨 3만원(10명)·교보문고 2만원(10명)·네이버페이 1만원(50명)",
+        "deadline": "2026-12-18",
+        "url": "https://form.naver.com/response/8K10AYdT4q",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 77,
+        "title": "2026 용인문화재단 5대사업을 뽑아주세요!",
+        "host": "용인문화재단",
+        "prize": "이디야 밀크티 (50명 추첨)",
+        "deadline": "2026-12-22",
+        "announce": "2026-12-28",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/28 발표 예정"
+      },
+      {
+        "no": 78,
+        "title": "2026 한국건강가정진흥원 온라인 홍보 채널 만족도 조사",
+        "host": "한국건강가정진흥원",
+        "prize": "컴포즈커피 5,000원권 (60명 추첨)",
+        "deadline": "2026-12-21 12:00",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 79,
+        "title": "2026년도 코리안메모리 및 온나루 만족도 조사",
+        "host": "국립중앙도서관",
+        "prize": "커피 상품권 (100명 추첨)",
+        "deadline": "2026-12-21 23:59",
+        "announce": "2026-12-29",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdT7YffFIISW36CZWUfreNq-c61lbbAt__ii9DI4hh-n9tJfQ/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/29 발표 예정"
       }
     ],
-    "note": "누적 58건 응모 완료 · 오늘(12/13) 2건 추가"
+    "note": "79건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
   },
   "papers": {
-    "asOf": "12/11 조간 1면",
-    "note": "중앙지 주요 1면 기준 · 제목은 각 신문사 지면 표기",
+    "asOf": "12/18 조간 1면",
+    "note": "주요 조간·경제지 12월 18일자 1면 핵심 기사 기준",
     "groups": [
       {
-        "headline": "조희대 대법원장 탄핵안 가결…헌정사 첫 사법수장 직무정지",
+        "headline": "삼성, 對美 반도체 투자 180조 원으로 확대… 최첨단 팹 3곳 추가",
         "photo": true,
         "papers": [
-          "경향",
-          "국민",
+          "조선",
           "매경",
+          "한경",
           "서울",
-          "중앙",
-          "한겨레",
+          "한국"
+        ],
+        "lines": [
+          {
+            "paper": "조선",
+            "text": "삼성, 美 반도체 투자 180조원으로 확대"
+          },
+          {
+            "paper": "매경",
+            "text": "삼성 180조 투자…美파운드리 승부수"
+          },
+          {
+            "paper": "한경",
+            "text": "삼성전자, 美에 180조 베팅…최첨단 팹 3곳 더 짓는다"
+          }
+        ],
+        "note": "한미 정상회담을 앞두고 대미 투자 확대"
+      },
+      {
+        "headline": "원전 공론화위 ‘2040년 원전 비중 30~50%’ 권고, 시민 80% ‘줄이면 안 돼’",
+        "papers": [
+          "조선",
+          "경향",
+          "매경",
           "한경",
           "한국"
         ],
         "lines": [
           {
-            "paper": "한경",
-            "text": "조희대 탄핵 … 초유의 사법수장 직무정지"
-          },
-          {
-            "paper": "매경",
-            "text": "초유의 대법원장 직무정지…曺 \"탄핵사유 부당\""
-          },
-          {
-            "paper": "한겨레",
-            "text": "사상 첫 대법원장 탄핵안 통과…“역사적 사명감” “역사의 죄인”"
-          }
-        ],
-        "note": "10일 국회 본회의 찬성 169표 가결 · 대법원 천대엽 권한대행 체제 전환"
-      },
-      {
-        "headline": "한준호 행안장관 후보자 인사청문회 이력·전문성 논란",
-        "papers": [
-          "경향",
-          "국민",
-          "서울",
-          "조선",
-          "한겨레"
-        ],
-        "lines": [
-          {
-            "paper": "국민",
-            "text": "부풀린 이력, 텅 빈 전문성… 경찰 계급도 몰라"
-          },
-          {
-            "paper": "한겨레",
-            "text": "“학력 콤플렉스” 고개 숙였지만…‘거짓 논란’ 해소 못한 한준호"
-          }
-        ],
-        "note": "10일 청문회서 학력 누락·이력 부풀리기·경찰 계급 오답 등 도마"
-      },
-      {
-        "headline": "美 연준 금리 0.25%p 인상…내년 최소 2회 추가 인상 시사",
-        "papers": [
-          "매경",
-          "한경"
-        ],
-        "lines": [
-          {
-            "paper": "한경",
-            "text": "美 내년 최소 2회 금리인상 ‘동시다발 긴축’의 시대로"
-          },
-          {
-            "paper": "매경",
-            "text": "美연준 석달만에 금리인상 … 내년 2차례 추가인상 시사"
-          }
-        ],
-        "note": "美 기준금리 4.00~4.25%로 인상 · 한미 금리차 상단 1.00%p로 확대"
-      },
-      {
-        "headline": "분당·과천·서울 집값 동반 하락…수도권 내림세 확산",
-        "papers": [
-          "매경",
-          "한경"
-        ],
-        "lines": [
-          {
-            "paper": "매경",
-            "text": "분당·과천 집값도 꺾였다"
-          },
-          {
-            "paper": "한경",
-            "text": "과천·분당·용인 집값도 떨어졌다"
-          }
-        ],
-        "note": "서울 아파트 매맷값 2주째 하락(-0.05%) · 경기 남부까지 하락 전환"
-      },
-      {
-        "headline": "50년 뒤 인구 절반이 65세 이상…고령화·해외 인력난 경고",
-        "papers": [
-          "경향",
-          "한국",
-          "조선",
-          "중앙",
-          "매경"
-        ],
-        "lines": [
-          {
             "paper": "경향",
-            "text": "50년 뒤…인구 절반이 ‘65세 이상’"
+            "text": "‘원전 확대’ 명분 깔아준 공론화위"
           },
           {
             "paper": "조선",
-            "text": "中 자동차 수출, 세계 첫 1000만대 돌파"
+            "text": "2040년 원전 비중 30~50% 권고, 시민 80% ‘줄이면 안 돼’"
+          }
+        ]
+      },
+      {
+        "headline": "통합 대한항공 출범 · 중 ‘미·중 무역휴전 연장’ · 육아휴직 3명 중 1명 아빠",
+        "papers": [
+          "매경",
+          "한경",
+          "국민",
+          "경향"
+        ],
+        "lines": [
+          {
+            "paper": "매경·한경",
+            "text": "6년 만에 통합 대한항공 공식 출범"
           },
           {
-            "paper": "매경",
-            "text": "\"몸값 두배불러 빼가\" … 美삼성팹 인력 비상"
+            "paper": "국민",
+            "text": "中 ‘미·중 무역휴전 연장’"
+          },
+          {
+            "paper": "경향",
+            "text": "육아휴직 3명 중 1명 ‘아빠’"
           }
+        ]
+      },
+      {
+        "headline": "현직 부장판사 사의 표명 · 건설업 26년 만의 최악 불황",
+        "papers": [
+          "서울",
+          "조선",
+          "한경"
         ],
-        "note": "생산인구 10년 뒤 381만명 감소 전망 · 테슬라·TSMC 美 반도체 인력 쟁탈전"
+        "lines": [
+          {
+            "paper": "서울",
+            "text": "현직 부장판사(광주지법)도 사의 표명"
+          },
+          {
+            "paper": "한경",
+            "text": "1년 새 일자리 16만개 증발…건설업 26년 만의 최악 불황"
+          }
+        ]
       }
     ]
   },
   "lions": {
-    "asOf": "12/11 06:50 기준",
+    "asOf": "12/18 06:50 기준",
     "items": [
       {
-        "label": "원태인",
-        "text": "삼성 잔류 확정 (4년 최대 195억 원)"
+        "label": "후라도·디아즈",
+        "text": "2027 재계약 확정 (후라도 최대 170만 달러 · 디아즈 140만 달러, 12/17 발표)"
       },
       {
-        "label": "전병우",
-        "text": "삼성 잔류 확정 (4년 최대 14억 원 · 12/8 공식 발표)"
+        "label": "원태인·전병우",
+        "text": "삼성 잔류 확정 (원태인 4년 최대 195억 · 전병우 4년 최대 14억)"
       },
       {
-        "label": "구자욱",
-        "text": "SSG 랜더스 이적 (8년 총액 308억 원 · 12/8 골든글러브 수상)"
+        "label": "구자욱·보상선수",
+        "text": "SSG 이적(308억 원) → 좌완 박시후(25) + 10억 원 지명 (12/11)"
       }
     ]
   }
