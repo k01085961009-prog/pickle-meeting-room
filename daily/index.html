@@ -428,6 +428,19 @@
   .wk-top{ font-size:13.5px; font-weight:750; color:#3F2A34; }
   .wk-sub{ font-size:11.5px; color:var(--muted); margin-top:1px; }
   .wk-right{ text-align:right; flex:0 0 auto; font-size:12.5px; font-weight:750; color:#B3466A; }
+  .wk-chart-box{
+    background:#FCF7F9; border:1px solid #F5E6EB; border-radius:14px;
+    padding:10px 10px 8px; margin-bottom:10px;
+  }
+  .wk-chart-head{
+    display:flex; align-items:center; justify-content:space-between;
+    font-size:11px; font-weight:700; color:var(--muted); margin-bottom:6px;
+  }
+  .wk-legend{ display:flex; gap:10px; align-items:center; }
+  .wk-legend span{ display:inline-flex; align-items:center; gap:4px; }
+  .wk-legend i.bar{ width:9px; height:9px; border-radius:3px; background:#FF9EB9; display:inline-block; }
+  .wk-legend i.dot{ width:7px; height:7px; border-radius:50%; background:#7B68C8; display:inline-block; }
+  .wk-chart-svg{ width:100%; height:auto; display:block; overflow:visible; }
   }
   .skeleton{
     height:96px; border-radius:22px; margin-bottom:13px;
@@ -967,6 +980,44 @@
 
     var list = w.sessions || [];
     if (list.length){
+      var chrono = list.slice().sort(function(a, b){ return (a.no || 0) - (b.no || 0); });
+      var W = 340, H = 124, padL = 14, padR = 14, padT = 20, padB = 22;
+      var plotW = W - padL - padR, plotH = H - padT - padB;
+      var n = chrono.length;
+      var step = plotW / n;
+      var barW = Math.min(20, step * 0.54);
+      var dists = chrono.map(function(it){ return parseFloat(String(it.distance || '0').replace(/[^0-9.]/g, '')) || 0; });
+      var cals = chrono.map(function(it){ return parseFloat(String(it.calories || '0').replace(/[^0-9.]/g, '')) || 0; });
+      var maxD = Math.max.apply(null, dists.concat([6.5]));
+      var minC = Math.min.apply(null, cals) - 30;
+      var maxC = Math.max.apply(null, cals) + 20;
+      if (maxC <= minC) maxC = minC + 100;
+
+      var barsSvg = '', pts = [], dotsSvg = '', xLabelsSvg = '';
+      for (var i = 0; i < n; i++){
+        var cx = padL + step * (i + 0.5);
+        var bh = Math.max(8, (dists[i] / maxD) * (plotH - 6));
+        var by = padT + plotH - bh;
+        barsSvg += '<rect x="' + (cx - barW / 2).toFixed(1) + '" y="' + by.toFixed(1) + '" width="' + barW.toFixed(1) + '" height="' + bh.toFixed(1) + '" rx="5" fill="#FFB3C9"/>';
+        barsSvg += '<text x="' + cx.toFixed(1) + '" y="' + (by - 4).toFixed(1) + '" text-anchor="middle" font-size="8.5" font-weight="700" fill="#B3466A">' + dists[i].toFixed(1) + '</text>';
+
+        var cy = padT + plotH - ((cals[i] - minC) / (maxC - minC)) * (plotH - 14) - 4;
+        pts.push(cx.toFixed(1) + ',' + cy.toFixed(1));
+        dotsSvg += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="3.2" fill="#7B68C8" stroke="#FCF7F9" stroke-width="1.4"/>';
+        xLabelsSvg += '<text x="' + cx.toFixed(1) + '" y="' + (H - 5) + '" text-anchor="middle" font-size="9" font-weight="700" fill="#9E858E">#' + esc(chrono[i].no) + '</text>';
+      }
+      var lineSvg = n > 1 ? '<polyline fill="none" stroke="#7B68C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="' + pts.join(' ') + '"/>' : '';
+
+      html += '<div class="wk-chart-box">' +
+        '<div class="wk-chart-head"><span>회차별 거리 · 칼로리 추이</span>' +
+          '<div class="wk-legend"><span><i class="bar"></i>거리(km)</span><span><i class="dot"></i>칼로리</span></div>' +
+        '</div>' +
+        '<svg class="wk-chart-svg" viewBox="0 0 ' + W + ' ' + H + '" aria-label="운동 거리 및 칼로리 그래프">' +
+          '<line x1="' + padL + '" y1="' + (padT + plotH) + '" x2="' + (W - padR) + '" y2="' + (padT + plotH) + '" stroke="#EFE0E5" stroke-width="1"/>' +
+          barsSvg + lineSvg + dotsSvg + xLabelsSvg +
+        '</svg>' +
+      '</div>';
+
       var showLimit = 3;
       html += '<div class="wk-list">';
       list.forEach(function(item, idx){
