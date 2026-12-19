@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "dateLabel": "12월 18일 금요일",
-  "updatedLabel": "15:16 갱신",
+  "updatedLabel": "11:26 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -193,28 +193,29 @@
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/18 제출 79건",
+    "asOf": "12/19 제출 88건",
     "summary": {
-      "applied": 79,
+      "applied": 88,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {"won": 0, "lost": 8, "pending": 71},
+    "resultsSummary": {"won": 0, "lost": 8, "pending": 80},
     "upcomingAnnounces": [
-      {"date": "2026-12-18", "label": "식품·지역N·광주·모두의카드"},
-      {"date": "2026-12-21", "label": "계양·서초·소방청·한국공예·디자인문화진흥원·영등위"},
-      {"date": "2026-12-22", "label": "경국대·문학번역원"},
-      {"date": "2026-12-23", "label": "통계청·양평군·부동산원"},
+      {"date": "2026-12-21", "label": "계양·서초·소방청·한국공예·디자인문화진흥원·영등위·안성시·대전시설공단·가족친화설문"},
+      {"date": "2026-12-22", "label": "경국대·문학번역원·김포문화재단"},
+      {"date": "2026-12-23", "label": "통계청·양평군·부동산원·인천관광공사"},
       {"date": "2026-12-24", "label": "행안부·성평등가족부·지진안전·남원IC"},
+      {"date": "2026-12-27", "label": "국가어항"},
       {"date": "2026-12-28", "label": "용인문화재단"},
       {"date": "2026-12-29", "label": "국립중앙도서관"},
+      {"date": "2026-12-30", "label": "서울교통공사"},
       {"date": "2026-12-31", "label": "국민연금"},
       {"date": "2027-01-05", "label": "TS무사고"},
       {"date": "2027-01-07", "label": "부산관광"},
       {"date": "2027-01-08", "label": "대한민국·하나자산운용"},
       {"date": "2026-12", "label": "인천공항"},
-      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업·SH·보훈공단·KINAC·건강가정진흥원"}
+      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업·SH·보훈공단·KINAC·건강가정진흥원·강남문화재단·군포청소년재단"}
     ],
     "items": [
       {
@@ -278,7 +279,7 @@
         "announce": "2026-12-18",
         "url": "https://form.naver.com/response/HrPu3fyxJx1",
         "resultStatus": "미당첨",
-        "resultNote": "12/18 발표 예정"
+        "resultNote": "12/18 발표 (확인 필요)"
       },
       {
         "no": 7,
@@ -333,7 +334,7 @@
         "announce": "2026-12-18",
         "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
         "resultStatus": "미당첨",
-        "resultNote": "12/18 발표 예정"
+        "resultNote": "12/18 발표 (확인 필요)"
       },
       {
         "no": 12,
@@ -344,7 +345,7 @@
         "announce": "2026-12-18",
         "url": "https://www.grtc.co.kr/subway/poll/poll121",
         "resultStatus": "발표대기",
-        "resultNote": "12/18 발표 예정"
+        "resultNote": "12/18 발표 (확인 필요)"
       },
       {
         "no": 13,
@@ -512,7 +513,7 @@
         "announce": "2026-12-18",
         "url": "https://form.naver.com/response/8dZF4fC3RY0",
         "resultStatus": "발표대기",
-        "resultNote": "12/18 발표 예정"
+        "resultNote": "12/18 발표 (확인 필요)"
       },
       {
         "no": 29,
@@ -1044,9 +1045,106 @@
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSdT7YffFIISW36CZWUfreNq-c61lbbAt__ii9DI4hh-n9tJfQ/viewform",
         "resultStatus": "발표대기",
         "resultNote": "12/29 발표 예정"
+      },
+      {
+        "no": 80,
+        "title": "2026년 안성을 빛낸 10대 뉴스 투표",
+        "host": "안성시",
+        "prize": "네이버페이 1만원권 (100명 추첨)",
+        "deadline": "2026-12-20",
+        "announce": "2026-12-21",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/21 발표 예정"
+      },
+      {
+        "no": 81,
+        "title": "2026년 대전시설관리공단 시민참여 이벤트 (온라인 시민설명회·올해의 뉴스 투표)",
+        "host": "대전시설관리공단",
+        "prize": "스타벅스 기프티콘 (10명 추첨)",
+        "deadline": "2026-12-20",
+        "announce": "2026-12-21",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/21 발표 예정"
+      },
+      {
+        "no": 82,
+        "title": "[소곳소곳 김포] 플랫폼 만족도 조사",
+        "host": "김포문화재단",
+        "prize": "1만원 상당 모바일 교환권 (10명 추첨)",
+        "deadline": "2026-12-20",
+        "announce": "2026-12-22",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/22 발표 예정"
+      },
+      {
+        "no": 83,
+        "title": "2026 인천관광공사 SNS 채널 만족도 조사 이벤트",
+        "host": "인천관광공사",
+        "prize": "메가MGC커피 핫 아메리카노 (50명 추첨)",
+        "deadline": "2026-12-20",
+        "announce": "2026-12-23",
+        "url": "https://form.naver.com/response/ATYFIGQHErI",
+        "resultStatus": "발표대기",
+        "resultNote": "12/23 발표 예정"
+      },
+      {
+        "no": 84,
+        "title": "2026년 2차 국가어항 인식도 설문조사",
+        "host": "한국어촌어항공단 (해양수산부·소통24)",
+        "prize": "모바일 커피쿠폰 (공고 35명 / 폼 30명 추첨)",
+        "deadline": "2026-12-20 18:00",
+        "announce": "2026-12-27",
+        "url": "https://form.naver.com/response/4NCnNLpiDSS",
+        "resultStatus": "발표대기",
+        "resultNote": "12/27 발표 예정"
+      },
+      {
+        "no": 85,
+        "title": "교통약자 배려문화 및 임산부 배려석 설문조사 (2026 서울 지하철 교통약자석 설문)",
+        "host": "서울교통공사",
+        "prize": "올리브영 모바일 상품권 5,000원권 (50명 추첨)",
+        "deadline": "2026-12-20 23:59",
+        "announce": "2026-12-30",
+        "url": "https://form.naver.com/response/ILvbAn4zlZu",
+        "resultStatus": "발표대기",
+        "resultNote": "12/30 발표 예정"
+      },
+      {
+        "no": 86,
+        "title": "2026년 12월 강남문화재단 <홍보 이벤트 만족도 조사> 이벤트",
+        "host": "강남문화재단",
+        "prize": "모바일 기프티콘 (당첨 인원 공고 미정)",
+        "deadline": "2026-12-27 23:30",
+        "url": "https://form.naver.com/response/JWE3vkc5d1B",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 87,
+        "title": "2026년도 군포시청소년재단 온라인 소통채널(SNS) 2차 만족도 조사",
+        "host": "군포시청소년재단",
+        "prize": "온누리 모바일상품권 1만원권 (30명 추첨)",
+        "deadline": "2026-12-27",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 88,
+        "title": "2026년 가족친화경영 우수사례 확산 콘텐츠 만족도 설문조사 이벤트",
+        "host": "한국건강가정진흥원",
+        "prize": "CU 모바일 상품권 5,000원권 (100명 추첨)",
+        "deadline": "2026-12-20",
+        "announce": "2026-12-21",
+        "url": "https://form.naver.com/response/EBjpd7nubty",
+        "resultStatus": "발표대기",
+        "resultNote": "12/21 발표 예정"
       }
     ],
-    "note": "79건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
+    "note": "88건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
   },
   "papers": {
     "asOf": "12/18 조간 1면",
