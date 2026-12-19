@@ -972,7 +972,7 @@
       list.forEach(function(item, idx){
         var hiddenAttr = idx >= showLimit ? ' data-extra="1" hidden' : '';
         html += '<div class="wk-item sm-item"' + hiddenAttr + '>' +
-          '<span class="wk-no">#' + esc(item.no) + '</span>' +
+          '<span class="wk-no">' + esc(item.label || ('#' + item.no)) + '</span>' +
           '<div class="wk-main">' +
             '<div class="wk-top">' + esc(item.distance) + ' · ' + esc(item.time) + (item.approx ? ' <small style="font-weight:500;color:#9E858E">(추정)</small>' : '') + '</div>' +
             '<div class="wk-sub">속도 ' + esc(item.speed) + ' · 경사 ' + esc(item.incline) + '</div>' +
