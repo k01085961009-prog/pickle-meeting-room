@@ -388,6 +388,47 @@
     font-size:12px; font-weight:700; border-radius:10px; padding:7px 11px;
     font-family:inherit;
   }
+
+  /* workout */
+  .wk-check-btn{
+    width:100%; border:1.5px solid #FFD0DF; background:#FFF5F8; color:#B33B62;
+    font-family:inherit; font-size:14px; font-weight:800; border-radius:14px;
+    padding:11px 14px; display:flex; align-items:center; justify-content:center; gap:7px;
+    cursor:pointer; transition:all .15s ease; margin-bottom:10px;
+  }
+  .wk-check-btn.done{
+    background:linear-gradient(135deg, #F06E96 0%, #E8688D 100%);
+    border-color:#E8688D; color:#fff;
+    box-shadow:0 6px 14px -8px rgba(232,104,141,.7);
+  }
+  .wk-days{
+    display:grid; grid-template-columns:repeat(7, 1fr); gap:5px; margin-bottom:11px;
+  }
+  .wk-day{
+    border:1px solid #F2E2E7; background:#FCF8FA; border-radius:11px;
+    padding:6px 2px; text-align:center; font-family:inherit; cursor:pointer;
+    display:flex; flex-direction:column; align-items:center; gap:2px;
+  }
+  .wk-day .wd-w{ font-size:10px; font-weight:700; color:var(--muted); }
+  .wk-day .wd-d{ font-size:11.5px; font-weight:800; color:var(--ink-2); }
+  .wk-day .wd-m{ font-size:12px; line-height:1; color:#D8C3CA; font-weight:800; }
+  .wk-day.today{ border-color:#F2B8CB; background:#FFF4F7; }
+  .wk-day.done{ background:#FFE9F1; border-color:#FFC8DA; }
+  .wk-day.done .wd-m{ color:#E8688D; }
+  .wk-item{
+    padding:9px 0; border-top:1px dashed var(--line);
+    display:flex; align-items:center; gap:8px;
+  }
+  .wk-item:first-child{ border-top:0; padding-top:2px; }
+  .wk-no{
+    flex:0 0 auto; font-size:11px; font-weight:800; color:#C4597C;
+    background:#FFF1F6; border-radius:8px; padding:3px 7px;
+  }
+  .wk-main{ flex:1 1 auto; min-width:0; }
+  .wk-top{ font-size:13.5px; font-weight:750; color:#3F2A34; }
+  .wk-sub{ font-size:11.5px; color:var(--muted); margin-top:1px; }
+  .wk-right{ text-align:right; flex:0 0 auto; font-size:12.5px; font-weight:750; color:#B3466A; }
+  }
   .skeleton{
     height:96px; border-radius:22px; margin-bottom:13px;
     background:linear-gradient(90deg,#FFF0F4 25%,#FFF8FA 37%,#FFF0F4 63%);
@@ -861,6 +902,94 @@
     return html + '</section>';
   }
 
+  var WORKOUT_KEY = 'chanchan_workout_checks_v1';
+  function getWorkoutChecks(){
+    try { return JSON.parse(localStorage.getItem(WORKOUT_KEY) || '{}') || {}; }
+    catch(e){ return {}; }
+  }
+  function saveWorkoutChecks(map){
+    try { localStorage.setItem(WORKOUT_KEY, JSON.stringify(map)); } catch(e){}
+  }
+  function kstTodayStr(){
+    var d = new Date(Date.now() + 9 * 3600 * 1000);
+    return d.toISOString().slice(0, 10);
+  }
+  function recent7Days(){
+    var wnames = ['일','월','화','수','목','금','토'];
+    var out = [];
+    var nowMs = Date.now() + 9 * 3600 * 1000;
+    for (var i = 6; i >= 0; i--){
+      var dt = new Date(nowMs - i * 86400000);
+      var iso = dt.toISOString().slice(0, 10);
+      out.push({
+        iso: iso,
+        md: (dt.getUTCMonth() + 1) + '/' + dt.getUTCDate(),
+        w: wnames[dt.getUTCDay()],
+        isToday: i === 0
+      });
+    }
+    return out;
+  }
+  function cardWorkout(w){
+    if (!w) return '';
+    var checks = getWorkoutChecks();
+    var todayIso = kstTodayStr();
+    var todayDone = !!checks[todayIso];
+    var days = recent7Days();
+    var checkedCount = Object.keys(checks).filter(function(k){ return !!checks[k]; }).length;
+    var s = w.summary || {};
+    var totalSessions = (s.sessions || 0) + checkedCount;
+
+    var html = '<section class="card" id="workoutCard">' +
+      head('🏃', w.title || '매일 운동하기', w.asOf || '');
+
+    html += '<button type="button" class="wk-check-btn' + (todayDone ? ' done' : '') + '" data-wk-date="' + todayIso + '">' +
+      (todayDone ? '✓ 오늘(' + todayIso.slice(5).replace('-', '/') + ') 운동 완료!' : '○ 오늘(' + todayIso.slice(5).replace('-', '/') + ') 운동 완료 체크하기') +
+      '</button>';
+
+    html += '<div class="wk-days">';
+    days.forEach(function(day){
+      var done = !!checks[day.iso];
+      html += '<button type="button" class="wk-day' + (day.isToday ? ' today' : '') + (done ? ' done' : '') + '" data-wk-date="' + day.iso + '">' +
+        '<span class="wd-w">' + day.w + '</span>' +
+        '<span class="wd-d">' + day.md + '</span>' +
+        '<span class="wd-m">' + (done ? '✓' : '·') + '</span>' +
+        '</button>';
+    });
+    html += '</div>';
+
+    html += '<div class="sm-summary">' +
+      '<div class="sm-sum won"><span class="n">' + totalSessions + '회</span><span class="l">누적 운동</span></div>' +
+      '<div class="sm-sum pend"><span class="n">' + esc(s.distanceKm || '0') + 'km</span><span class="l">트레드밀 거리</span></div>' +
+      '<div class="sm-sum"><span class="n" style="color:#4B3340">' + esc(s.calories || '0') + '</span><span class="l">소모 kcal</span></div>' +
+      '<div class="sm-sum"><span class="n" style="font-size:15px;line-height:1.4;color:#4B3340">' + esc(s.timeText || '-') + '</span><span class="l">총 시간</span></div>' +
+      '</div>';
+
+    var list = w.sessions || [];
+    if (list.length){
+      var showLimit = 3;
+      html += '<div class="wk-list">';
+      list.forEach(function(item, idx){
+        var hiddenAttr = idx >= showLimit ? ' data-extra="1" hidden' : '';
+        html += '<div class="wk-item sm-item"' + hiddenAttr + '>' +
+          '<span class="wk-no">#' + esc(item.no) + '</span>' +
+          '<div class="wk-main">' +
+            '<div class="wk-top">' + esc(item.distance) + ' · ' + esc(item.time) + (item.approx ? ' <small style="font-weight:500;color:#9E858E">(추정)</small>' : '') + '</div>' +
+            '<div class="wk-sub">속도 ' + esc(item.speed) + ' · 경사 ' + esc(item.incline) + '</div>' +
+          '</div>' +
+          '<div class="wk-right">' + esc(item.calories) + '</div>' +
+          '</div>';
+      });
+      html += '</div>';
+      if (list.length > showLimit){
+        var rest = list.length - showLimit;
+        html += '<button type="button" class="sm-more" data-more="' + rest + '" data-open="0">나머지 ' + rest + '회 더 보기</button>';
+      }
+    }
+    if (w.note) html += '<div class="sub">' + esc(w.note) + '</div>';
+    return html + '</section>';
+  }
+
   function render(d){
     if (d.dateLabel) dateEl.textContent = d.dateLabel;
     if (d.greeting) greetEl.textContent = d.greeting;
@@ -868,6 +997,7 @@
 
     var html = '';
     html += cardWeather(d.weather);
+    html += cardWorkout(d.workout);
     html += cardMarket(d.market);
     html += cardLotto(d.lotto);
     html += cardSsalmeok(d.ssalmeok);
@@ -877,6 +1007,7 @@
     html += cardSuno(d.suno);
     mainEl.innerHTML = html || '<div class="err">오늘 데이터가 아직 없어요.</div>';
     hasRendered = true;
+    window.__lastDashboardData = d;
   }
 
   function showError(e){
@@ -917,6 +1048,16 @@
   }
 
   mainEl.addEventListener('click', function(e){
+    var wkBtn = e.target && e.target.closest ? e.target.closest('[data-wk-date]') : null;
+    if (wkBtn){
+      var dt = wkBtn.getAttribute('data-wk-date');
+      var map = getWorkoutChecks();
+      if (map[dt]) delete map[dt];
+      else map[dt] = true;
+      saveWorkoutChecks(map);
+      if (window.__lastDashboardData) render(window.__lastDashboardData);
+      return;
+    }
     var btn = e.target && e.target.closest ? e.target.closest('.sm-more') : null;
     if (!btn) return;
     var card = btn.closest('section.card');

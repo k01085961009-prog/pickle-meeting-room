@@ -1255,5 +1255,27 @@
         "text": "SSG 이적(308억 원) → 좌완 박시후(25) + 10억 원 지명 (12/11)"
       }
     ]
+  },
+  "workout": {
+    "title": "매일 운동하기",
+    "asOf": "누적 9회 인증",
+    "note": "사진에서 읽은 트레드밀 기록 9건이에요. 오늘 운동 체크는 이 기기에 바로 저장돼요.",
+    "summary": {
+      "sessions": 9,
+      "distanceKm": "48.9",
+      "calories": "3,165",
+      "timeText": "6시간 49분"
+    },
+    "sessions": [
+      { "no": 9, "label": "최근 인증 #9", "time": "44:41", "distance": "5.00 km", "calories": "330 kcal", "speed": "4.5 km/h", "incline": "0%", "approx": true },
+      { "no": 8, "label": "인증 #8", "time": "48:01", "distance": "5.90 km", "calories": "384.4 kcal", "speed": "4.5 km/h", "incline": "0%" },
+      { "no": 7, "label": "인증 #7", "time": "50:05", "distance": "5.77 km", "calories": "374.6 kcal", "speed": "4.0 km/h", "incline": "0%" },
+      { "no": 6, "label": "인증 #6", "time": "40:07", "distance": "5.05 km", "calories": "312.5 kcal", "speed": "5.0 km/h", "incline": "6.0%" },
+      { "no": 5, "label": "인증 #5", "time": "45:19", "distance": "5.01 km", "calories": "328.1 kcal", "speed": "4.5 km/h", "incline": "0%", "approx": true },
+      { "no": 4, "label": "인증 #4", "time": "48:40", "distance": "6.01 km", "calories": "388.4 kcal", "speed": "4.5 km/h", "incline": "0%" },
+      { "no": 3, "label": "인증 #3", "time": "42:39", "distance": "5.51 km", "calories": "352.5 kcal", "speed": "6.0 km/h", "incline": "0%" },
+      { "no": 2, "label": "인증 #2", "time": "50:03", "distance": "5.66 km", "calories": "393.2 kcal", "speed": "4.5 km/h", "incline": "0%" },
+      { "no": 1, "label": "인증 #1", "time": "40:01", "distance": "4.99 km", "calories": "301.8 kcal", "speed": "6.0 km/h", "incline": "0%" }
+    ]
   }
 }
