@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "dateLabel": "12월 21일 월요일",
-  "updatedLabel": "11:31 갱신",
+  "updatedLabel": "13:06 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -262,7 +262,7 @@
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {"won": 0, "lost": 9, "pending": 97},
+    "resultsSummary": {"won": 0, "lost": 10, "pending": 96},
     "upcomingAnnounces": [
       {"date": "2026-12-21", "label": "계양·서초·소방청·한국공예·디자인문화진흥원·영등위·안성시·대전시설공단·가족친화설문"},
       {"date": "2026-12-22", "label": "경국대·문학번역원·김포문화재단"},
@@ -907,7 +907,7 @@
         "deadline": "2026-12-15",
         "announce": "2026-12-21",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSdGOOFpAgpoH0JAmD5hCmWrdOhV3iXIk2cIPWUxvH7WPhDz4g/viewform",
-        "resultStatus": "발표대기",
+        "resultStatus": "미당첨",
         "resultNote": "12/21 발표 예정"
       },
       {
