@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "dateLabel": "12월 21일 월요일",
-  "updatedLabel": "06:50 갱신",
+  "updatedLabel": "11:31 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -255,79 +255,30 @@
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/20 제출 96건",
+    "asOf": "12/21 제출 106건",
     "summary": {
-      "applied": 96,
+      "applied": 106,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {
-      "won": 0,
-      "lost": 9,
-      "pending": 87
-    },
+    "resultsSummary": {"won": 0, "lost": 9, "pending": 97},
     "upcomingAnnounces": [
-      {
-        "date": "2026-12-21",
-        "label": "계양·서초·소방청·한국공예·디자인문화진흥원·영등위·안성시·대전시설공단·가족친화설문"
-      },
-      {
-        "date": "2026-12-22",
-        "label": "경국대·문학번역원·김포문화재단"
-      },
-      {
-        "date": "2026-12-23",
-        "label": "통계청·양평군·부동산원·인천관광공사·부천페이"
-      },
-      {
-        "date": "2026-12-24",
-        "label": "행안부·성평등가족부·지진안전·남원IC·더술닷컴"
-      },
-      {
-        "date": "2026-12-27",
-        "label": "국가어항"
-      },
-      {
-        "date": "2026-12-28",
-        "label": "용인문화재단"
-      },
-      {
-        "date": "2026-12-29",
-        "label": "국립중앙도서관"
-      },
-      {
-        "date": "2026-12-30",
-        "label": "서울교통공사·기획예산처MVP"
-      },
-      {
-        "date": "2026-12-31",
-        "label": "국민연금"
-      },
-      {
-        "date": "2027-01-05",
-        "label": "TS무사고"
-      },
-      {
-        "date": "2027-01-07",
-        "label": "부산관광·한전전력퀴즈"
-      },
-      {
-        "date": "2027-01-08",
-        "label": "대한민국·하나자산운용"
-      },
-      {
-        "date": "2027-01-15",
-        "label": "SOL광통신"
-      },
-      {
-        "date": "2026-12",
-        "label": "인천공항"
-      },
-      {
-        "date": null,
-        "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업·SH·보훈공단·KINAC·건강가정진흥원·강남문화재단·군포청소년재단·서점ON·SOL마이크론·수산자원공단"
-      }
+      {"date": "2026-12-21", "label": "계양·서초·소방청·한국공예·디자인문화진흥원·영등위·안성시·대전시설공단·가족친화설문"},
+      {"date": "2026-12-22", "label": "경국대·문학번역원·김포문화재단"},
+      {"date": "2026-12-23", "label": "통계청·양평군·부동산원·인천관광공사·부천페이·경기농수산·비짓부산"},
+      {"date": "2026-12-24", "label": "행안부·성평등가족부·지진안전·남원IC·더술닷컴"},
+      {"date": "2026-12-27", "label": "국가어항"},
+      {"date": "2026-12-28", "label": "용인문화재단·제주관광데이터·뉴스민어워즈"},
+      {"date": "2026-12-29", "label": "국립중앙도서관"},
+      {"date": "2026-12-30", "label": "서울교통공사·기획예산처MVP·경륜경정"},
+      {"date": "2026-12-31", "label": "국민연금"},
+      {"date": "2027-01-05", "label": "TS무사고"},
+      {"date": "2027-01-07", "label": "부산관광·한전전력퀴즈"},
+      {"date": "2027-01-08", "label": "대한민국·하나자산운용"},
+      {"date": "2027-01-15", "label": "SOL광통신"},
+      {"date": "2026-12", "label": "인천공항"},
+      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업·SH·보훈공단·KINAC·건강가정진흥원·강남문화재단·군포청소년재단·서점ON·SOL마이크론·수산자원공단·산업인력공단·분당올림픽·KCA혁신·KCA국정·인천도시재생"}
     ],
     "items": [
       {
@@ -1339,9 +1290,114 @@
         "url": "https://docs.google.com/forms/d/e/1FAIpQLScEd2wRZv07p-0UR0O0ubrRNfEkvxvEXkItsqRJkCCKVSPQxQ/viewform",
         "resultStatus": "발표대기",
         "resultNote": "발표일 미정"
+      },
+      {
+        "no": 97,
+        "title": "[2026] 한국산업인력공단 대국민 소통 만족도 조사",
+        "host": "한국산업인력공단 (HRD Korea)",
+        "prize": "스타벅스 아메리카노 기프티콘 (인원 미표기, 추첨)",
+        "deadline": "2026-12-21",
+        "url": "https://form.naver.com/response/93VwNrsR5CR",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 98,
+        "title": "2026년 하반기 올림픽스포츠센터 홍보효과성 설문조사",
+        "host": "한국체육산업개발(주) 분당올림픽스포츠센터",
+        "prize": "배달의민족 1만원권 모바일 상품권 (40명 추첨)",
+        "deadline": "2026-12-21 23:59",
+        "url": "https://form.naver.com/response/JP2bBVAwEOb",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 99,
+        "title": "2026년 경기도농수산진흥원 10대 사업 선정 및 2027년 사업 수요조사",
+        "host": "경기도농수산진흥원",
+        "prize": "메가MGC커피 아메리카노 기프티콘 (50명 추첨)",
+        "deadline": "2026-12-21 23:59",
+        "announce": "2026-12-23",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/23 발표 예정"
+      },
+      {
+        "no": 100,
+        "title": "[EVENT] 비짓부산에게 바란다! 2년 연속 대상 수상 기념 이벤트",
+        "host": "부산관광공사 (비짓부산)",
+        "prize": "부산 로컬 쿠키세트 (30명 추첨)",
+        "deadline": "2026-12-21 23:55",
+        "announce": "2026-12-23",
+        "url": "https://form.naver.com/response/IAIii1ygZC4",
+        "resultStatus": "발표대기",
+        "resultNote": "12/23 발표 예정"
+      },
+      {
+        "no": 101,
+        "title": "2026년 12월 제주 관광 데이터 한 판! 설문 데이터로 만나는 제주 여행 이야기",
+        "host": "제주관광공사 (제주관광빅데이터플랫폼)",
+        "prize": "네이버페이 포인트 1만원 (만점자 중 50명 추첨)",
+        "deadline": "2026-12-27",
+        "announce": "2026-12-28",
+        "url": "https://form.naver.com/response/6HNYBNx9kx1",
+        "resultStatus": "발표대기",
+        "resultNote": "12/28 발표 예정"
+      },
+      {
+        "no": 102,
+        "title": "2026년 KCA 혁신과제 국민 체감도 조사",
+        "host": "한국소비자원 (KCA)",
+        "prize": "디지털 온누리상품권 2만원권 (60명 추첨)",
+        "deadline": "2026-12-23",
+        "url": "https://form.naver.com/response/78Jo0sCkMwQ",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 103,
+        "title": "2026년 KCA 국정과제 국민체감도 설문조사",
+        "host": "한국소비자원 (KCA)",
+        "prize": "디지털 온누리상품권 2만원권 (50명 추첨)",
+        "deadline": "2026-12-23",
+        "url": "https://form.naver.com/response/IT7o18tHJUg",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 104,
+        "title": "2026 경륜·경정 브랜드 공감도 조사 이벤트",
+        "host": "국민체육진흥공단 (경륜·경정)",
+        "prize": "네이버페이 포인트 5,000원권 (200명 추첨)",
+        "deadline": "2026-12-24 23:59",
+        "announce": "2026-12-30",
+        "url": "https://form.naver.com/response/JrXZLp8092S",
+        "resultStatus": "발표대기",
+        "resultNote": "12/30 발표 예정"
+      },
+      {
+        "no": 105,
+        "title": "2026 인천광역시 도시재생지원센터 홈페이지 이용자 만족도 조사",
+        "host": "인천광역시 도시재생지원센터",
+        "prize": "메가커피 아메리카노 모바일 기프티콘 (참여자 전원, 소진 시까지)",
+        "deadline": "2026-12-26",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdzwkwUrIJh2NfisZKHkHhlDrXH4zSYcRmJUzfjItnSk8-xfQ/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 106,
+        "title": "제11회 뉴스민 어워즈 2026 '올해의 좋은 기사' 투표",
+        "host": "뉴스민",
+        "prize": "커피 쿠폰 (30명 추첨) + 도서 「2026 KINN 리포트」 (10명 추가)",
+        "deadline": "2026-12-27",
+        "announce": "2026-12-28",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeSlLE-1vvtmiibKz3KdaGo_nnvn5nK6UT7SMPJJo0XHsz3kw/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/28 발표 예정"
       }
     ],
-    "note": "96건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
+    "note": "106건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
   },
   "papers": {
     "asOf": "12/21 조간 1면",
