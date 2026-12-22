@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "dateLabel": "12월 22일 화요일",
-  "updatedLabel": "11:25 갱신",
+  "updatedLabel": "13:10 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -262,7 +262,7 @@
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {"won": 0, "lost": 10, "pending": 102},
+    "resultsSummary": {"won": 0, "lost": 16, "pending": 96},
     "upcomingAnnounces": [
       {"date": "2026-12-22", "label": "경국대·문학번역원·김포문화재단"},
       {"date": "2026-12-23", "label": "통계청·양평군·부동산원·인천관광공사·부천페이·경기농수산·비짓부산"},
@@ -417,8 +417,8 @@
         "deadline": "2026-12-14",
         "announce": "2026-12-22",
         "url": "https://onlinepage.co.kr/2026_gknu_medical/",
-        "resultStatus": "발표대기",
-        "resultNote": "12/22 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-22 공식 당첨자 조회 결과 미당첨 · 12/22 발표"
       },
       {
         "no": 14,
@@ -491,8 +491,8 @@
         "deadline": "2026-12-11",
         "announce": "2026-12-22",
         "url": "https://forms.gle/Cpe4AwimesDYkiww7",
-        "resultStatus": "발표대기",
-        "resultNote": "12/22 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-18 공지 50명 명단 대조 완료(1009 미포함) · 12/22 발표"
       },
       {
         "no": 21,
@@ -885,8 +885,8 @@
         "deadline": "2026-12-13",
         "announce": "2026-12-21",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg/viewform",
-        "resultStatus": "발표대기",
-        "resultNote": "12/21 발표 (확인 필요)"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-21 공지 590명 명단 대조 완료(1009 미포함) · 12/21 발표"
       },
       {
         "no": 59,
@@ -1127,8 +1127,8 @@
         "deadline": "2026-12-20",
         "announce": "2026-12-21",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg/viewform",
-        "resultStatus": "발표대기",
-        "resultNote": "12/21 발표 (확인 필요)"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-21 공지 10명 명단 대조 완료(1009 미포함) · 12/21 발표"
       },
       {
         "no": 82,
@@ -1138,8 +1138,8 @@
         "deadline": "2026-12-20",
         "announce": "2026-12-22",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA/viewform",
-        "resultStatus": "발표대기",
-        "resultNote": "12/22 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-22 공지 10명 명단 대조 완료(1009 미포함) · 12/22 발표"
       },
       {
         "no": 83,
@@ -1202,8 +1202,8 @@
         "deadline": "2026-12-20",
         "announce": "2026-12-21",
         "url": "https://form.naver.com/response/EBjpd7nubty",
-        "resultStatus": "발표대기",
-        "resultNote": "12/21 발표 (확인 필요)"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-21 공지 100명 명단 대조 완료(김*명 미포함) · 12/21 발표"
       },
       {
         "no": 89,
