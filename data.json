@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "dateLabel": "12월 23일 수요일",
-  "updatedLabel": "11:26 갱신",
+  "updatedLabel": "11:38 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -255,14 +255,14 @@
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/23 제출 118건",
+    "asOf": "12/23 제출 124건",
     "summary": {
-      "applied": 118,
+      "applied": 124,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {"won": 0, "lost": 16, "pending": 102},
+    "resultsSummary": {"won": 0, "lost": 16, "pending": 108},
     "upcomingAnnounces": [
       {"date": "2026-12-23", "label": "통계청·양평군·부동산원·인천관광공사·부천페이·경기농수산·비짓부산"},
       {"date": "2026-12-24", "label": "행안부·성평등가족부·지진안전·남원IC·더술닷컴"},
@@ -272,11 +272,12 @@
       {"date": "2026-12-30", "label": "서울교통공사·기획예산처MVP·경륜경정·비짓강원"},
       {"date": "2026-12-31", "label": "국민연금·국민연금독자"},
       {"date": "2027-01-05", "label": "TS무사고"},
+      {"date": "2027-01-06", "label": "중부발전비전"},
       {"date": "2027-01-07", "label": "부산관광·한전전력퀴즈"},
-      {"date": "2027-01-08", "label": "대한민국·하나자산운용"},
+      {"date": "2027-01-08", "label": "대한민국·하나자산운용·순천소식지"},
       {"date": "2027-01-15", "label": "SOL광통신·한수정사보"},
       {"date": "2026-12", "label": "인천공항"},
-      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업·SH·보훈공단·KINAC·건강가정진흥원·강남문화재단·군포청소년재단·서점ON·SOL마이크론·수산자원공단·산업인력공단·분당올림픽·KCA혁신·KCA국정·인천도시재생·재정경제부정책·농식품공데이터·광명시·부산경제진흥원·서울생활체육·법제처·국회예산정책처"}
+      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업·SH·보훈공단·KINAC·건강가정진흥원·강남문화재단·군포청소년재단·서점ON·SOL마이크론·수산자원공단·산업인력공단·분당올림픽·KCA혁신·KCA국정·인천도시재생·재정경제부정책·농식품공데이터·광명시·부산경제진흥원·서울생활체육·법제처·국회예산정책처·부산항만공사·겨울엔양평·에어코리아·정부24"}
     ],
     "items": [
       {
@@ -1518,9 +1519,71 @@
         "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
         "resultStatus": "발표대기",
         "resultNote": "발표일 미정"
+      },
+      {
+        "no": 119,
+        "title": "2026년 부산항만공사 홈페이지 만족도 조사",
+        "host": "부산항만공사",
+        "prize": "모바일 커피쿠폰 (20명)",
+        "deadline": "2026-12-31",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQHo_4l-rV6SpZt-csTup9-B1n0EzGGYa05wWwxgY1FrVbdw/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 120,
+        "title": "제4회 겨울엔 양평 만족도 조사",
+        "host": "양평군(겨울엔 양평)",
+        "prize": "한정판 양춘이 굿즈 (30명)",
+        "deadline": "2027-01-31 23:30",
+        "url": "https://form.naver.com/response/GZRlrl7hSfd",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 121,
+        "title": "한국중부발전 「비전 2040」 전략 공유도 설문조사 이벤트",
+        "host": "한국중부발전",
+        "prize": "투썸플레이스 아메리카노 T (100명)",
+        "deadline": "2026-12-31 18:00",
+        "announce": "2027-01-06",
+        "url": "https://form.naver.com/response/BTPcSQhcKOc",
+        "resultStatus": "발표대기",
+        "resultNote": "1/6 발표 예정"
+      },
+      {
+        "no": 122,
+        "title": "2026년 순천소식지 만족도 설문조사",
+        "host": "순천시",
+        "prize": "1만 원 상당 모바일 기프티콘 (50명)",
+        "deadline": "2026-12-31",
+        "announce": "2027-01-08",
+        "url": "https://form.naver.com/response/KR6kMKBvSHQ",
+        "resultStatus": "발표대기",
+        "resultNote": "1/8 발표 예정"
+      },
+      {
+        "no": 123,
+        "title": "2026년 에어코리아 고객만족도 조사",
+        "host": "한국환경공단",
+        "prize": "GS25 5,000원권 (200명)",
+        "deadline": "2026-12-31",
+        "url": "https://airkorea.or.kr/web/eventPopup",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 124,
+        "title": "2026년 정부24 개선의견 이벤트",
+        "host": "행정안전부(정부24)",
+        "prize": "네이버페이 1만 원권 (400명)",
+        "deadline": "2026-12-30",
+        "url": "https://intraplus.gov.kr/mngpor/otsd/surveyMng/srvyUrl.do?param=6d454e1b8902a98ce3a262f056e443932682f8aef8e9b22071cfa111b3d3db38:6c60e1d6e425c35b8af67a9d8dbe4949:lHdVIpeyQ1mgAUY+ndvITspRZJaiHMplLsImCR3IfHAMOfs4LUqozbvhd/9CLPalD1WoqpjxokIDjcjli6WuNA==",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
       }
     ],
-    "note": "118건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
+    "note": "124건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
   },
   "papers": {
     "asOf": "12/23 조간 1면",
