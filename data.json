@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "dateLabel": "12월 23일 수요일",
-  "updatedLabel": "11:38 갱신",
+  "updatedLabel": "13:11 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -262,7 +262,7 @@
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {"won": 0, "lost": 16, "pending": 108},
+    "resultsSummary": {"won": 0, "lost": 19, "pending": 105},
     "upcomingAnnounces": [
       {"date": "2026-12-23", "label": "통계청·양평군·부동산원·인천관광공사·부천페이·경기농수산·비짓부산"},
       {"date": "2026-12-24", "label": "행안부·성평등가족부·지진안전·남원IC·더술닷컴"},
@@ -502,8 +502,8 @@
         "deadline": "2026-12-21",
         "announce": "2026-12-23",
         "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
-        "resultStatus": "발표대기",
-        "resultNote": "12/23 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-23 공지 204명 명단 대조 완료(1009 미포함) · 12/23 발표"
       },
       {
         "no": 22,
@@ -1318,8 +1318,8 @@
         "deadline": "2026-12-21 23:59",
         "announce": "2026-12-23",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
-        "resultStatus": "발표대기",
-        "resultNote": "12/23 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-23 카카오채널 공지 50명 명단 대조 완료(1009 미포함) · 12/23 발표"
       },
       {
         "no": 100,
@@ -1329,8 +1329,8 @@
         "deadline": "2026-12-21 23:55",
         "announce": "2026-12-23",
         "url": "https://form.naver.com/response/IAIii1ygZC4",
-        "resultStatus": "발표대기",
-        "resultNote": "12/23 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-23 공지 30명 명단 대조 완료(1009 미포함) · 12/23 발표"
       },
       {
         "no": 101,
