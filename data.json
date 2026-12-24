@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "dateLabel": "12월 24일 목요일",
-  "updatedLabel": "06:50 갱신",
+  "updatedLabel": "11:44 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -375,75 +375,29 @@
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/23 제출 124건",
+    "asOf": "12/24 제출 134건",
     "summary": {
-      "applied": 124,
+      "applied": 134,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {
-      "won": 0,
-      "lost": 19,
-      "pending": 105
-    },
+    "resultsSummary": {"won": 0, "lost": 19, "pending": 115},
     "upcomingAnnounces": [
-      {
-        "date": "2026-12-23",
-        "label": "통계청·양평군·부동산원·인천관광공사·부천페이·경기농수산·비짓부산"
-      },
-      {
-        "date": "2026-12-24",
-        "label": "행안부·성평등가족부·지진안전·남원IC·더술닷컴"
-      },
-      {
-        "date": "2026-12-27",
-        "label": "국가어항"
-      },
-      {
-        "date": "2026-12-28",
-        "label": "용인문화재단·제주관광데이터·뉴스민어워즈·이코노믹리뷰OTT"
-      },
-      {
-        "date": "2026-12-29",
-        "label": "국립중앙도서관·한국만화영상원"
-      },
-      {
-        "date": "2026-12-30",
-        "label": "서울교통공사·기획예산처MVP·경륜경정·비짓강원"
-      },
-      {
-        "date": "2026-12-31",
-        "label": "국민연금·국민연금독자"
-      },
-      {
-        "date": "2027-01-05",
-        "label": "TS무사고"
-      },
-      {
-        "date": "2027-01-06",
-        "label": "중부발전비전"
-      },
-      {
-        "date": "2027-01-07",
-        "label": "부산관광·한전전력퀴즈"
-      },
-      {
-        "date": "2027-01-08",
-        "label": "대한민국·하나자산운용·순천소식지"
-      },
-      {
-        "date": "2027-01-15",
-        "label": "SOL광통신·한수정사보"
-      },
-      {
-        "date": "2026-12",
-        "label": "인천공항"
-      },
-      {
-        "date": null,
-        "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업·SH·보훈공단·KINAC·건강가정진흥원·강남문화재단·군포청소년재단·서점ON·SOL마이크론·수산자원공단·산업인력공단·분당올림픽·KCA혁신·KCA국정·인천도시재생·재정경제부정책·농식품공데이터·광명시·부산경제진흥원·서울생활체육·법제처·국회예산정책처·부산항만공사·겨울엔양평·에어코리아·정부24"
-      }
+      {"date": "2026-12-24", "label": "행안부·성평등가족부·지진안전·남원IC·더술닷컴"},
+      {"date": "2026-12-27", "label": "국가어항"},
+      {"date": "2026-12-28", "label": "용인문화재단·제주관광데이터·뉴스민어워즈·이코노믹리뷰OTT·영주축제투표"},
+      {"date": "2026-12-29", "label": "국립중앙도서관·한국만화영상원"},
+      {"date": "2026-12-30", "label": "서울교통공사·기획예산처MVP·경륜경정·비짓강원·해양환경공단"},
+      {"date": "2026-12-31", "label": "국민연금·국민연금독자"},
+      {"date": "2027-01-04", "label": "동래구평생학습"},
+      {"date": "2027-01-05", "label": "TS무사고"},
+      {"date": "2027-01-06", "label": "중부발전비전"},
+      {"date": "2027-01-07", "label": "부산관광·한전전력퀴즈"},
+      {"date": "2027-01-08", "label": "대한민국·하나자산운용·순천소식지·통상퀴즈·코레일투표·서울기본교육1·서울기본교육2·서울기본교육3"},
+      {"date": "2027-01-15", "label": "SOL광통신·한수정사보"},
+      {"date": "2026-12", "label": "인천공항"},
+      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업·SH·보훈공단·KINAC·건강가정진흥원·강남문화재단·군포청소년재단·서점ON·SOL마이크론·수산자원공단·산업인력공단·분당올림픽·KCA혁신·KCA국정·인천도시재생·재정경제부정책·농식품공데이터·광명시·부산경제진흥원·서울생활체육·법제처·국회예산정책처·부산항만공사·겨울엔양평·에어코리아·정부24·원-윈도우·농어촌공사퀴즈"}
     ],
     "items": [
       {
@@ -855,7 +809,7 @@
         "announce": "2026-12-23",
         "url": "https://form.naver.com/response/AXwqcHBrOdW",
         "resultStatus": "발표대기",
-        "resultNote": "12/23 발표 예정"
+        "resultNote": "12/23 발표 (확인 필요)"
       },
       {
         "no": 40,
@@ -1209,7 +1163,7 @@
         "announce": "2026-12-23",
         "url": "https://form.naver.com/response/8ViEyVptZzL",
         "resultStatus": "발표대기",
-        "resultNote": "12/23 발표 예정"
+        "resultNote": "12/23 발표 (확인 필요)"
       },
       {
         "no": 74,
@@ -1316,7 +1270,7 @@
         "announce": "2026-12-23",
         "url": "https://form.naver.com/response/ATYFIGQHErI",
         "resultStatus": "발표대기",
-        "resultNote": "12/23 발표 예정"
+        "resultNote": "12/23 발표 (확인 필요)"
       },
       {
         "no": 84,
@@ -1422,7 +1376,7 @@
         "announce": "2026-12-23",
         "url": "https://form.naver.com/response/7f6ZRebqA34",
         "resultStatus": "발표대기",
-        "resultNote": "12/23 발표 예정"
+        "resultNote": "12/23 발표 (확인 필요)"
       },
       {
         "no": 94,
@@ -1747,9 +1701,117 @@
         "url": "https://intraplus.gov.kr/mngpor/otsd/surveyMng/srvyUrl.do?param=6d454e1b8902a98ce3a262f056e443932682f8aef8e9b22071cfa111b3d3db38:6c60e1d6e425c35b8af67a9d8dbe4949:lHdVIpeyQ1mgAUY+ndvITspRZJaiHMplLsImCR3IfHAMOfs4LUqozbvhd/9CLPalD1WoqpjxokIDjcjli6WuNA==",
         "resultStatus": "발표대기",
         "resultNote": "발표일 미정"
+      },
+      {
+        "no": 125,
+        "title": "동래구 평생학습 수요조사",
+        "host": "부산광역시 동래구",
+        "prize": "커피쿠폰 (300명)",
+        "deadline": "2026-12-24",
+        "announce": "2027-01-04",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "1/4 발표 예정"
+      },
+      {
+        "no": 126,
+        "title": "2026 당신의 영주 축제 취향은? 투표",
+        "host": "영주시",
+        "prize": "투썸플레이스 커피 쿠폰 5,000원 (96명)",
+        "deadline": "2026-12-24",
+        "announce": "2026-12-28",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSfFaB-C2s7vJQ04jhDgnQ0i5eHxaTVt_kPyiyuDzobDQScaEQ/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "12/28 발표 예정"
+      },
+      {
+        "no": 127,
+        "title": "[원-윈도우] 홈페이지 만족도 설문조사",
+        "host": "국가데이터통합플랫폼(원-윈도우)",
+        "prize": "모바일 상품권 (100명)",
+        "deadline": "2026-12-27",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 128,
+        "title": "월간 [통상] 12월 퀴즈 EVENT",
+        "host": "산업통상부",
+        "prize": "커피 기프티콘 (10명)",
+        "deadline": "2026-12-31",
+        "announce": "2027-01-08",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "1/8 발표 예정"
+      },
+      {
+        "no": 129,
+        "title": "한국농어촌공사 웹진 《흙사랑 물사랑》 11+12월호 독자 퀴즈 이벤트",
+        "host": "한국농어촌공사",
+        "prize": "배달의민족 5만원권 (2명), 투썸플레이스 5,000원권 (20명)",
+        "deadline": "2026-12-31",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdUftMmmyKYg91gt0LIFfMqTEkKqSernbE6g6I6WUxpnVBu0Q/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 130,
+        "title": "\"국가해양환경 온라인 교육센터(플랫폼)\" 이용만족도 및 교육과정 설문조사 이벤트",
+        "host": "해양환경공단",
+        "prize": "커피 쿠폰 (90명), 우수 의견 케이크 쿠폰 (10명)",
+        "deadline": "2026-12-29 18:00",
+        "announce": "2026-12-30",
+        "url": "https://form.naver.com/response/AfJ4VwFUBhq",
+        "resultStatus": "발표대기",
+        "resultNote": "12/30 발표 예정"
+      },
+      {
+        "no": 131,
+        "title": "2026 코레일 베스트 서비스 국민투표",
+        "host": "한국철도공사(코레일)",
+        "prize": "아메리카노 1잔 (500명)",
+        "deadline": "2026-12-31 14:00",
+        "announce": "2027-01-08",
+        "url": "https://form.naver.com/response/1sMoU0ZbSt3",
+        "resultStatus": "발표대기",
+        "resultNote": "1/8 발표 예정"
+      },
+      {
+        "no": 132,
+        "title": "서울, 모두를 위한 기본교육 공익캠페인 — EVENT01 서울교육비전 집중탐사",
+        "host": "서울특별시교육청 × 다음(Daum), 운영 ㈜DK비즈니스센터",
+        "prize": "BHC 치킨·도미노피자·케이크·커피 등 총 495명 (캠페인 3개 이벤트 합산)",
+        "deadline": "2026-12-31",
+        "announce": "2027-01-08",
+        "url": "https://campaign.daum-kg.net/edu4all/",
+        "resultStatus": "발표대기",
+        "resultNote": "1/8 발표 예정"
+      },
+      {
+        "no": 133,
+        "title": "서울, 모두를 위한 기본교육 공익캠페인 — EVENT02 서울교육지표 관측, 짝꿍 대공개!",
+        "host": "서울특별시교육청 × 다음(Daum), 운영 ㈜DK비즈니스센터",
+        "prize": "BHC 치킨·도미노피자·케이크·커피 등 총 495명 (캠페인 3개 이벤트 합산)",
+        "deadline": "2026-12-31",
+        "announce": "2027-01-08",
+        "url": "https://campaign.daum-kg.net/edu4all/",
+        "resultStatus": "발표대기",
+        "resultNote": "1/8 발표 예정"
+      },
+      {
+        "no": 134,
+        "title": "서울, 모두를 위한 기본교육 공익캠페인 — EVENT03 5대 정책방향으로 변화, 용기있는 점프!",
+        "host": "서울특별시교육청 × 다음(Daum), 운영 ㈜DK비즈니스센터",
+        "prize": "BHC 치킨·도미노피자·케이크·커피 등 총 495명 (캠페인 3개 이벤트 합산)",
+        "deadline": "2026-12-31",
+        "announce": "2027-01-08",
+        "url": "https://campaign.daum-kg.net/edu4all/",
+        "resultStatus": "발표대기",
+        "resultNote": "1/8 발표 예정"
       }
     ],
-    "note": "124건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
+    "note": "134건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
   },
   "papers": {
     "asOf": "12/24 조간 1면",
