@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "dateLabel": "12월 24일 목요일",
-  "updatedLabel": "11:44 갱신",
+  "updatedLabel": "13:08 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -382,7 +382,7 @@
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {"won": 0, "lost": 19, "pending": 115},
+    "resultsSummary": {"won": 0, "lost": 27, "pending": 107},
     "upcomingAnnounces": [
       {"date": "2026-12-24", "label": "행안부·성평등가족부·지진안전·남원IC·더술닷컴"},
       {"date": "2026-12-27", "label": "국가어항"},
@@ -493,8 +493,8 @@
         "deadline": "2026-12-09",
         "announce": "2026-12 중 (공사 홈페이지 공지)",
         "url": "https://form.naver.com/response/4eB7DF26rdL",
-        "resultStatus": "발표대기",
-        "resultNote": "12월 중 공지"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-24 인천공항 공지 300명 명단 대조 완료(본인 번호 미포함)"
       },
       {
         "no": 10,
@@ -548,8 +548,8 @@
         "deadline": "2026-12-20",
         "announce": "2026-12-24",
         "url": "https://campaign.daum-kg.net/2026sse/",
-        "resultStatus": "발표대기",
-        "resultNote": "12/24 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-24 캠페인 페이지 120명 명단 대조 완료(본인 번호 미포함) · 12/24 발표"
       },
       {
         "no": 15,
@@ -559,8 +559,8 @@
         "deadline": "2026-12-20",
         "announce": "2026-12-24",
         "url": "https://campaign.daum-kg.net/2026sse/",
-        "resultStatus": "발표대기",
-        "resultNote": "12/24 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-24 캠페인 페이지 120명 명단 대조 완료(본인 번호 미포함) · 12/24 발표"
       },
       {
         "no": 16,
@@ -570,8 +570,8 @@
         "deadline": "2026-12-20",
         "announce": "2026-12-24",
         "url": "https://campaign.daum-kg.net/2026sse/",
-        "resultStatus": "발표대기",
-        "resultNote": "12/24 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-24 캠페인 페이지 120명 명단 대조 완료(본인 번호 미포함) · 12/24 발표"
       },
       {
         "no": 17,
@@ -1108,8 +1108,8 @@
         "deadline": "2026-12-20",
         "announce": "2026-12-24",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform",
-        "resultStatus": "발표대기",
-        "resultNote": "12/24 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-24 성평등가족부 공지 300명 명단 대조 완료(본인 번호 미포함) · 12/24 발표"
       },
       {
         "no": 69,
@@ -1129,8 +1129,8 @@
         "deadline": "2026-12-22",
         "announce": "2026-12-24",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLScnKJTToatYfxglWTaU69jjLfalNNb1pIjz6f45ZoZatA93OA/viewform",
-        "resultStatus": "발표대기",
-        "resultNote": "12/24 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-24 지진안전 공지 30명 명단 대조 완료(본인 번호 미포함) · 12/24 발표"
       },
       {
         "no": 71,
@@ -1269,8 +1269,8 @@
         "deadline": "2026-12-20",
         "announce": "2026-12-23",
         "url": "https://form.naver.com/response/ATYFIGQHErI",
-        "resultStatus": "발표대기",
-        "resultNote": "12/23 발표 (확인 필요)"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-23 인천관광공사 블로그 50명 명단 대조 완료(본인 번호 미포함) · 12/23 발표"
       },
       {
         "no": 84,
@@ -1375,8 +1375,8 @@
         "deadline": "2026-12-20 23:00",
         "announce": "2026-12-23",
         "url": "https://form.naver.com/response/7f6ZRebqA34",
-        "resultStatus": "발표대기",
-        "resultNote": "12/23 발표 (확인 필요)"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-23 생생부천 공지 100명 명단 대조 완료(본인 번호 미포함) · 12/23 발표"
       },
       {
         "no": 94,
