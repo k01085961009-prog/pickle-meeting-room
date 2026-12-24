@@ -1,25 +1,25 @@
 {
   "title": "📈 피클 8인 국장 30일 모의투자 레이스",
   "startDate": "2026-12-11",
-  "currentDay": 17,
+  "currentDay": 18,
   "totalDays": 30,
   "initialCash": 10000000,
-  "updatedAt": "2026-12-23 15:01:51 KST",
-  "lastSession": "Day 17 · 12/23 (수) 오후",
+  "updatedAt": "2026-12-24 10:01:41 KST",
+  "lastSession": "Day 18 · 12/24 (목) 오전",
   "stocks": {
     "005930": {
       "code": "005930",
       "name": "삼성전자",
       "sector": "반도체",
-      "price": 180600,
-      "changePct": 0.95,
+      "price": 181600,
+      "changePct": 0.44,
       "marketStatus": "OPEN"
     },
     "000660": {
       "code": "000660",
       "name": "SK하이닉스",
       "sector": "반도체",
-      "price": 1181000,
+      "price": 1176000,
       "changePct": -0.08,
       "marketStatus": "OPEN"
     },
@@ -27,112 +27,112 @@
       "code": "005380",
       "name": "현대차",
       "sector": "자동차",
-      "price": 316500,
-      "changePct": 0.16,
+      "price": 325500,
+      "changePct": 2.84,
       "marketStatus": "OPEN"
     },
     "000270": {
       "code": "000270",
       "name": "기아",
       "sector": "자동차",
-      "price": 110300,
-      "changePct": 3.08,
+      "price": 112400,
+      "changePct": 2.27,
       "marketStatus": "OPEN"
     },
     "373220": {
       "code": "373220",
       "name": "LG에너지솔루션",
       "sector": "2차전지",
-      "price": 350000,
-      "changePct": -0.14,
+      "price": 343500,
+      "changePct": -1.72,
       "marketStatus": "OPEN"
     },
     "207940": {
       "code": "207940",
       "name": "삼성바이오로직스",
       "sector": "바이오",
-      "price": 1446000,
-      "changePct": 2.92,
+      "price": 1444000,
+      "changePct": 0.28,
       "marketStatus": "OPEN"
     },
     "068270": {
       "code": "068270",
       "name": "셀트리온",
       "sector": "바이오",
-      "price": 216000,
-      "changePct": 1.17,
+      "price": 213500,
+      "changePct": -1.16,
       "marketStatus": "OPEN"
     },
     "035420": {
       "code": "035420",
       "name": "NAVER",
       "sector": "인터넷",
-      "price": 156900,
-      "changePct": 0.71,
+      "price": 160000,
+      "changePct": 2.04,
       "marketStatus": "OPEN"
     },
     "035720": {
       "code": "035720",
       "name": "카카오",
       "sector": "인터넷",
-      "price": 30650,
-      "changePct": 0.82,
+      "price": 31300,
+      "changePct": 1.95,
       "marketStatus": "OPEN"
     },
     "105560": {
       "code": "105560",
       "name": "KB금융",
       "sector": "금융",
-      "price": 142500,
-      "changePct": 1.71,
+      "price": 143700,
+      "changePct": 0.7,
       "marketStatus": "OPEN"
     },
     "055550": {
       "code": "055550",
       "name": "신한지주",
       "sector": "금융",
-      "price": 85800,
-      "changePct": 2.26,
+      "price": 86400,
+      "changePct": 0.82,
       "marketStatus": "OPEN"
     },
     "012450": {
       "code": "012450",
       "name": "한화에어로스페이스",
       "sector": "방산",
-      "price": 746000,
-      "changePct": 2.75,
+      "price": 739000,
+      "changePct": -0.4,
       "marketStatus": "OPEN"
     },
     "329180": {
       "code": "329180",
       "name": "HD현대중공업",
       "sector": "조선",
-      "price": 282500,
-      "changePct": 0.89,
+      "price": 280000,
+      "changePct": -0.88,
       "marketStatus": "OPEN"
     },
     "009540": {
       "code": "009540",
       "name": "HD한국조선해양",
       "sector": "조선",
-      "price": 274000,
-      "changePct": 2.81,
+      "price": 272500,
+      "changePct": -0.37,
       "marketStatus": "OPEN"
     },
     "042660": {
       "code": "042660",
       "name": "한화오션",
       "sector": "조선",
-      "price": 53000,
-      "changePct": 1.92,
+      "price": 52600,
+      "changePct": -0.38,
       "marketStatus": "OPEN"
     },
     "010120": {
       "code": "010120",
       "name": "LS ELECTRIC",
       "sector": "전력",
-      "price": 156300,
-      "changePct": 1.49,
+      "price": 155100,
+      "changePct": -0.39,
       "marketStatus": "OPEN"
     },
     "267260": {
@@ -140,63 +140,63 @@
       "name": "HD현대일렉트릭",
       "sector": "전력",
       "price": 552000,
-      "changePct": -0.36,
+      "changePct": 0.36,
       "marketStatus": "OPEN"
     },
     "003670": {
       "code": "003670",
       "name": "포스코퓨처엠",
       "sector": "소재",
-      "price": 173400,
-      "changePct": -0.23,
+      "price": 170700,
+      "changePct": -1.22,
       "marketStatus": "OPEN"
     },
     "247540": {
       "code": "247540",
       "name": "에코프로비엠",
       "sector": "2차전지",
-      "price": 96300,
-      "changePct": 0.0,
+      "price": 96200,
+      "changePct": 0.73,
       "marketStatus": "OPEN"
     },
     "086520": {
       "code": "086520",
       "name": "에코프로",
       "sector": "2차전지",
-      "price": 70400,
-      "changePct": -1.54,
+      "price": 69900,
+      "changePct": -0.43,
       "marketStatus": "OPEN"
     },
     "352820": {
       "code": "352820",
       "name": "하이브",
       "sector": "엔터",
-      "price": 178100,
-      "changePct": 0.96,
+      "price": 180500,
+      "changePct": 1.75,
       "marketStatus": "OPEN"
     },
     "041510": {
       "code": "041510",
       "name": "에스엠",
       "sector": "엔터",
-      "price": 90200,
-      "changePct": -0.99,
+      "price": 91600,
+      "changePct": 1.89,
       "marketStatus": "OPEN"
     },
     "278470": {
       "code": "278470",
       "name": "에이피알",
       "sector": "뷰티",
-      "price": 298000,
-      "changePct": 5.3,
+      "price": 286000,
+      "changePct": -3.38,
       "marketStatus": "OPEN"
     },
     "005490": {
       "code": "005490",
       "name": "POSCO홀딩스",
       "sector": "철강·소재",
-      "price": 279500,
-      "changePct": 2.19,
+      "price": 280000,
+      "changePct": 0.36,
       "marketStatus": "OPEN"
     }
   },
@@ -212,21 +212,21 @@
         "035720",
         "267260"
       ],
-      "cash": 125200,
-      "stockValue": 9894750,
-      "totalAsset": 10019950,
-      "pnl": 19950,
-      "pnlPct": 0.2,
+      "cash": 25200,
+      "stockValue": 10019500,
+      "totalAsset": 10044700,
+      "pnl": 44700,
+      "pnlPct": 0.45,
       "holdings": [
         {
           "code": "042660",
           "name": "한화오션",
-          "qty": 60,
+          "qty": 50,
           "avgPrice": 52206,
-          "currentPrice": 53000,
-          "evalAmount": 3180000,
-          "pnl": 47640,
-          "pnlPct": 1.52
+          "currentPrice": 52600,
+          "evalAmount": 2630000,
+          "pnl": 19700,
+          "pnlPct": 0.75
         },
         {
           "code": "267260",
@@ -241,31 +241,31 @@
         {
           "code": "035720",
           "name": "카카오",
-          "qty": 75,
-          "avgPrice": 30342,
-          "currentPrice": 30650,
-          "evalAmount": 2298750,
-          "pnl": 23100,
-          "pnlPct": 1.02
+          "qty": 95,
+          "avgPrice": 30544,
+          "currentPrice": 31300,
+          "evalAmount": 2973500,
+          "pnl": 71820,
+          "pnlPct": 2.48
         }
       ],
-      "lastReason": "하락 전환한 HD현대일렉트릭(-0.36%·552,000원) 1주를 정리하고, 강세 흐름을 지킨 한화오션(+1.92%·53,000원) 10주로 모멘텀을 옮겼어요.",
+      "lastReason": "탄력이 둔한 한화오션(-0.38%·52,600원) 10주를 덜어내고, 상승 추세가 강한 카카오(+1.95%·31,300원) 20주로 모멘텀을 옮겼어요.",
       "lastTrades": [
         {
           "action": "매도",
-          "code": "267260",
-          "name": "HD현대일렉트릭",
-          "qty": 1,
-          "price": 552000,
-          "amount": 552000
-        },
-        {
-          "action": "매수",
           "code": "042660",
           "name": "한화오션",
           "qty": 10,
-          "price": 53000,
-          "amount": 530000
+          "price": 52600,
+          "amount": 526000
+        },
+        {
+          "action": "매수",
+          "code": "035720",
+          "name": "카카오",
+          "qty": 20,
+          "price": 31300,
+          "amount": 626000
         }
       ]
     },
@@ -281,43 +281,43 @@
         "055550"
       ],
       "cash": 20300,
-      "stockValue": 10169200,
-      "totalAsset": 10189500,
-      "pnl": 189500,
-      "pnlPct": 1.9,
+      "stockValue": 10208800,
+      "totalAsset": 10229100,
+      "pnl": 229100,
+      "pnlPct": 2.29,
       "holdings": [
         {
           "code": "005930",
           "name": "삼성전자",
           "qty": 19,
           "avgPrice": 176058,
-          "currentPrice": 180600,
-          "evalAmount": 3431400,
-          "pnl": 86298,
-          "pnlPct": 2.58
+          "currentPrice": 181600,
+          "evalAmount": 3450400,
+          "pnl": 105298,
+          "pnlPct": 3.15
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
           "qty": 2,
           "avgPrice": 1165000,
-          "currentPrice": 1181000,
-          "evalAmount": 2362000,
-          "pnl": 32000,
-          "pnlPct": 1.37
+          "currentPrice": 1176000,
+          "evalAmount": 2352000,
+          "pnl": 22000,
+          "pnlPct": 0.94
         },
         {
           "code": "055550",
           "name": "신한지주",
           "qty": 51,
           "avgPrice": 84404,
-          "currentPrice": 85800,
-          "evalAmount": 4375800,
-          "pnl": 71196,
-          "pnlPct": 1.65
+          "currentPrice": 86400,
+          "evalAmount": 4406400,
+          "pnl": 101796,
+          "pnlPct": 2.36
         }
       ],
-      "lastReason": "삼성전자(+0.95%)·신한지주(+2.26%) 반등과 SK하이닉스(-0.08%) 약보합 속에 현금 여력이 적어 우량주 보유를 지켰어요.",
+      "lastReason": "삼성전자(+0.44%)·신한지주(+0.82%) 강보합과 SK하이닉스(-0.08%) 보합 속에 현금 여력이 적어 우량주 보유를 지켰어요.",
       "lastTrades": []
     },
     {
@@ -331,50 +331,50 @@
         "005380",
         "207940"
       ],
-      "cash": 133900,
-      "stockValue": 10580400,
-      "totalAsset": 10714300,
-      "pnl": 714300,
-      "pnlPct": 7.14,
+      "cash": 41600,
+      "stockValue": 10569500,
+      "totalAsset": 10611100,
+      "pnl": 611100,
+      "pnlPct": 6.11,
       "holdings": [
         {
           "code": "207940",
           "name": "삼성바이오로직스",
-          "qty": 3,
+          "qty": 2,
           "avgPrice": 1403600,
-          "currentPrice": 1446000,
-          "evalAmount": 4338000,
-          "pnl": 127200,
-          "pnlPct": 3.02
+          "currentPrice": 1444000,
+          "evalAmount": 2888000,
+          "pnl": 80800,
+          "pnlPct": 2.88
         },
         {
           "code": "003670",
           "name": "포스코퓨처엠",
-          "qty": 36,
-          "avgPrice": 174586,
-          "currentPrice": 173400,
-          "evalAmount": 6242400,
-          "pnl": -42696,
-          "pnlPct": -0.68
+          "qty": 45,
+          "avgPrice": 173809,
+          "currentPrice": 170700,
+          "evalAmount": 7681500,
+          "pnl": -139905,
+          "pnlPct": -1.79
         }
       ],
-      "lastReason": "오후에 급등한 삼성바이오로직스(+2.92%·1,446,000원) 1주를 익절하고, 눌린 포스코퓨처엠(-0.23%·173,400원) 8주를 역발상 저가 매수했어요.",
+      "lastReason": "강보합인 삼성바이오로직스(+0.28%·1,444,000원) 1주를 익절하고, 눌린 포스코퓨처엠(-1.22%·170,700원) 9주를 역발상 저가 매수했어요.",
       "lastTrades": [
         {
           "action": "매도",
           "code": "207940",
           "name": "삼성바이오로직스",
           "qty": 1,
-          "price": 1446000,
-          "amount": 1446000
+          "price": 1444000,
+          "amount": 1444000
         },
         {
           "action": "매수",
           "code": "003670",
           "name": "포스코퓨처엠",
-          "qty": 8,
-          "price": 173400,
-          "amount": 1387200
+          "qty": 9,
+          "price": 170700,
+          "amount": 1536300
         }
       ]
     },
@@ -390,43 +390,43 @@
         "041510"
       ],
       "cash": 61900,
-      "stockValue": 10291800,
-      "totalAsset": 10353700,
-      "pnl": 353700,
-      "pnlPct": 3.54,
+      "stockValue": 10374600,
+      "totalAsset": 10436500,
+      "pnl": 436500,
+      "pnlPct": 4.37,
       "holdings": [
         {
           "code": "012450",
           "name": "한화에어로스페이스",
           "qty": 5,
           "avgPrice": 693400,
-          "currentPrice": 746000,
-          "evalAmount": 3730000,
-          "pnl": 263000,
-          "pnlPct": 7.59
+          "currentPrice": 739000,
+          "evalAmount": 3695000,
+          "pnl": 228000,
+          "pnlPct": 6.58
         },
         {
           "code": "035420",
           "name": "NAVER",
           "qty": 24,
           "avgPrice": 156442,
-          "currentPrice": 156900,
-          "evalAmount": 3765600,
-          "pnl": 10992,
-          "pnlPct": 0.29
+          "currentPrice": 160000,
+          "evalAmount": 3840000,
+          "pnl": 85392,
+          "pnlPct": 2.27
         },
         {
           "code": "041510",
           "name": "에스엠",
           "qty": 31,
           "avgPrice": 88946,
-          "currentPrice": 90200,
-          "evalAmount": 2796200,
-          "pnl": 38874,
-          "pnlPct": 1.41
+          "currentPrice": 91600,
+          "evalAmount": 2839600,
+          "pnl": 82274,
+          "pnlPct": 2.98
         }
       ],
-      "lastReason": "한화에어로스페이스(+2.75%)·NAVER(+0.71%) 상승과 에스엠(-0.99%) 소폭 조정 속에 가용 현금(61,900원)이 적어 균등 보유를 유지했어요.",
+      "lastReason": "NAVER(+2.04%)·에스엠(+1.89%) 상승과 한화에어로스페이스(-0.40%) 약보합 속에 가용 현금이 적어 균등 보유를 유지했어요.",
       "lastTrades": []
     },
     {
@@ -440,60 +440,60 @@
         "086520",
         "005490"
       ],
-      "cash": 50200,
-      "stockValue": 9878400,
-      "totalAsset": 9928600,
-      "pnl": -71400,
-      "pnlPct": -0.71,
+      "cash": 41200,
+      "stockValue": 9884000,
+      "totalAsset": 9925200,
+      "pnl": -74800,
+      "pnlPct": -0.75,
       "holdings": [
         {
           "code": "247540",
           "name": "에코프로비엠",
-          "qty": 59,
-          "avgPrice": 97475,
-          "currentPrice": 96300,
-          "evalAmount": 5681700,
-          "pnl": -69325,
-          "pnlPct": -1.21
+          "qty": 62,
+          "avgPrice": 97413,
+          "currentPrice": 96200,
+          "evalAmount": 5964400,
+          "pnl": -75206,
+          "pnlPct": -1.25
         },
         {
           "code": "086520",
           "name": "에코프로",
-          "qty": 8,
+          "qty": 4,
           "avgPrice": 73700,
-          "currentPrice": 70400,
-          "evalAmount": 563200,
-          "pnl": -26400,
-          "pnlPct": -4.48
+          "currentPrice": 69900,
+          "evalAmount": 279600,
+          "pnl": -15200,
+          "pnlPct": -5.16
         },
         {
           "code": "005490",
           "name": "POSCO홀딩스",
           "qty": 13,
           "avgPrice": 275154,
-          "currentPrice": 279500,
-          "evalAmount": 3633500,
-          "pnl": 56498,
-          "pnlPct": 1.58
+          "currentPrice": 280000,
+          "evalAmount": 3640000,
+          "pnl": 62998,
+          "pnlPct": 1.76
         }
       ],
-      "lastReason": "상대강도가 가장 약한 에코프로(-1.54%·70,400원) 4주를 줄이고, 수급이 견조한 POSCO홀딩스(+2.19%·279,500원) 1주를 추가 매수했어요.",
+      "lastReason": "상대강도가 가장 약한 에코프로(-0.43%·69,900원) 4주를 줄이고, 수급 반등이 강한 에코프로비엠(+0.73%·96,200원) 3주를 추가 매수했어요.",
       "lastTrades": [
         {
           "action": "매도",
           "code": "086520",
           "name": "에코프로",
           "qty": 4,
-          "price": 70400,
-          "amount": 281600
+          "price": 69900,
+          "amount": 279600
         },
         {
           "action": "매수",
-          "code": "005490",
-          "name": "POSCO홀딩스",
-          "qty": 1,
-          "price": 279500,
-          "amount": 279500
+          "code": "247540",
+          "name": "에코프로비엠",
+          "qty": 3,
+          "price": 96200,
+          "amount": 288600
         }
       ]
     },
@@ -509,43 +509,34 @@
         "009540"
       ],
       "cash": 6959000,
-      "stockValue": 3114000,
-      "totalAsset": 10073000,
-      "pnl": 73000,
-      "pnlPct": 0.73,
+      "stockValue": 3093000,
+      "totalAsset": 10052000,
+      "pnl": 52000,
+      "pnlPct": 0.52,
       "holdings": [
         {
           "code": "009540",
           "name": "HD한국조선해양",
           "qty": 9,
           "avgPrice": 254318,
-          "currentPrice": 274000,
-          "evalAmount": 2466000,
-          "pnl": 177138,
-          "pnlPct": 7.74
+          "currentPrice": 272500,
+          "evalAmount": 2452500,
+          "pnl": 163638,
+          "pnlPct": 7.15
         },
         {
           "code": "068270",
           "name": "셀트리온",
           "qty": 3,
           "avgPrice": 224500,
-          "currentPrice": 216000,
-          "evalAmount": 648000,
-          "pnl": -25500,
-          "pnlPct": -3.79
+          "currentPrice": 213500,
+          "evalAmount": 640500,
+          "pnl": -33000,
+          "pnlPct": -4.9
         }
       ],
-      "lastReason": "강세를 이어간 에이피알(+5.30%·298,000원) 마지막 1주를 차익 실현해 현금을 695만 원대로 끌어올리며 방어 비중을 강화했어요.",
-      "lastTrades": [
-        {
-          "action": "매도",
-          "code": "278470",
-          "name": "에이피알",
-          "qty": 1,
-          "price": 298000,
-          "amount": 298000
-        }
-      ]
+      "lastReason": "에이피알(-3.38%)·셀트리온(-1.16%) 하락으로 변동성이 커져 현금 695만 원대 방어 기조를 유지하며 관망했어요.",
+      "lastTrades": []
     },
     {
       "id": "hamster",
@@ -558,60 +549,60 @@
         "352820",
         "105560"
       ],
-      "cash": 133700,
-      "stockValue": 9447900,
-      "totalAsset": 9581600,
-      "pnl": -418400,
-      "pnlPct": -4.18,
+      "cash": 52700,
+      "stockValue": 9585400,
+      "totalAsset": 9638100,
+      "pnl": -361900,
+      "pnlPct": -3.62,
       "holdings": [
         {
           "code": "329180",
           "name": "HD현대중공업",
-          "qty": 11,
+          "qty": 10,
           "avgPrice": 271000,
-          "currentPrice": 282500,
-          "evalAmount": 3107500,
-          "pnl": 126500,
-          "pnlPct": 4.24
+          "currentPrice": 280000,
+          "evalAmount": 2800000,
+          "pnl": 90000,
+          "pnlPct": 3.32
         },
         {
           "code": "352820",
           "name": "하이브",
-          "qty": 34,
-          "avgPrice": 185702,
-          "currentPrice": 178100,
-          "evalAmount": 6055400,
-          "pnl": -258468,
-          "pnlPct": -4.09
+          "qty": 36,
+          "avgPrice": 185413,
+          "currentPrice": 180500,
+          "evalAmount": 6498000,
+          "pnl": -176868,
+          "pnlPct": -2.65
         },
         {
           "code": "105560",
           "name": "KB금융",
           "qty": 2,
           "avgPrice": 142500,
-          "currentPrice": 142500,
-          "evalAmount": 285000,
-          "pnl": 0,
-          "pnlPct": 0.0
+          "currentPrice": 143700,
+          "evalAmount": 287400,
+          "pnl": 2400,
+          "pnlPct": 0.84
         }
       ],
-      "lastReason": "HD현대중공업(+0.89%·282,500원) 1주를 익절하고, 배정 종목 중 탄력이 가장 강한 KB금융(+1.71%·142,500원) 2주를 재편입했어요.",
+      "lastReason": "약세를 보인 HD현대중공업(-0.88%·280,000원) 1주를 정리하고, 탄력이 가장 강한 하이브(+1.75%·180,500원) 2주에 집중 베팅했어요.",
       "lastTrades": [
         {
           "action": "매도",
           "code": "329180",
           "name": "HD현대중공업",
           "qty": 1,
-          "price": 282500,
-          "amount": 282500
+          "price": 280000,
+          "amount": 280000
         },
         {
           "action": "매수",
-          "code": "105560",
-          "name": "KB금융",
+          "code": "352820",
+          "name": "하이브",
           "qty": 2,
-          "price": 142500,
-          "amount": 285000
+          "price": 180500,
+          "amount": 361000
         }
       ]
     },
@@ -626,65 +617,246 @@
         "373220",
         "010120"
       ],
-      "cash": 2300,
-      "stockValue": 10993000,
-      "totalAsset": 10995300,
-      "pnl": 995300,
-      "pnlPct": 9.95,
+      "cash": 29300,
+      "stockValue": 10864100,
+      "totalAsset": 10893400,
+      "pnl": 893400,
+      "pnlPct": 8.93,
       "holdings": [
         {
           "code": "010120",
           "name": "LS ELECTRIC",
-          "qty": 43,
-          "avgPrice": 145111,
-          "currentPrice": 156300,
-          "evalAmount": 6720900,
-          "pnl": 481127,
-          "pnlPct": 7.71
+          "qty": 45,
+          "avgPrice": 145555,
+          "currentPrice": 155100,
+          "evalAmount": 6979500,
+          "pnl": 429525,
+          "pnlPct": 6.56
         },
         {
           "code": "373220",
           "name": "LG에너지솔루션",
           "qty": 10,
           "avgPrice": 335350,
-          "currentPrice": 350000,
-          "evalAmount": 3500000,
-          "pnl": 146500,
-          "pnlPct": 4.37
+          "currentPrice": 343500,
+          "evalAmount": 3435000,
+          "pnl": 81500,
+          "pnlPct": 2.43
         },
         {
           "code": "000270",
           "name": "기아",
-          "qty": 7,
+          "qty": 4,
           "avgPrice": 96496,
-          "currentPrice": 110300,
-          "evalAmount": 772100,
-          "pnl": 96628,
-          "pnlPct": 14.31
+          "currentPrice": 112400,
+          "evalAmount": 449600,
+          "pnl": 63616,
+          "pnlPct": 16.48
         }
       ],
-      "lastReason": "급등한 기아(+3.08%·110,300원) 3주를 부분 익절해 자금을 만들고, 소폭 눌린 LG에너지솔루션(-0.14%·350,000원) 1주를 추가 매수했어요.",
+      "lastReason": "급등한 기아(+2.27%·112,400원) 3주를 부분 익절해 자금을 만들고, 소폭 눌린 LS ELECTRIC(-0.39%·155,100원) 2주를 추가 매수했어요.",
       "lastTrades": [
         {
           "action": "매도",
           "code": "000270",
           "name": "기아",
           "qty": 3,
-          "price": 110300,
-          "amount": 330900
+          "price": 112400,
+          "amount": 337200
         },
         {
           "action": "매수",
-          "code": "373220",
-          "name": "LG에너지솔루션",
-          "qty": 1,
-          "price": 350000,
-          "amount": 350000
+          "code": "010120",
+          "name": "LS ELECTRIC",
+          "qty": 2,
+          "price": 155100,
+          "amount": 310200
         }
       ]
     }
   ],
   "feed": [
+    {
+      "session": "Day 18 · 12/24 (목) 오전",
+      "time": "2026-12-24 10:01:41 KST",
+      "characterId": "rabbit",
+      "emoji": "🐰",
+      "name": "토리",
+      "color": "#ef8bad",
+      "trades": [
+        {
+          "action": "매도",
+          "code": "042660",
+          "name": "한화오션",
+          "qty": 10,
+          "price": 52600,
+          "amount": 526000
+        },
+        {
+          "action": "매수",
+          "code": "035720",
+          "name": "카카오",
+          "qty": 20,
+          "price": 31300,
+          "amount": 626000
+        }
+      ],
+      "reason": "탄력이 둔한 한화오션(-0.38%·52,600원) 10주를 덜어내고, 상승 추세가 강한 카카오(+1.95%·31,300원) 20주로 모멘텀을 옮겼어요.",
+      "totalAsset": 10044700,
+      "pnlPct": 0.45
+    },
+    {
+      "session": "Day 18 · 12/24 (목) 오전",
+      "time": "2026-12-24 10:01:41 KST",
+      "characterId": "bear",
+      "emoji": "🐻",
+      "name": "곰돌",
+      "color": "#e9b34c",
+      "trades": [],
+      "reason": "삼성전자(+0.44%)·신한지주(+0.82%) 강보합과 SK하이닉스(-0.08%) 보합 속에 현금 여력이 적어 우량주 보유를 지켰어요.",
+      "totalAsset": 10229100,
+      "pnlPct": 2.29
+    },
+    {
+      "session": "Day 18 · 12/24 (목) 오전",
+      "time": "2026-12-24 10:01:41 KST",
+      "characterId": "cat",
+      "emoji": "🐱",
+      "name": "냥이",
+      "color": "#58b9b0",
+      "trades": [
+        {
+          "action": "매도",
+          "code": "207940",
+          "name": "삼성바이오로직스",
+          "qty": 1,
+          "price": 1444000,
+          "amount": 1444000
+        },
+        {
+          "action": "매수",
+          "code": "003670",
+          "name": "포스코퓨처엠",
+          "qty": 9,
+          "price": 170700,
+          "amount": 1536300
+        }
+      ],
+      "reason": "강보합인 삼성바이오로직스(+0.28%·1,444,000원) 1주를 익절하고, 눌린 포스코퓨처엠(-1.22%·170,700원) 9주를 역발상 저가 매수했어요.",
+      "totalAsset": 10611100,
+      "pnlPct": 6.11
+    },
+    {
+      "session": "Day 18 · 12/24 (목) 오전",
+      "time": "2026-12-24 10:01:41 KST",
+      "characterId": "dog",
+      "emoji": "🐶",
+      "name": "콩이",
+      "color": "#e2705f",
+      "trades": [],
+      "reason": "NAVER(+2.04%)·에스엠(+1.89%) 상승과 한화에어로스페이스(-0.40%) 약보합 속에 가용 현금이 적어 균등 보유를 유지했어요.",
+      "totalAsset": 10436500,
+      "pnlPct": 4.37
+    },
+    {
+      "session": "Day 18 · 12/24 (목) 오전",
+      "time": "2026-12-24 10:01:41 KST",
+      "characterId": "fox",
+      "emoji": "🦊",
+      "name": "여우비",
+      "color": "#f3934f",
+      "trades": [
+        {
+          "action": "매도",
+          "code": "086520",
+          "name": "에코프로",
+          "qty": 4,
+          "price": 69900,
+          "amount": 279600
+        },
+        {
+          "action": "매수",
+          "code": "247540",
+          "name": "에코프로비엠",
+          "qty": 3,
+          "price": 96200,
+          "amount": 288600
+        }
+      ],
+      "reason": "상대강도가 가장 약한 에코프로(-0.43%·69,900원) 4주를 줄이고, 수급 반등이 강한 에코프로비엠(+0.73%·96,200원) 3주를 추가 매수했어요.",
+      "totalAsset": 9925200,
+      "pnlPct": -0.75
+    },
+    {
+      "session": "Day 18 · 12/24 (목) 오전",
+      "time": "2026-12-24 10:01:41 KST",
+      "characterId": "panda",
+      "emoji": "🐼",
+      "name": "판다",
+      "color": "#6dbf73",
+      "trades": [],
+      "reason": "에이피알(-3.38%)·셀트리온(-1.16%) 하락으로 변동성이 커져 현금 695만 원대 방어 기조를 유지하며 관망했어요.",
+      "totalAsset": 10052000,
+      "pnlPct": 0.52
+    },
+    {
+      "session": "Day 18 · 12/24 (목) 오전",
+      "time": "2026-12-24 10:01:41 KST",
+      "characterId": "hamster",
+      "emoji": "🐹",
+      "name": "햄찌",
+      "color": "#f3a5a5",
+      "trades": [
+        {
+          "action": "매도",
+          "code": "329180",
+          "name": "HD현대중공업",
+          "qty": 1,
+          "price": 280000,
+          "amount": 280000
+        },
+        {
+          "action": "매수",
+          "code": "352820",
+          "name": "하이브",
+          "qty": 2,
+          "price": 180500,
+          "amount": 361000
+        }
+      ],
+      "reason": "약세를 보인 HD현대중공업(-0.88%·280,000원) 1주를 정리하고, 탄력이 가장 강한 하이브(+1.75%·180,500원) 2주에 집중 베팅했어요.",
+      "totalAsset": 9638100,
+      "pnlPct": -3.62
+    },
+    {
+      "session": "Day 18 · 12/24 (목) 오전",
+      "time": "2026-12-24 10:01:41 KST",
+      "characterId": "chick",
+      "emoji": "🐥",
+      "name": "삐약",
+      "color": "#f29b3c",
+      "trades": [
+        {
+          "action": "매도",
+          "code": "000270",
+          "name": "기아",
+          "qty": 3,
+          "price": 112400,
+          "amount": 337200
+        },
+        {
+          "action": "매수",
+          "code": "010120",
+          "name": "LS ELECTRIC",
+          "qty": 2,
+          "price": 155100,
+          "amount": 310200
+        }
+      ],
+      "reason": "급등한 기아(+2.27%·112,400원) 3주를 부분 익절해 자금을 만들고, 소폭 눌린 LS ELECTRIC(-0.39%·155,100원) 2주를 추가 매수했어요.",
+      "totalAsset": 10893400,
+      "pnlPct": 8.93
+    },
     {
       "session": "Day 17 · 12/23 (수) 오후",
       "time": "2026-12-23 15:01:51 KST",
