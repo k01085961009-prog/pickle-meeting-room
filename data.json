@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "dateLabel": "12월 25일 금요일",
-  "updatedLabel": "11:31 갱신",
+  "updatedLabel": "13:06 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -382,7 +382,7 @@
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {"won": 0, "lost": 27, "pending": 117},
+    "resultsSummary": {"won": 0, "lost": 28, "pending": 116},
     "upcomingAnnounces": [
       {"date": "2026-12-27", "label": "국가어항"},
       {"date": "2026-12-28", "label": "용인문화재단·제주관광데이터·뉴스민어워즈·이코노믹리뷰OTT·영주축제투표"},
@@ -1140,7 +1140,7 @@
         "deadline": "2026-12-21 24:00",
         "announce": "2026-12-24 16:00",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform",
-        "resultStatus": "발표대기",
+        "resultStatus": "미당첨",
         "resultNote": "12/24 발표 (확인 필요)"
       },
       {
