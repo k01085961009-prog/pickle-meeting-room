@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "dateLabel": "12월 25일 금요일",
-  "updatedLabel": "13:08 갱신",
+  "updatedLabel": "21:03 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -155,223 +155,41 @@
     "roundLabel": "제1256회",
     "drawDate": "2026-12-26",
     "drawLabel": "12/26(토) 추첨",
-    "status": "추첨 대기",
-    "statusKind": "pending",
-    "winningNumbers": [],
-    "bonusNumber": null,
+    "status": "낙첨",
+    "statusKind": "lost",
+    "winningNumbers": [9, 10, 15, 21, 23, 40],
+    "bonusNumber": 28,
     "games": [
-      {
-        "id": "A",
-        "numbers": [
-          3,
-          11,
-          18,
-          25,
-          34,
-          42
-        ],
-        "matched": []
-      },
-      {
-        "id": "B",
-        "numbers": [
-          7,
-          14,
-          20,
-          29,
-          38,
-          44
-        ],
-        "matched": []
-      },
-      {
-        "id": "C",
-        "numbers": [
-          1,
-          9,
-          17,
-          26,
-          33,
-          41
-        ],
-        "matched": []
-      },
-      {
-        "id": "D",
-        "numbers": [
-          5,
-          13,
-          22,
-          30,
-          35,
-          45
-        ],
-        "matched": []
-      },
-      {
-        "id": "E",
-        "numbers": [
-          6,
-          12,
-          19,
-          24,
-          37,
-          43
-        ],
-        "matched": []
-      },
-      {
-        "id": "F",
-        "numbers": [
-          1,
-          5,
-          11,
-          16,
-          17,
-          22
-        ],
-        "matched": []
-      },
-      {
-        "id": "G",
-        "numbers": [
-          10,
-          21,
-          22,
-          33,
-          34,
-          36
-        ],
-        "matched": []
-      },
-      {
-        "id": "H",
-        "numbers": [
-          6,
-          7,
-          9,
-          16,
-          31,
-          41
-        ],
-        "matched": []
-      },
-      {
-        "id": "I",
-        "numbers": [
-          2,
-          10,
-          11,
-          14,
-          19,
-          42
-        ],
-        "matched": []
-      },
-      {
-        "id": "J",
-        "numbers": [
-          17,
-          20,
-          22,
-          27,
-          32,
-          44
-        ],
-        "matched": []
-      },
-      {
-        "id": "K",
-        "numbers": [
-          4,
-          9,
-          12,
-          18,
-          19,
-          30
-        ],
-        "matched": []
-      },
-      {
-        "id": "L",
-        "numbers": [
-          7,
-          10,
-          11,
-          16,
-          21,
-          45
-        ],
-        "matched": []
-      },
-      {
-        "id": "M",
-        "numbers": [
-          12,
-          14,
-          24,
-          31,
-          38,
-          41
-        ],
-        "matched": []
-      },
-      {
-        "id": "N",
-        "numbers": [
-          2,
-          9,
-          15,
-          16,
-          20,
-          36
-        ],
-        "matched": []
-      },
-      {
-        "id": "O",
-        "numbers": [
-          6,
-          8,
-          9,
-          13,
-          19,
-          30
-        ],
-        "matched": []
-      }
+      { "id": "A", "numbers": [3, 11, 18, 25, 34, 42], "matched": [] },
+      { "id": "B", "numbers": [7, 14, 20, 29, 38, 44], "matched": [] },
+      { "id": "C", "numbers": [1, 9, 17, 26, 33, 41], "matched": [9] },
+      { "id": "D", "numbers": [5, 13, 22, 30, 35, 45], "matched": [] },
+      { "id": "E", "numbers": [6, 12, 19, 24, 37, 43], "matched": [] },
+      { "id": "F", "numbers": [1, 5, 11, 16, 17, 22], "matched": [] },
+      { "id": "G", "numbers": [10, 21, 22, 33, 34, 36], "matched": [10, 21] },
+      { "id": "H", "numbers": [6, 7, 9, 16, 31, 41], "matched": [9] },
+      { "id": "I", "numbers": [2, 10, 11, 14, 19, 42], "matched": [10] },
+      { "id": "J", "numbers": [17, 20, 22, 27, 32, 44], "matched": [] },
+      { "id": "K", "numbers": [4, 9, 12, 18, 19, 30], "matched": [9] },
+      { "id": "L", "numbers": [7, 10, 11, 16, 21, 45], "matched": [10, 21] },
+      { "id": "M", "numbers": [12, 14, 24, 31, 38, 41], "matched": [] },
+      { "id": "N", "numbers": [2, 9, 15, 16, 20, 36], "matched": [9, 15] },
+      { "id": "O", "numbers": [6, 8, 9, 13, 19, 30], "matched": [9] }
     ],
     "last": {
       "roundLabel": "제1253회",
       "drawDate": "2026-12-05",
       "game": "C",
-      "numbers": [
-        6,
-        7,
-        9,
-        16,
-        31,
-        41
-      ],
-      "matched": [
-        6,
-        16,
-        41
-      ],
+      "numbers": [6, 7, 9, 16, 31, 41],
+      "matched": [6, 16, 41],
       "result": "당첨",
       "prize": "5등 · 5,000원"
     },
     "routine": [
-      {
-        "when": "토 21:00",
-        "what": "결과 대조"
-      },
-      {
-        "when": "일 18:00",
-        "what": "새 5게임 구매"
-      }
+      { "when": "토 21:00", "what": "결과 대조" },
+      { "when": "일 18:00", "what": "새 5게임 구매" }
     ],
-    "note": "총 15게임 15,000원 · A~E 온라인(5) · F~J 오프라인 수동4·자동1(5) · K~O 오프라인 자동5(5)"
+    "note": "총 15게임 15,000원 모두 낙첨 (최대 2개 일치: G·L·N) · A~E 온라인(5) · F~J 오프라인 수동4·자동1(5) · K~O 오프라인 자동5(5)"
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
