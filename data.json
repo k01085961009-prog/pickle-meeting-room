@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "dateLabel": "12월 25일 금요일",
-  "updatedLabel": "13:06 갱신",
+  "updatedLabel": "11:33 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -375,29 +375,30 @@
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/25 제출 144건",
+    "asOf": "12/26 제출 158건",
     "summary": {
-      "applied": 144,
+      "applied": 158,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {"won": 0, "lost": 28, "pending": 116},
+    "resultsSummary": {"won": 0, "lost": 28, "pending": 130},
     "upcomingAnnounces": [
       {"date": "2026-12-27", "label": "국가어항"},
       {"date": "2026-12-28", "label": "용인문화재단·제주관광데이터·뉴스민어워즈·이코노믹리뷰OTT·영주축제투표"},
-      {"date": "2026-12-29", "label": "국립중앙도서관·한국만화영상원"},
-      {"date": "2026-12-30", "label": "서울교통공사·기획예산처MVP·경륜경정·비짓강원·해양환경공단·소니에코퀴즈"},
+      {"date": "2026-12-29", "label": "국립중앙도서관·한국만화영상원·킨도소원트리"},
+      {"date": "2026-12-30", "label": "서울교통공사·기획예산처MVP·경륜경정·비짓강원·해양환경공단·소니에코퀴즈·씨울프"},
       {"date": "2026-12-31", "label": "국민연금·국민연금독자·교육부청년정책"},
       {"date": "2027-01-04", "label": "동래구평생학습·통일플러스·박물관문화재단"},
       {"date": "2027-01-05", "label": "TS무사고"},
-      {"date": "2027-01-06", "label": "중부발전비전"},
-      {"date": "2027-01-07", "label": "부산관광·한전전력퀴즈"},
-      {"date": "2027-01-08", "label": "대한민국·하나자산운용·순천소식지·통상퀴즈·코레일투표·서울기본교육1·서울기본교육2·서울기본교육3"},
+      {"date": "2027-01-06", "label": "중부발전비전·항공박물관"},
+      {"date": "2027-01-07", "label": "부산관광·한전전력퀴즈·채널J"},
+      {"date": "2027-01-08", "label": "대한민국·하나자산운용·순천소식지·통상퀴즈·코레일투표·서울기본교육1·서울기본교육2·서울기본교육3·사랑의열매·로지텍LIFT·G20인천"},
       {"date": "2027-01-15", "label": "SOL광통신·한수정사보"},
       {"date": "2027-03-15", "label": "생물지기퀴즈"},
       {"date": "2026-12", "label": "인천공항"},
-      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업·SH·보훈공단·KINAC·건강가정진흥원·강남문화재단·군포청소년재단·서점ON·SOL마이크론·수산자원공단·산업인력공단·분당올림픽·KCA혁신·KCA국정·인천도시재생·재정경제부정책·농식품공데이터·광명시·부산경제진흥원·서울생활체육·법제처·국회예산정책처·부산항만공사·겨울엔양평·에어코리아·정부24·원-윈도우·농어촌공사퀴즈·광명공공자전거·광산구보·안산톡톡·금강환경청·프로그래머스"}
+      {"date": "2027-01", "label": "해태제과"},
+      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업·SH·보훈공단·KINAC·건강가정진흥원·강남문화재단·군포청소년재단·서점ON·SOL마이크론·수산자원공단·산업인력공단·분당올림픽·KCA혁신·KCA국정·인천도시재생·재정경제부정책·농식품공데이터·광명시·부산경제진흥원·서울생활체육·법제처·국회예산정책처·부산항만공사·겨울엔양평·에어코리아·정부24·원-윈도우·농어촌공사퀴즈·광명공공자전거·광산구보·안산톡톡·금강환경청·프로그래머스·천안흥타령관·수달코리아·FOR YOU+퀴즈·FOR YOU+후기·KIGAM·대한체육회"}
     ],
     "items": [
       {
@@ -1914,9 +1915,157 @@
         "url": "https://docs.google.com/forms/d/e/1FAIpQLScaT_mHxue-dUsG5zFV1b34nrAZHP5shSD8Sxtz64C3DDU-IA/viewform",
         "resultStatus": "발표대기",
         "resultNote": "발표일 미정"
+      },
+      {
+        "no": 145,
+        "title": "12월 <사랑의열매> 웹진 이모지 퀴즈",
+        "host": "사회복지공동모금회(사랑의열매)",
+        "prize": "커피 기프티콘 (5명 추첨)",
+        "deadline": "2026-12-31",
+        "announce": "2027-01-08",
+        "url": "https://nanumnews.or.kr/event/event.html",
+        "resultStatus": "발표대기",
+        "resultNote": "1/8 발표 예정"
+      },
+      {
+        "no": 146,
+        "title": "🎅 1분이면 끝!, 씨울프에게 바란다!",
+        "host": "씨울프(시울프마린)",
+        "prize": "편의점 상품권 3,000원권 (30명)·팽창식 구명조끼 HS-CP03 (베스트 의견 2명)",
+        "deadline": "2026-12-29 23:30",
+        "announce": "2026-12-30",
+        "url": "https://form.naver.com/response/4uyajkjGD3r",
+        "resultStatus": "발표대기",
+        "resultNote": "12/30 발표 예정"
+      },
+      {
+        "no": 147,
+        "title": "[이벤트] 천안흥타령관 캐릭터 이름을 지어줄래?",
+        "host": "천안흥타령관(천안박물관)",
+        "prize": "배달상품권 20,000원권 (2명)·화제의 토스트 상품권 5,000원권 (20명) 추첨",
+        "deadline": "2027-01-01 00:30",
+        "url": "https://form.naver.com/response/8CLfitHlb5c",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 148,
+        "title": "[수달코리아] 신제품 '멀티 스프레이(Multi Spray)' 출시 기념 퀴즈 이벤트",
+        "host": "수달코리아",
+        "prize": "스타벅스 모바일 상품권 5만원(3명)·3만원(5명) + 멀티 스프레이(100명)",
+        "deadline": "2027-01-08 23:30",
+        "url": "https://form.naver.com/response/APdqZKtiNhC",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 149,
+        "title": "<FOR YOU+> 겨울호 퀴즈 이벤트",
+        "host": "강동경희대학교병원",
+        "prize": "커피 기프티콘 (10명 추첨)",
+        "deadline": "2027-01-31 23:30",
+        "url": "https://form.naver.com/response/KhUm4JnbYck",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 150,
+        "title": "<FOR YOU+> 겨울호 독자 후기 이벤트",
+        "host": "강동경희대학교병원",
+        "prize": "교보문고 기프트카드 2만원권 (3명 추첨)",
+        "deadline": "2027-01-31 23:30",
+        "url": "https://form.naver.com/response/9UKdjnOpvcP",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 151,
+        "title": "🕑오후가 되면 떠오르는 버터링&사브레 ☕사연공모 이벤트☕",
+        "host": "해태제과",
+        "prize": "사브레 252g 1BOX (월 10명)·버터링 194g 1BOX (월 10명) 추첨",
+        "deadline": "2027-02-15 00:00",
+        "announce": "2027-01 중 (12월 회차 2027년 1월 초 발표)",
+        "url": "https://form.naver.com/response/3ZsjIwArV5r",
+        "resultStatus": "발표대기",
+        "resultNote": "12월 중 공지"
+      },
+      {
+        "no": 152,
+        "title": "KIGAM e-소식지 <지질자원사람> 및 공식 SNS 채널 만족도조사",
+        "host": "한국지질자원연구원(KIGAM)",
+        "prize": "네이버페이 모바일 기프티콘 1만원권 (30명 추첨)",
+        "deadline": "2027-01-08 00:00",
+        "url": "https://form.naver.com/response/FJ79E5yC8NY",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 153,
+        "title": "No sports, No future! 국민 참여 이벤트",
+        "host": "대한체육회",
+        "prize": "커피+케이크 모바일 기프티콘 (200명)",
+        "deadline": "2026-12-28",
+        "url": "https://form.naver.com/response/5n9s6BatnmC",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 154,
+        "title": "🐧어쩌다 펭귄🐧 로지텍 LIFT 선물받기 이벤트",
+        "host": "로지텍·대학내일(어쩌다 펭귄)",
+        "prize": "로지텍 버티컬 마우스 LIFT (30명 추첨)",
+        "deadline": "2026-12-31 23:59",
+        "announce": "2027-01-08",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdEwKFGSXiJyXzd8LtNxQbs9AMxVdlVvJldF2MKD3a02LbhGQ/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "1/8 발표 예정"
+      },
+      {
+        "no": 155,
+        "title": "“이번 크리스마스, 일본 어디로 떠날까?” <일본 여행 다이어리> 새 에피소드 방영 기념 이벤트!",
+        "host": "채널J",
+        "prize": "<일본 여행 다이어리> 스페셜 기프트(출연자 친필 사인 포함) (5명 추첨)",
+        "deadline": "2027-01-03 23:59",
+        "announce": "2027-01-07",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSf3nDf6ACqm6jqu53Ks9aaWD7UXipdH8ZV5La5iOVnMpj0t8Q/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "1/7 발표 예정"
+      },
+      {
+        "no": 156,
+        "title": "2028 G20 정상회의 인천 유치 응원 서명 (이벤트 01 G20 인천 유치 응원하기)",
+        "host": "인천광역시 × Daum 공익캠페인 (운영 DK비즈니스센터)",
+        "prize": "신세계백화점·이마트 상품권 3만원권 (20명)·메가MGC커피 HOT 아메리카노 (200명)",
+        "deadline": "2026-12-31 23:59",
+        "announce": "2027-01-08",
+        "url": "https://campaign.daum-kg.net/2028g20incheon/index.html",
+        "resultStatus": "발표대기",
+        "resultNote": "1/8 발표 예정"
+      },
+      {
+        "no": 157,
+        "title": "킨도 꿈꾸는 소원트리",
+        "host": "킨도(Kindoh)",
+        "prize": "시그니엘 서울 더라운지 2인 이용권 (1명)·메가커피 아이스아메리카노 기프티콘 (300명)",
+        "deadline": "2026-12-27 23:59",
+        "announce": "2026-12-29",
+        "url": "https://kindohwish.co.kr/",
+        "resultStatus": "발표대기",
+        "resultNote": "12/29 발표 예정"
+      },
+      {
+        "no": 158,
+        "title": "국립항공박물관 홈페이지 오픈 기념 댓글 이벤트",
+        "host": "국립항공박물관",
+        "prize": "투썸플레이스 아메리카노 1잔 모바일 쿠폰 (100명 추첨)",
+        "deadline": "2026-12-31 18:00",
+        "announce": "2027-01-06",
+        "url": "https://www.aviation.or.kr/kor/51/event",
+        "resultStatus": "발표대기",
+        "resultNote": "1/6 발표 예정"
       }
     ],
-    "note": "144건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
+    "note": "158건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
   },
   "papers": {
     "asOf": "12/25 조간 주요 기사",
