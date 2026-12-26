@@ -783,6 +783,19 @@
         esc(l.status) + '</span>' : '') +
       '</div>';
 
+    if (l.winningNumbers && l.winningNumbers.length){
+      html += '<div class="lt-last" style="margin-top:0;margin-bottom:10px">' +
+        '<div class="lt-last-head">' +
+          '<span class="lt-last-title">당첨번호</span>' +
+          (l.bonusNumber != null ? '<span class="lt-prize">보너스 ' + esc(l.bonusNumber) + '</span>' : '') +
+        '</div>' +
+        '<div class="lt-balls">' +
+          l.winningNumbers.map(function(n){ return ball(n, false); }).join('') +
+          (l.bonusNumber != null ? '<span style="display:inline-flex;align-items:center;padding:0 3px;color:var(--muted);font-weight:700">+</span>' + ball(l.bonusNumber, false) : '') +
+        '</div>' +
+      '</div>';
+    }
+
     html += '<div class="lt-games">';
     l.games.forEach(function(g){
       html += '<div class="lt-game"><span class="lt-id">' + esc(g.id) + '</span>' +
