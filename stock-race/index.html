@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="국장 30일 레이스">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#f7efe4">
+<title>📈 피클 8인 국장 30일 모의투자 레이스</title>
+<style>
+  :root{
+    --bg: #f7efe4;
+    --card: #fffcf7;
+    --ink: #3c2a1e;
+    --muted: #8a7360;
+    --line: rgba(120, 86, 58, .13);
+    --up: #d9383a;
+    --up-bg: rgba(217, 56, 58, .10);
+    --down: #2563eb;
+    --down-bg: rgba(37, 99, 235, .10);
+    --flat: #786a5e;
+    --flat-bg: rgba(120, 106, 94, .10);
+    --accent: #e88d38;
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  *{ box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body{
+    margin:0; padding:0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+    line-height: 1.45;
+  }
+  .wrap{
+    max-width: 680px;
+    margin: 0 auto;
+    padding: calc(14px + var(--safe-top)) 14px calc(32px + var(--safe-bottom));
+  }
+  .topnav{
+    display:flex; justify-content:space-between; align-items:center; gap:8px;
+    margin-bottom: 12px;
+  }
+  .navlinks{ display:flex; gap:6px; }
+  .pill{
+    display:inline-flex; align-items:center; gap:4px;
+    padding: 5px 11px; border-radius: 999px;
+    background: rgba(255,255,255,.78); border:1px solid var(--line);
+    color: var(--ink); text-decoration:none; font-size: 12px; font-weight: 700;
+  }
+  .hero{
+    background: linear-gradient(135deg, #fffaf2 0%, #fdebd3 100%);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 16px 18px;
+    box-shadow: 0 6px 20px rgba(100, 65, 35, .07);
+    margin-bottom: 14px;
+  }
+  .hero h1{
+    margin:0 0 6px; font-size: 19px; font-weight: 800; letter-spacing: -.4px;
+  }
+  .hero-sub{
+    font-size: 12.5px; color: var(--muted); margin-bottom: 12px;
+  }
+  .progress-row{
+    display:flex; justify-content:space-between; align-items:center;
+    font-size: 12px; font-weight: 700; margin-bottom: 6px;
+  }
+  .bar-bg{
+    width:100%; height:8px; border-radius:999px;
+    background: rgba(120, 86, 58, .12); overflow:hidden;
+  }
+  .bar-fill{
+    height:100%; border-radius:999px;
+    background: linear-gradient(90deg, #f3a44c, #e26d5a);
+    transition: width .4s ease;
+  }
+  .rules{
+    display:flex; flex-wrap:wrap; gap:6px; margin-top: 12px;
+  }
+  .rule-tag{
+    font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 999px;
+    background: rgba(255,255,255,.75); border: 1px solid var(--line); color: #6c4d35;
+  }
+  .tabs{
+    display:grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
+    background: rgba(120, 86, 58, .08);
+    padding: 4px; border-radius: 14px; margin-bottom: 14px;
+  }
+  .tab-btn{
+    border:none; background:transparent; padding: 9px 6px; border-radius: 10px;
+    font-family:inherit; font-size: 13px; font-weight: 800; color: var(--muted);
+    cursor:pointer; transition: all .15s ease;
+  }
+  .tab-btn.active{
+    background: var(--card); color: var(--ink);
+    box-shadow: 0 2px 8px rgba(80, 50, 20, .08);
+  }
+  .panel{ display:none; }
+  .panel.active{ display:block; }
+
+  /* Rank Card */
+  .rank-card{
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 14px 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 3px 12px rgba(90, 60, 30, .05);
+    cursor: pointer;
+    transition: transform .12s ease;
+  }
+  .rank-card:active{ transform: scale(.985); }
+  .rank-top{
+    display:flex; align-items:center; justify-content:space-between; gap:10px;
+  }
+  .rank-left{ display:flex; align-items:center; gap:10px; min-width:0; }
+  .medal{
+    width:26px; text-align:center; font-size: 15px; font-weight: 900; color: var(--muted); flex-shrink:0;
+  }
+  .avatar{
+    width:40px; height:40px; border-radius:14px;
+    display:flex; align-items:center; justify-content:center;
+    font-size: 22px; flex-shrink:0;
+    border: 1px solid rgba(0,0,0,.06);
+  }
+  .char-name{ font-size: 15px; font-weight: 800; display:flex; align-items:center; gap:6px; }
+  .char-style{ font-size: 11px; color: var(--muted); font-weight: 600; }
+  .rank-right{ text-align:right; flex-shrink:0; }
+  .asset{ font-size: 15px; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .pct{
+    display:inline-block; font-size: 12px; font-weight: 800;
+    padding: 2px 7px; border-radius: 8px; margin-top: 2px;
+    font-variant-numeric: tabular-nums;
+  }
+  .up{ color: var(--up); background: var(--up-bg); }
+  .down{ color: var(--down); background: var(--down-bg); }
+  .flat{ color: var(--flat); background: var(--flat-bg); }
+
+  .alloc-bar{
+    display:flex; height:5px; border-radius:999px; overflow:hidden;
+    background: rgba(120,86,58,.1); margin: 10px 0 8px;
+  }
+  .alloc-stock{ height:100%; }
+  .alloc-meta{
+    display:flex; justify-content:space-between; font-size: 11.5px; color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .chips{ display:flex; flex-wrap:wrap; gap:5px; margin-bottom: 8px; }
+  .stock-chip{
+    font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 8px;
+    background: #f5ede2; color: #5b4330;
+  }
+  .reason-box{
+    font-size: 12.5px; color: #4e3b2c;
+    background: #fbf6ee; border-radius: 11px; padding: 9px 11px;
+    border: 1px solid rgba(120,86,58,.08);
+  }
+
+  /* Feed */
+  .filter-row{
+    display:flex; gap:6px; overflow-x:auto; padding-bottom: 8px; margin-bottom: 8px;
+    scrollbar-width: none;
+  }
+  .filter-row::-webkit-scrollbar{ display:none; }
+  .fbtn{
+    border:1px solid var(--line); background: var(--card); color: var(--ink);
+    padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 700;
+    white-space:nowrap; cursor:pointer; font-family:inherit;
+  }
+  .fbtn.active{ background: var(--ink); color: #fffaf3; border-color: var(--ink); }
+  .feed-card{
+    background: var(--card); border:1px solid var(--line); border-radius: 16px;
+    padding: 13px 15px; margin-bottom: 10px;
+  }
+  .feed-head{
+    display:flex; justify-content:space-between; align-items:center; margin-bottom: 8px;
+  }
+  .feed-who{ display:flex; align-items:center; gap:7px; font-weight: 800; font-size: 14px; }
+  .feed-sess{ font-size: 11px; color: var(--muted); font-weight: 700; }
+  .trade-list{ display:flex; flex-wrap:wrap; gap:5px; margin-bottom: 8px; }
+  .trade-badge{
+    font-size: 11.5px; font-weight: 800; padding: 3px 8px; border-radius: 8px;
+  }
+  .trade-buy{ background: rgba(217,56,58,.11); color: #c8282a; }
+  .trade-sell{ background: rgba(37,99,235,.11); color: #1d4ed8; }
+  .trade-hold{ background: rgba(120,106,94,.12); color: #5f5348; }
+
+  /* Assigned table */
+  .assign-card{
+    background: var(--card); border:1px solid var(--line); border-radius: 16px;
+    padding: 13px 15px; margin-bottom: 10px;
+  }
+  .assign-head{ font-size: 14px; font-weight: 800; margin-bottom: 8px; display:flex; align-items:center; gap:6px; }
+  .assign-row{
+    display:flex; justify-content:space-between; align-items:center;
+    padding: 7px 0; border-top: 1px dashed var(--line); font-size: 13px;
+  }
+  .assign-row:first-of-type{ border-top:none; }
+
+  /* Modal */
+  .modal-bg{
+    position:fixed; inset:0; background: rgba(30,20,12,.45);
+    display:none; align-items:flex-end; justify-content:center; z-index: 99;
+    padding-top: 40px;
+  }
+  .modal-bg.open{ display:flex; }
+  .modal{
+    width:100%; max-width: 680px; max-height: 86vh; overflow-y:auto;
+    background: var(--bg); border-radius: 24px 24px 0 0;
+    padding: 18px 16px calc(24px + var(--safe-bottom));
+    box-shadow: 0 -10px 30px rgba(0,0,0,.2);
+  }
+  .modal-head{
+    display:flex; justify-content:space-between; align-items:center; margin-bottom: 14px;
+  }
+  .close-btn{
+    border:none; background: rgba(120,86,58,.12); color: var(--ink);
+    width:32px; height:32px; border-radius: 999px; font-size: 16px; font-weight: 800; cursor:pointer;
+  }
+  .holding-row{
+    background: var(--card); border:1px solid var(--line); border-radius: 13px;
+    padding: 10px 12px; margin-bottom: 8px;
+    display:flex; justify-content:space-between; align-items:center;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topnav">
+    <div class="navlinks">
+      <a class="pill" href="../">🏢 회의실</a>
+      <a class="pill" href="../daily/">☀️ 데일리</a>
+    </div>
+    <span class="pill" id="updatedChip">불러오는 중…</span>
+  </div>
+
+  <div class="hero">
+    <h1>📈 피클 8인 국장 30일 모의투자</h1>
+    <div class="hero-sub" id="lastSessionText">실시간 계좌 현황과 매매 이유를 하루 두 번 공개합니다</div>
+    <div class="progress-row">
+      <span id="dayText">Day - / 30</span>
+      <span id="seedText">초기 시드 각 1,000만 원</span>
+    </div>
+    <div class="bar-bg"><div class="bar-fill" id="dayBar" style="width:0%"></div></div>
+    <div class="rules">
+      <span class="rule-tag">✔ 국장 24종목 중복 없이 3개씩 랜덤 배정</span>
+      <span class="rule-tag">✔ 평일 10:00 · 15:00 AI 자율 매매</span>
+      <span class="rule-tag">✔ 매수·매도 이유 100% 공개</span>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="rank">🏆 순위표</button>
+    <button class="tab-btn" data-tab="feed">💬 매매 일지</button>
+    <button class="tab-btn" data-tab="assign">🎯 배정 종목</button>
+  </div>
+
+  <div id="panel-rank" class="panel active"></div>
+  <div id="panel-feed" class="panel"></div>
+  <div id="panel-assign" class="panel"></div>
+</div>
+
+<div class="modal-bg" id="modalBg">
+  <div class="modal" id="modalBody"></div>
+</div>
+
+<script>
+let RACE = null;
+let feedFilter = 'all';
+
+function fmt(n){ return Number(n || 0).toLocaleString('ko-KR'); }
+function pctClass(v){ return v > 0 ? 'up' : (v < 0 ? 'down' : 'flat'); }
+function pctStr(v){ const n = Number(v || 0); return (n > 0 ? '+' : '') + n.toFixed(2) + '%'; }
+function medal(i){ return i === 0 ? '🥇' : i === 1 ? '🥈' : i === 2 ? '🥉' : (i + 1) + '위'; }
+
+async function loadData(){
+  const res = await fetch('./data.json?t=' + Date.now());
+  RACE = await res.json();
+  renderAll();
+}
+
+function renderAll(){
+  document.getElementById('updatedChip').textContent = '🕒 ' + (RACE.updatedAt || '').replace(' KST','');
+  document.getElementById('lastSessionText').textContent = '최근 반영: ' + (RACE.lastSession || '');
+  document.getElementById('dayText').textContent = `Day ${RACE.currentDay} / ${RACE.totalDays}`;
+  document.getElementById('dayBar').style.width = Math.min(100, (RACE.currentDay / RACE.totalDays) * 100) + '%';
+
+  renderRank();
+  renderFeed();
+  renderAssign();
+}
+
+function renderRank(){
+  const list = [...RACE.participants].sort((a,b) => b.totalAsset - a.totalAsset);
+  const el = document.getElementById('panel-rank');
+  el.innerHTML = list.map((p, idx) => {
+    const stockRatio = Math.round((p.stockValue / p.totalAsset) * 100);
+    const chips = p.holdings.length
+      ? p.holdings.map(h => {
+          const cur = RACE.stocks[h.code]?.price || h.avgPrice;
+          const r = ((cur - h.avgPrice) / h.avgPrice) * 100;
+          return `<span class="stock-chip">${h.name} ${h.qty}주 (${pctStr(r)})</span>`;
+        }).join('')
+      : `<span class="stock-chip">보유 종목 없음 (현금 100%)</span>`;
+
+    return `
+      <div class="rank-card" onclick="openDetail('${p.id}')">
+        <div class="rank-top">
+          <div class="rank-left">
+            <div class="medal">${medal(idx)}</div>
+            <div class="avatar" style="background:${p.color}28">${p.emoji}</div>
+            <div>
+              <div class="char-name">${p.name}</div>
+              <div class="char-style">${p.style}</div>
+            </div>
+          </div>
+          <div class="rank-right">
+            <div class="asset">${fmt(p.totalAsset)}원</div>
+            <span class="pct ${pctClass(p.pnlPct)}">${pctStr(p.pnlPct)} (${p.pnl >= 0 ? '+' : ''}${fmt(p.pnl)}원)</span>
+          </div>
+        </div>
+        <div class="alloc-bar">
+          <div class="alloc-stock" style="width:${stockRatio}%; background:${p.color}"></div>
+        </div>
+        <div class="alloc-meta">
+          <span>주식 ${stockRatio}% (${fmt(p.stockValue)}원)</span>
+          <span>현금 ${100 - stockRatio}% (${fmt(p.cash)}원)</span>
+        </div>
+        <div class="chips">${chips}</div>
+        <div class="reason-box">💬 ${p.lastReason}</div>
+      </div>
+    `;
+  }).join('');
+}
+
+function renderFeed(){
+  const el = document.getElementById('panel-feed');
+  const filters = [
+    `<button class="fbtn ${feedFilter==='all'?'active':''}" onclick="setFilter('all')">전체</button>`,
+    ...RACE.participants.map(p =>
+      `<button class="fbtn ${feedFilter===p.id?'active':''}" onclick="setFilter('${p.id}')">${p.emoji} ${p.name}</button>`
+    )
+  ].join('');
+
+  const items = RACE.feed.filter(f => feedFilter === 'all' || f.characterId === feedFilter);
+  const cards = items.map(f => {
+    const badges = (f.trades && f.trades.length)
+      ? f.trades.map(t => {
+          const cls = t.action === '매수' ? 'trade-buy' : (t.action === '매도' ? 'trade-sell' : 'trade-hold');
+          return `<span class="trade-badge ${cls}">${t.action} · ${t.name} ${t.qty}주 @${fmt(t.price)}원</span>`;
+        }).join('')
+      : `<span class="trade-badge trade-hold">관망 (매매 없음)</span>`;
+    return `
+      <div class="feed-card">
+        <div class="feed-head">
+          <div class="feed-who">${f.emoji} ${f.name} <span class="pct ${pctClass(f.pnlPct)}">${pctStr(f.pnlPct)}</span></div>
+          <div class="feed-sess">${f.session}</div>
+        </div>
+        <div class="trade-list">${badges}</div>
+        <div class="reason-box">${f.reason}</div>
+      </div>
+    `;
+  }).join('');
+
+  el.innerHTML = `<div class="filter-row">${filters}</div>` + cards;
+}
+
+function setFilter(id){
+  feedFilter = id;
+  renderFeed();
+}
+
+function renderAssign(){
+  const el = document.getElementById('panel-assign');
+  el.innerHTML = RACE.participants.map(p => {
+    const rows = p.assignedCodes.map(code => {
+      const s = RACE.stocks[code];
+      return `
+        <div class="assign-row">
+          <div><strong>${s.name}</strong> <span style="color:var(--muted);font-size:11.5px;">${s.code} · ${s.sector}</span></div>
+          <div><strong>${fmt(s.price)}원</strong> <span class="pct ${pctClass(s.changePct)}">${pctStr(s.changePct)}</span></div>
+        </div>
+      `;
+    }).join('');
+    return `
+      <div class="assign-card">
+        <div class="assign-head">${p.emoji} ${p.name} <span style="font-size:12px;color:var(--muted);font-weight:600;">(${p.style})</span></div>
+        ${rows}
+      </div>
+    `;
+  }).join('');
+}
+
+function openDetail(id){
+  const p = RACE.participants.find(x => x.id === id);
+  if(!p) return;
+  const holdingsHtml = p.holdings.length
+    ? p.holdings.map(h => {
+        const s = RACE.stocks[h.code];
+        const cur = s ? s.price : h.avgPrice;
+        const val = cur * h.qty;
+        const r = ((cur - h.avgPrice) / h.avgPrice) * 100;
+        return `
+          <div class="holding-row">
+            <div>
+              <strong>${h.name}</strong> <span style="font-size:12px;color:var(--muted)">${h.qty}주</span><br>
+              <span style="font-size:11.5px;color:var(--muted)">평단 ${fmt(h.avgPrice)}원 → 현재 ${fmt(cur)}원</span>
+            </div>
+            <div style="text-align:right">
+              <strong>${fmt(val)}원</strong><br>
+              <span class="pct ${pctClass(r)}">${pctStr(r)}</span>
+            </div>
+          </div>
+        `;
+      }).join('')
+    : `<div class="holding-row">현재 보유 주식이 없습니다 (현금 100%)</div>`;
+
+  const logs = RACE.feed.filter(f => f.characterId === id).map(f => `
+    <div class="feed-card" style="margin-bottom:8px;">
+      <div class="feed-head">
+        <div class="feed-sess">${f.session}</div>
+        <span class="pct ${pctClass(f.pnlPct)}">${pctStr(f.pnlPct)}</span>
+      </div>
+      <div class="trade-list">${(f.trades||[]).map(t => `<span class="trade-badge ${t.action==='매수'?'trade-buy':'trade-sell'}">${t.action} ${t.name} ${t.qty}주 @${fmt(t.price)}</span>`).join('') || '<span class="trade-badge trade-hold">관망</span>'}</div>
+      <div class="reason-box">${f.reason}</div>
+    </div>
+  `).join('');
+
+  document.getElementById('modalBody').innerHTML = `
+    <div class="modal-head">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <div class="avatar" style="background:${p.color}28">${p.emoji}</div>
+        <div>
+          <div style="font-size:17px;font-weight:800">${p.name} · ${p.style}</div>
+          <div style="font-size:12.5px;color:var(--muted)">총자산 ${fmt(p.totalAsset)}원 (${pctStr(p.pnlPct)})</div>
+        </div>
+      </div>
+      <button class="close-btn" onclick="closeModal()">✕</button>
+    </div>
+    <div style="font-size:12.5px;font-weight:800;margin-bottom:6px;">전담 배정 3종목: ${p.assignedCodes.map(c => RACE.stocks[c].name).join(', ')}</div>
+    <div style="font-size:12.5px;color:var(--muted);margin-bottom:12px;">보유 현금: <strong>${fmt(p.cash)}원</strong> · 주식 평가: <strong>${fmt(p.stockValue)}원</strong></div>
+    <div style="font-size:13px;font-weight:800;margin-bottom:6px;">보유 종목</div>
+    ${holdingsHtml}
+    <div style="font-size:13px;font-weight:800;margin:14px 0 6px;">매매 기록 & 이유</div>
+    ${logs}
+  `;
+  document.getElementById('modalBg').classList.add('open');
+}
+
+function closeModal(){ document.getElementById('modalBg').classList.remove('open'); }
+document.getElementById('modalBg').addEventListener('click', e => { if(e.target.id === 'modalBg') closeModal(); });
+
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('panel-' + btn.dataset.tab).classList.add('active');
+  });
+});
+
+loadData();
+</script>
+</body>
+</html>
