@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "dateLabel": "12월 28일 월요일",
-  "updatedLabel": "11:35 갱신",
+  "updatedLabel": "13:11 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -262,7 +262,7 @@
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {"won": 0, "lost": 30, "pending": 151},
+    "resultsSummary": {"won": 0, "lost": 33, "pending": 148},
     "upcomingAnnounces": [
       {"date": "2026-12-28", "label": "용인문화재단·제주관광데이터·뉴스민어워즈·이코노믹리뷰OTT·영주축제투표"},
       {"date": "2026-12-29", "label": "국립중앙도서관·한국만화영상원·킨도소원트리·성남장애인가족"},
@@ -1086,8 +1086,8 @@
         "deadline": "2026-12-22",
         "announce": "2026-12-28",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
-        "resultStatus": "발표대기",
-        "resultNote": "12/28 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-28 용인문화재단 카카오채널 카드뉴스 당첨자 50명 명단 대조 완료(본인 번호 미포함) · 12/28 발표"
       },
       {
         "no": 78,
@@ -1342,8 +1342,8 @@
         "deadline": "2026-12-27",
         "announce": "2026-12-28",
         "url": "https://form.naver.com/response/6HNYBNx9kx1",
-        "resultStatus": "발표대기",
-        "resultNote": "12/28 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-28 제주관광빅데이터플랫폼 공지 결과발표 50명 명단 대조 완료(본인 번호 미포함) · 12/28 발표"
       },
       {
         "no": 102,
@@ -1394,8 +1394,8 @@
         "deadline": "2026-12-27",
         "announce": "2026-12-28",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSeSlLE-1vvtmiibKz3KdaGo_nnvn5nK6UT7SMPJJo0XHsz3kw/viewform",
-        "resultStatus": "발표대기",
-        "resultNote": "12/28 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-28 뉴스민 결산 기사 당첨자 30명 명단 대조 완료(1009 미포함) · 12/28 발표"
       },
       {
         "no": 107,
