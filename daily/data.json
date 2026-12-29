@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "dateLabel": "12월 29일 화요일",
-  "updatedLabel": "11:26 갱신",
+  "updatedLabel": "13:11 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -262,7 +262,7 @@
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {"won": 0, "lost": 33, "pending": 154},
+    "resultsSummary": {"won": 0, "lost": 34, "pending": 153},
     "upcomingAnnounces": [
       {"date": "2026-12-29", "label": "국립중앙도서관·한국만화영상원·킨도소원트리·성남장애인가족"},
       {"date": "2026-12-30", "label": "서울교통공사·기획예산처MVP·경륜경정·비짓강원·해양환경공단·소니에코퀴즈·씨울프·건설근로자"},
@@ -1106,8 +1106,8 @@
         "deadline": "2026-12-21 23:59",
         "announce": "2026-12-29",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSdT7YffFIISW36CZWUfreNq-c61lbbAt__ii9DI4hh-n9tJfQ/viewform",
-        "resultStatus": "발표대기",
-        "resultNote": "12/29 발표 예정"
+        "resultStatus": "미당첨",
+        "resultNote": "2026-12-29 코리안메모리 플랫폼 당첨자 발표 100명 명단 대조 완료(본인 번호 미포함) · 12/29 발표"
       },
       {
         "no": 80,
