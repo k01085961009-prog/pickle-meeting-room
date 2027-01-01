@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "dateLabel": "1월 1일 금요일",
-  "updatedLabel": "06:50 갱신",
+  "updatedLabel": "11:41 갱신",
   "greeting": "한눈에 보는 오늘",
   "weather": {
     "place": "경산",
@@ -516,83 +516,34 @@
   },
   "ssalmeok": {
     "title": "쌀먹 응모",
-    "asOf": "12/31 제출 197건",
+    "asOf": "1/1 제출 210건",
     "summary": {
-      "applied": 197,
+      "applied": 210,
       "naverpay": "+11원",
       "naverpayBalance": "잔액 140원",
       "panelnow": "38P"
     },
-    "resultsSummary": {
-      "won": 0,
-      "lost": 38,
-      "pending": 159
-    },
+    "resultsSummary": {"won": 0, "lost": 38, "pending": 172},
     "upcomingAnnounces": [
-      {
-        "date": "2026-12-31",
-        "label": "국민연금·국민연금독자·교육부청년정책·경기문화재단·국민통합"
-      },
-      {
-        "date": "2027-01-04",
-        "label": "동래구평생학습·통일플러스·박물관문화재단"
-      },
-      {
-        "date": "2027-01-05",
-        "label": "TS무사고·제주관광공사"
-      },
-      {
-        "date": "2027-01-06",
-        "label": "중부발전비전·항공박물관·인천교통공사"
-      },
-      {
-        "date": "2027-01-07",
-        "label": "부산관광·한전전력퀴즈·채널J·ACE ETF퀴즈"
-      },
-      {
-        "date": "2027-01-08",
-        "label": "대한민국·하나자산운용·순천소식지·통상퀴즈·코레일투표·서울기본교육1·서울기본교육2·서울기본교육3·사랑의열매·로지텍LIFT·G20인천·강남언니·온리원최태성"
-      },
-      {
-        "date": "2027-01-13",
-        "label": "스페이스애드·맥스봉"
-      },
-      {
-        "date": "2027-01-15",
-        "label": "SOL광통신·한수정사보"
-      },
-      {
-        "date": "2027-01-20",
-        "label": "교원빨간펜"
-      },
-      {
-        "date": "2027-01-21",
-        "label": "생활건강체육"
-      },
-      {
-        "date": "2027-01-25",
-        "label": "독립기념관"
-      },
-      {
-        "date": "2027-03-02",
-        "label": "경희의료원"
-      },
-      {
-        "date": "2027-03-15",
-        "label": "생물지기퀴즈"
-      },
-      {
-        "date": "2026-12",
-        "label": "인천공항"
-      },
-      {
-        "date": "2027-01",
-        "label": "해태제과·서울자살예방·칼로리바란스·인사혁신처"
-      },
-      {
-        "date": null,
-        "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업·SH·보훈공단·KINAC·건강가정진흥원·강남문화재단·군포청소년재단·서점ON·SOL마이크론·수산자원공단·산업인력공단·분당올림픽·KCA혁신·KCA국정·인천도시재생·재정경제부정책·농식품공데이터·광명시·부산경제진흥원·서울생활체육·법제처·국회예산정책처·부산항만공사·겨울엔양평·에어코리아·정부24·원-윈도우·농어촌공사퀴즈·광명공공자전거·광산구보·안산톡톡·금강환경청·프로그래머스·천안흥타령관·수달코리아·FOR YOU+퀴즈·FOR YOU+후기·KIGAM·대한체육회·울산경찰·한국콘텐츠원·지역정보원·가스공사퀴즈·영화의전당·남해레인보우·순천대·한글박물관·국립농업박물관·강원경찰·브라보·광주인재평생교육·인천의회·새만금청·KOCCA게임트렌드·해수부수산포털·외교부공공데이터·법제처홍보·KCA트렌드퀴즈·KVIC"
-      }
+      {"date": "2027-01-04", "label": "동래구평생학습·통일플러스·박물관문화재단·대구금주퀴즈"},
+      {"date": "2027-01-05", "label": "TS무사고·제주관광공사·강원도박예방퀴즈"},
+      {"date": "2027-01-06", "label": "중부발전비전·항공박물관·인천교통공사"},
+      {"date": "2027-01-07", "label": "부산관광·한전전력퀴즈·채널J·ACE ETF퀴즈"},
+      {"date": "2027-01-08", "label": "대한민국·하나자산운용·순천소식지·통상퀴즈·코레일투표·서울기본교육1·서울기본교육2·서울기본교육3·사랑의열매·로지텍LIFT·G20인천·강남언니·온리원최태성·KIAT아이튜브"},
+      {"date": "2027-01-11", "label": "엘르보이스"},
+      {"date": "2027-01-12", "label": "이스타항공"},
+      {"date": "2027-01-13", "label": "스페이스애드·맥스봉·사이버외대도서"},
+      {"date": "2027-01-15", "label": "SOL광통신·한수정사보"},
+      {"date": "2027-01-20", "label": "교원빨간펜"},
+      {"date": "2027-01-21", "label": "생활건강체육"},
+      {"date": "2027-01-25", "label": "독립기념관·팔공메아리"},
+      {"date": "2027-02-03", "label": "모두의재정"},
+      {"date": "2027-03-02", "label": "경희의료원"},
+      {"date": "2027-03-15", "label": "생물지기퀴즈"},
+      {"date": "2026-12", "label": "인천공항"},
+      {"date": "2027-01", "label": "해태제과·서울자살예방·칼로리바란스·인사혁신처"},
+      {"date": "2027-02", "label": "행복나눔북구·성북소리퀴즈·성북표지투표"},
+      {"date": null, "label": "국어원·국무조정·통영·스포츠과학원·연제구·미술관·KOFICE·건기협·환경과학원·안양·부산항만·KOPIS·중앙도서관·행안부·대덕·한국장애인개발원·창원문화재단·조세심판원·한국국제문화교류진흥원(KOFICE)·평택시·괴산군·광주교통공사·재정경제부·경기도의회·동학농민혁명·녹두꽃·장애인고용·교육부·국민연금공단·국립해양박물관·한국발명진흥회·수성문화원·광산구·상상티움·국가기록원·광해광업·SH·보훈공단·KINAC·건강가정진흥원·강남문화재단·군포청소년재단·서점ON·SOL마이크론·수산자원공단·산업인력공단·분당올림픽·KCA혁신·KCA국정·인천도시재생·재정경제부정책·농식품공데이터·광명시·부산경제진흥원·서울생활체육·법제처·국회예산정책처·부산항만공사·겨울엔양평·에어코리아·정부24·원-윈도우·농어촌공사퀴즈·광명공공자전거·광산구보·안산톡톡·금강환경청·프로그래머스·천안흥타령관·수달코리아·FOR YOU+퀴즈·FOR YOU+후기·KIGAM·대한체육회·울산경찰·한국콘텐츠원·지역정보원·가스공사퀴즈·영화의전당·남해레인보우·순천대·한글박물관·국립농업박물관·강원경찰·브라보·광주인재평생교육·인천의회·새만금청·KOCCA게임트렌드·해수부수산포털·외교부공공데이터·법제처홍보·KCA트렌드퀴즈·KVIC·휴넷설문·우체국물류"}
     ],
     "items": [
       {
@@ -1149,7 +1100,7 @@
         "announce": "2026-12-31",
         "url": "https://form.naver.com/response/GPydxAZDVPH",
         "resultStatus": "발표대기",
-        "resultNote": "12/31 발표 예정"
+        "resultNote": "12/31 발표 (확인 필요)"
       },
       {
         "no": 54,
@@ -1160,7 +1111,7 @@
         "announce": "2026-12-31",
         "url": "https://form.naver.com/response/85CTF0wqK8r",
         "resultStatus": "발표대기",
-        "resultNote": "12/31 발표 예정"
+        "resultNote": "12/31 발표 (확인 필요)"
       },
       {
         "no": 55,
@@ -1772,7 +1723,7 @@
         "announce": "2026-12-31 17:00",
         "url": "https://form.naver.com/response/Hm4WTfHaRAH",
         "resultStatus": "발표대기",
-        "resultNote": "12/31 발표 예정"
+        "resultNote": "12/31 발표 (확인 필요)"
       },
       {
         "no": 113,
@@ -2067,7 +2018,7 @@
         "announce": "2026-12-31",
         "url": "https://campaign.daum-kg.net/shineyouth/",
         "resultStatus": "발표대기",
-        "resultNote": "12/31 발표 예정"
+        "resultNote": "12/31 발표 (확인 필요)"
       },
       {
         "no": 141,
@@ -2288,7 +2239,7 @@
         "announce": "2026-12-31",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZEkNvsSC-AUp7UPAo_0B0KoZo0xmlur5A40WGzwvPJ0XlSg/viewform",
         "resultStatus": "발표대기",
-        "resultNote": "12/31 발표 예정"
+        "resultNote": "12/31 발표 (확인 필요)"
       },
       {
         "no": 162,
@@ -2665,9 +2616,150 @@
         "url": "https://only1.co.kr/promotion/lecture/2026/1201_12030/index.asp",
         "resultStatus": "발표대기",
         "resultNote": "1/8 발표 예정"
+      },
+      {
+        "no": 198,
+        "title": "대구시 금주의 퀴즈 제385회",
+        "host": "대구광역시",
+        "prize": "5천 원 상당 모바일 상품권 (추첨, 당첨자 인원 미표기)",
+        "deadline": "2027-01-03",
+        "announce": "2027-01-04",
+        "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385",
+        "resultStatus": "발표대기",
+        "resultNote": "1/4 발표 예정"
+      },
+      {
+        "no": 199,
+        "title": "청소년 도박 예방 웹드라마 시청자 퀴즈 이벤트",
+        "host": "강원특별자치도교육청·강원경찰청",
+        "prize": "네이버페이 1만원권 (100명 추첨)",
+        "deadline": "2027-01-03 23:59",
+        "announce": "2027-01-05",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "1/5 발표 예정"
+      },
+      {
+        "no": 200,
+        "title": "[2026년 2차] i-Tube 홍보 콘텐츠 만족도 조사",
+        "host": "한국산업기술진흥원(KIAT)",
+        "prize": "이삭토스트 기프티콘 (60명 추첨)",
+        "deadline": "2027-01-06",
+        "announce": "2027-01-08",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdSkvKzwvrY3O0rTYwO4cr0GV595I_cgC6MEWEx0QG-C82gPg/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "1/8 발표 예정"
+      },
+      {
+        "no": 201,
+        "title": "[이스타항공] 기내식 레시피 공모전 온라인 투표",
+        "host": "이스타항공",
+        "prize": "국내선 왕복 항공권 1매 (1명)·신세계 백화점 상품권 10,000원권 (10명)",
+        "deadline": "2027-01-08",
+        "announce": "2027-01-12",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeGG2B7ZvNbaS7dM_0uhv2DGoSuZlgpEEbY7ZkXA3a9770fNQ/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "1/12 발표 예정"
+      },
+      {
+        "no": 202,
+        "title": "사이버한국외대 X 중앙일보 '책 읽는 우리' 캠페인 12월 추천 도서 증정 이벤트",
+        "host": "사이버한국외국어대학교·중앙일보",
+        "prize": "추천 도서 1권 (15종 중 선택, 30명 추첨)",
+        "deadline": "2027-01-10",
+        "announce": "2027-01-13",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdRShuYeGVkUa1QWH2MRagG5c1s_YVa4fkQR7cx2YQeHakkhA/viewform",
+        "resultStatus": "발표대기",
+        "resultNote": "1/13 발표 예정"
+      },
+      {
+        "no": 203,
+        "title": "북구소식지 행복나눔 1월호 퀴즈퀴즈 '부키의 돋보기' 정답 응모",
+        "host": "대구광역시 북구청(행복나눔)",
+        "prize": "문화상품권 10,000원 상당 (10명 추첨)",
+        "deadline": "2027-01-11 00:00",
+        "announce": "2027-02",
+        "url": "https://form.naver.com/response/CGHggrazAZM",
+        "resultStatus": "발표대기",
+        "resultNote": "2027-02"
+      },
+      {
+        "no": 204,
+        "title": "[새해 설문 이벤트] 2027년 직장인 새해 계획은?",
+        "host": "휴넷(Hunet)",
+        "prize": "메가커피 아메리카노 기프티콘 (20명 추첨)",
+        "deadline": "2027-01-10",
+        "url": "https://form.naver.com/response/2y8v0Phch6a",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
+      },
+      {
+        "no": 205,
+        "title": "성북소리 1월호 독자퀴즈",
+        "host": "성북구(성북소리)",
+        "prize": "모바일 커피쿠폰 1매 (20명 추첨)",
+        "deadline": "2027-01-11 00:00",
+        "announce": "2027-02",
+        "url": "https://form.naver.com/response/GH9ltBBWh5l",
+        "resultStatus": "발표대기",
+        "resultNote": "2027-02"
+      },
+      {
+        "no": 206,
+        "title": "2026 성북소리, 가장 기억에 남는 표지를 골라주세요!",
+        "host": "성북구(성북소리)",
+        "prize": "모바일 쿠폰 1매 (20명 추첨)",
+        "deadline": "2027-01-11 00:00",
+        "announce": "2027-02",
+        "url": "https://form.naver.com/response/DAhX93p4ohH",
+        "resultStatus": "발표대기",
+        "resultNote": "2027-02"
+      },
+      {
+        "no": 207,
+        "title": "THE SAFE GROUND 캠페인 설문조사 (엘르보이스 × 한샘)",
+        "host": "엘르보이스·한샘",
+        "prize": "네이버페이 3,000원 (100명 추첨)",
+        "deadline": "2027-01-10",
+        "announce": "2027-01-11",
+        "url": "https://smore.im/form/Kcui5moPLN",
+        "resultStatus": "발표대기",
+        "resultNote": "1/11 발표 예정"
+      },
+      {
+        "no": 208,
+        "title": "팔공메아리 2027년 1월호 퀴즈",
+        "host": "대구광역시 동구",
+        "prize": "소정의 선물 (정답자 추첨, 품목·인원 미공개)",
+        "deadline": "2027-01-10",
+        "announce": "2027-01-25",
+        "url": "https://dong.daegu.kr/portal/quiz/quizView.do?mid=0201041000",
+        "resultStatus": "발표대기",
+        "resultNote": "1/25 발표 예정"
+      },
+      {
+        "no": 209,
+        "title": "한국재정정보원 「모두의 재정! 나라살림 알려줘!」 EVENT",
+        "host": "한국재정정보원",
+        "prize": "5천 원 상당 경품 (100명 추첨)",
+        "deadline": "2027-01-20 23:30",
+        "announce": "2027-02-03",
+        "url": "https://form.naver.com/response/BWDLhudzq6H",
+        "resultStatus": "발표대기",
+        "resultNote": "2/3 발표 예정"
+      },
+      {
+        "no": 210,
+        "title": "국민 눈높이 기준 예산 운용 적정성 설문조사",
+        "host": "우체국물류지원단(POLA)",
+        "prize": "기프티콘 (추첨 희망자 대상, 폼에 종류·금액 미표기)",
+        "deadline": "2027-01-08 23:30",
+        "url": "https://form.naver.com/response/JYEFNB3PWv4",
+        "resultStatus": "발표대기",
+        "resultNote": "발표일 미정"
       }
     ],
-    "note": "197건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
+    "note": "210건 모두 응모 완료 · 발표는 주최 측 개별 연락(날짜는 주최 공지 기준)"
   },
   "papers": {
     "asOf": "2027-01-01 조간 1면",
